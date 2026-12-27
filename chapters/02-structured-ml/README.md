@@ -85,3 +85,7 @@ SHAP can explain model contributions, not causality; compare local explanations 
 Unexpectedly high accuracy: inspect target leakage and duplicates. Poor precision: check prevalence and threshold. Unknown categories: verify schema and use an explicit unknown policy. Slow inference: measure warm/cold latency before changing runtimes. Negative price predictions: validate domain and consider constrained targets. No measured field ROI is claimed. Full independent temporal datasets, calibration/SHAP experiments, hyperparameter tuning and tested API/container/registry deployments remain follow-up work.
 
 [Return to handbook](../../README.md)
+
+## Individual project lessons
+
+See the [six runnable project entry points](../../projects/structured_ml/README.md) for case-specific data definitions, decisions, alternatives and economics.
