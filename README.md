@@ -56,4 +56,22 @@ Read the relevant chapter, run the small lab, then use the [decision playbook](d
 ## Maintenance
 
 Review dependencies quarterly, keep reproducible environment locks per deployment target, update examples through pull requests and preserve old model contracts. Do not commit proprietary data, credentials, model weights or customer identifiers. License selection is left to the repository owner.
-"# Enterprise-Industrial-AI-Engineering-Handbook-From-Business-Problems-to-Production-Systems" 
+
+## Handbook development — begin here
+
+This repository is expanding **in depth**, not just in chapter count. See the [15-volume roadmap](ROADMAP.md) and [seven capstones](ROADMAP.md#seven-capstones-definition-and-boundary). Do not assume every volume is production-complete. The [coverage matrix](COVERAGE_MATRIX.md) explicitly records executed, documented, reference and planned status.
+
+- **New to enterprise AI?** Pick a [business problem](BUSINESS_PROBLEM_INDEX.md) and learn the cheapest reasonable baseline before selecting ML.
+- **Learning industrial statistics?** Start with [Volume 01](chapters/01-statistics/README.md), [its architecture diagram](images/industrial-statistics-workflow.svg) and the runnable [statistics lab](labs/industrial_statistics.py).
+- **Designing a platform?** Browse the [architecture index](ARCHITECTURE_INDEX.md), [glossary](GLOSSARY.md) and [troubleshooting guide](TROUBLESHOOTING.md).
+- **Comparing algorithms?** Follow the [benchmark evidence template](BENCHMARKS.md), which distinguishes real measurements from hypothetical results.
+- **Contributing or using an AI coding assistant?** Read [AGENTS.md](AGENTS.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
+
+### Run the expanded introductory statistics lab
+
+~~~bash
+python -m labs.industrial_statistics
+python -m pytest -q tests/test_industrial_statistics.py
+~~~
+
+**Important:** This independent repository uses synthetic industrial examples. The code teaches measurement, prediction and decision-support engineering. It is not certified to control physical equipment, and no example savings constitute verified business results.

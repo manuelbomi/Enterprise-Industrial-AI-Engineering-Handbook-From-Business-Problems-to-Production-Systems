@@ -14,3 +14,4 @@ jobs:
       - run: python -m labs.statistics_signals
       - run: python -m labs.forecasting
       - run: python -m labs.optimization
+      - run: python -m labs.industrial_statistics

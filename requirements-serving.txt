@@ -1,8 +1,0 @@
-fastapi
-uvicorn
-joblib
-mlflow
-onnx
-onnxruntime
-openvino
-tritonclient[http]
