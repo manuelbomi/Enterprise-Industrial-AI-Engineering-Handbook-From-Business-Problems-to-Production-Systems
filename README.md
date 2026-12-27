@@ -57,6 +57,10 @@ These are candidate technologies, not a requirement to use all of them. Start wi
 
 [Explore the detailed business problem index](BUSINESS_PROBLEM_INDEX.md) for baselines, decisions and chapter links.
 
+## Engineering discipline map
+
+Explore the [16 disciplines and technology categories](DISCIPLINE_INDEX.md), from statistics and traditional ML through robotics, cloud, inference, MLOps and business leadership. Use this alongside the business problem quick reference.
+
 ## Handbook chapters
 - [Statistics and engineering fundamentals](chapters/01-statistics/README.md) — Start with measurement, not a model.
 - [Structured machine learning](chapters/02-structured-ml/README.md) — Predict an event or a number from a table.

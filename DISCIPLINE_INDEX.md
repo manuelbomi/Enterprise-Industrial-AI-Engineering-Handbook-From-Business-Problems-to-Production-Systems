@@ -1,0 +1,94 @@
+# Enterprise and industrial AI discipline map
+
+Use this map alongside the [business problem index](BUSINESS_PROBLEM_INDEX.md). A discipline describes a type of engineering work; the technologies include algorithms, frameworks, platforms and practices, not interchangeable models.
+
+| Discipline | Technologies and concepts | Starting chapter |
+|---|---|---|
+| Statistics | Hypothesis testing, regression, SPC, Cp/Cpk, experimental design, Bayesian statistics | [Read](chapters/01-statistics/README.md) |
+| Traditional ML | Scikit-learn, XGBoost, CatBoost, LightGBM, Random Forest, logistic regression | [Read](chapters/02-structured-ml/README.md) |
+| Signal processing | FFT, RMS, kurtosis, frequency bands, rolling statistics | [Read](chapters/03-signals-iot/README.md) |
+| Deep learning | PyTorch, TensorFlow, Keras, LSTM, GRU, TCN, 1D CNN | [Read](chapters/04-deep-learning/README.md) |
+| Anomaly detection | Isolation Forest, autoencoders, LSTM autoencoders, PatchCore, EfficientAD | [Read](chapters/04-deep-learning/README.md) |
+| Computer vision | OpenCV, TorchVision, YOLO, RT-DETR, U-Net, MMDetection, Anomalib | [Read](chapters/05-vision/README.md) |
+| Forecasting | Croston, SBA, TSB, exponential smoothing, DeepAR, N-HiTS, TFT, Darts | [Read](chapters/06-forecasting/README.md) |
+| Optimization | MILP, linear programming, CP-SAT, Gurobi, OR-Tools, SciPy | [Read](chapters/07-optimization/README.md) |
+| Generative AI | Hugging Face, LLMs, RAG, embeddings, agents, MCP, vision-language models | [Read](chapters/08-generative-ai/README.md) |
+| Robotics | ROS 2, sensor fusion, EKF, SLAM, Nav2, LiDAR, IMU | [Read](chapters/09-robotics/README.md) |
+| Data engineering | Python, SQL, Scala concepts, Spark, Kafka, Flink, Delta Lake | [Read](chapters/10-data-platform/README.md) |
+| Cloud | AWS, Azure, Databricks, Snowflake | [Read](chapters/10-data-platform/README.md) |
+| Inference | ONNX, ONNX Runtime, TensorRT, OpenVINO, LiteRT | [Read](chapters/11-deployment/README.md) |
+| Model serving | DeepStream, Triton, KServe, FastAPI, Docker | [Read](chapters/11-deployment/README.md) |
+| MLOps | MLflow, model registry, CI/CD, drift monitoring, retraining, rollback | [Read](chapters/12-mlops/README.md) |
+| Business leadership | ROI, revenue, margin, build/buy/partner, Agile, mentorship | [Read](chapters/13-business-leadership/README.md) |
+
+## How the disciplines fit together
+
+### Statistics
+
+Measure variation and establish whether changes improve outcomes.
+
+### Traditional ML
+
+Predict events and numerical outcomes from structured features.
+
+### Signal processing
+
+Extract meaningful information from sensor streams.
+
+### Deep learning
+
+Learn representations from sequences and other complex inputs.
+
+### Anomaly detection
+
+Detect unusual patterns; an anomaly score is not a failure probability.
+
+### Computer vision
+
+Measure, detect, segment and inspect visual objects.
+
+### Forecasting
+
+Estimate future demand and uncertainty.
+
+### Optimization
+
+Choose feasible actions under resource and business constraints.
+
+### Generative AI
+
+Support knowledge retrieval and governed tool use.
+
+### Robotics
+
+Estimate state, navigate and interact through validated safety controls.
+
+### Data engineering
+
+Build reliable, point-in-time data products.
+
+### Cloud
+
+Choose managed infrastructure and data platforms based on workload and cost.
+
+### Inference
+
+Represent and execute trained models efficiently on target hardware.
+
+### Model serving
+
+Package and expose inference; DeepStream specializes in streaming analytics.
+
+### MLOps
+
+Govern the model lifecycle and recover from failures.
+
+### Business leadership
+
+Translate engineering choices into business outcomes and team capability.
+
+## Cross-disciplinary systems
+
+Predictive maintenance combines signal processing, statistics, structured ML, data engineering and MLOps. Visual inspection combines optics, computer vision, anomaly detection, inference and independent quality controls. Inventory planning combines forecasting and constrained optimization. Enterprise assistants combine retrieval, data governance, model serving and human authorization. Business leadership connects every system to measurable outcomes.
+
+These are learning targets, not claims that all topics have executable implementations. See [coverage](COVERAGE_MATRIX.md) and [roadmap](ROADMAP.md). CI/CD is a production engineering topic; this reference repository retains local-only validation.
