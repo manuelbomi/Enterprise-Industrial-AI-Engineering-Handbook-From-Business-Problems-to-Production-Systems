@@ -1,0 +1,21 @@
+pump_failure AP 0.631 AUC 0.831 Brier 0.126 example score 0.228
+warranty_cost MAE 336.41 example dollars 4935.56
+supplier_delay AP 0.723 AUC 0.754 Brier 0.201 example score 0.829
+resale_value MAE 3694.36 example dollars 10370.95
+purchase_propensity AP 0.538 AUC 0.761 Brier 0.147 example score 0.359
+scrap_risk AP 0.218 AUC 0.659 Brier 0.099 example score 0.048
+Illustrative individual limits 19.88098493666417 20.11398810218745
+Welch test TtestResult(statistic=np.float64(-9.235794086767736), pvalue=np.float64(5.794006500833303e-13), df=np.float64(57.59087919038857))
+Cpk 1.6951402268058913
+{'rms': 0.8246211251235321, 'dominant_hz': 30.0, 'kurtosis': -0.9160899653979255, 'band_50_70': 0.2647058823529411}
+Hydraulic output kW 20.0 efficiency 0.8
+croston [3.7375 3.7375 3.7375 3.7375 3.7375 3.7375]
+sba [3.36375 3.36375 3.36375 3.36375 3.36375 3.36375]
+tsb [2.69300979 2.69300979 2.69300979 2.69300979 2.69300979 2.69300979]
+Holt-Winters MAE 3.467911208063274
+Production plan, margin: (array([15, 30]), 285000.0)
+Expediting expected benefit: 9000.0
+LSTMClassifier held-out accuracy 0.5
+SignalCNN held-out accuracy 0.5625
+AE threshold 0.024387216195464134 anomaly score 22.839082717895508
+Sequence AE shape torch.Size([2, 60, 6])
