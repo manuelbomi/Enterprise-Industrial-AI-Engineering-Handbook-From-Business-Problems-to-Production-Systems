@@ -34,3 +34,17 @@
 | **Champion/challenger** | Current deployed model compared with a candidate under explicit acceptance criteria. |
 
 Add links to in-depth chapter sections when the corresponding content becomes mature. This glossary is a map, not a substitute for worked lessons.
+
+### Signals, sequences and vision vocabulary
+
+- **Nyquist:** half the sampling frequency, theoretical upper band for uniformly sampled anti-aliased signals.
+- **PSD:** power per Hz; integrate over frequency bins to estimate band power.
+- **Order tracking:** analyze cycles per revolution rather than fixed Hz.
+- **Watermark:** stream event-time progress estimate; late records may require replay or correction.
+- **Causal convolution:** output uses only present/past inputs.
+- **Receptive field:** input time or spatial range that can influence an output.
+- **Anomaly score:** deviation from modeled normal; not inherently a probability.
+- **Homography:** planar projective mapping between coordinate planes.
+- **Dice / IoU:** mask overlap metrics; IoU is intersection divided by union.
+- **NMS:** non-max suppression for overlapping detection candidates.
+- **RLE:** run-length encoding, compact representation of a binary mask.

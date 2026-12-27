@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "model": "Keras_LSTM",
+  "fold_sizes": [
+    1714,
+    275,
+    276,
+    216
+  ],
+  "AP": 0.1713190417712882,
+  "ROC_AUC": 0.6449650822257266,
+  "raw_Brier": 0.09254757314920425,
+  "threshold": 0.12,
+  "precision": 0.18604651162790697,
+  "recall": 0.6956521739130435,
+  "scenario_row_value": 55300.0,
+  "best_epoch": 4,
+  "fit_seconds": 3.09932633599999,
+  "tensorflow_version": "2.22.1"
+}

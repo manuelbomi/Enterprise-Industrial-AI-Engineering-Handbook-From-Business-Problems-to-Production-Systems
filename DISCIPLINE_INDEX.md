@@ -92,3 +92,9 @@ Translate engineering choices into business outcomes and team capability.
 Predictive maintenance combines signal processing, statistics, structured ML, data engineering and MLOps. Visual inspection combines optics, computer vision, anomaly detection, inference and independent quality controls. Inventory planning combines forecasting and constrained optimization. Enterprise assistants combine retrieval, data governance, model serving and human authorization. Business leadership connects every system to measurable outcomes.
 
 These are learning targets, not claims that all topics have executable implementations. See [coverage](COVERAGE_MATRIX.md) and [roadmap](ROADMAP.md). CI/CD is a production engineering topic; this reference repository retains local-only validation.
+
+## Expanded engineering learning guides
+
+- [Signal processing and industrial IoT](projects/signal_iot/README.md)
+- [Deep learning and anomaly detection](projects/sequence_models/README.md)
+- [Industrial computer vision and specialist recipes](projects/industrial_vision/README.md)

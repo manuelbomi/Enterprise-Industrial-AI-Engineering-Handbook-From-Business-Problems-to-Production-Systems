@@ -2,6 +2,9 @@
 
 Learn useful representations when engineered features are insufficient.
 
+
+**Expanded engineering labs:** [Volume 04 learning guide](../../projects/sequence_models/README.md) — asset/time-purged fleet benchmark, LSTM/GRU/1D CNN/TCN, TensorFlow/Keras and healthy-only anomaly detection. Each guide includes data contracts, math, annotated implementation, independent evaluation, alternatives, deployment, ROI and exercises. [Measured local evidence](../../reports/volume-03-05-validation.md).
+
 ## What you will learn
 
 PyTorch, TensorFlow/Keras, LSTM, GRU, TCN, 1D CNN, dense AE, LSTM AE, VAE, PINN, sensor fusion.

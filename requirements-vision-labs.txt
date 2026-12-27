@@ -1,0 +1,4 @@
+-r requirements-sequences.txt
+# TorchVision version must match torch. Install them as a pair.
+torchvision
+opencv-python-headless>=4.8

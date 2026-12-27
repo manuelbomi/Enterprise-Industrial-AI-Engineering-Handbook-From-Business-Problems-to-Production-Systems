@@ -30,3 +30,9 @@ When adding an architecture, include: input contracts, quality/authorization gat
 - [Resale appraisal](projects/structured_ml/resale_value/architecture.svg)
 - [Sales propensity](projects/structured_ml/purchase_propensity/architecture.svg)
 - [Scrap screening](projects/structured_ml/scrap_risk/architecture.svg)
+
+## Volumes 03–05 detailed reference workflows and diagnostic images
+
+- [Telemetry and condition monitoring](projects/signal_iot/architecture.svg), [generated waveform and spectrum](projects/signal_iot/spectral-example.svg)
+- [Fleet sequence and anomaly review](projects/sequence_models/architecture.svg)
+- [Vision inspection and fallback](projects/industrial_vision/architecture.svg), [generated surface, true mask and residual](projects/industrial_vision/surface-example.svg)

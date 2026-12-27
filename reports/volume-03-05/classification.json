@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "test_seed": 2026,
+  "fold_sizes": [
+    300,
+    90,
+    120
+  ],
+  "test_prevalence": 0.38333333333333336,
+  "models": [
+    {
+      "model": "visual_features_logistic",
+      "AP": 0.9999999999999999,
+      "ROC_AUC": 1.0,
+      "raw_Brier": 0.0037576942711386387,
+      "precision": 1.0,
+      "recall": 1.0,
+      "test_FPR": 0.0,
+      "threshold": 0.43,
+      "scenario_value": 1932.0,
+      "fit_seconds": 0.09554214599995703
+    },
+    {
+      "model": "MobileNetV3_small_scratch",
+      "AP": 0.4951676335745171,
+      "ROC_AUC": 0.5421562867215041,
+      "raw_Brier": 0.38194242119789124,
+      "precision": 0.38333333333333336,
+      "recall": 1.0,
+      "test_FPR": 1.0,
+      "threshold": 0.76,
+      "scenario_value": 1340.0,
+      "fit_seconds": 6.944174951999912
+    }
+  ]
+}

@@ -58,3 +58,10 @@ Examples are generic, synthetic and not claims about any particular manufacturer
 - [Advanced industrial statistics](chapters/01-statistics/advanced-labs.md): gauge R&R, DOE, Bayesian defects, reliability and energy regression.
 - [Six independent structured ML case projects](projects/structured_ml/README.md): pump, warranty, supplier, resale, customer, and scrap. Each has a run command, decision economics, alternatives and architecture.
 - [Local benchmark evidence](reports/volume-01-02-validation.md): compare observed synthetic test results; do not confuse them with field performance.
+
+## Runnables for Volumes 03–05
+
+- [Signal / IoT](projects/signal_iot/README.md): noise vs fault, RPM and spectrum, hydraulic imbalance, timestamped edge features, late and duplicate events.
+- [Sequence learning](projects/sequence_models/README.md): future equipment failure vs current anomaly, traditional/sequence model benchmark, drift and inspection economics.
+- [Vision](projects/industrial_vision/README.md): optical measurement, assembly/defect classification, mask/box output, normal-only visual inspection and choice of edge/cloud deployment.
+- [Measured local benchmark evidence](reports/volume-03-05-validation.md): actual synthetic data, not field metrics or savings.

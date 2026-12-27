@@ -2,6 +2,13 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
+## 2026-12-27 — Volumes 03–05 engineering learning labs
+- Added causal signal processing, order tracking, wavelets, hydraulic physics, Kalman and event-time window simulation.
+- Added purged fleet model benchmark in PyTorch and TensorFlow/Keras plus healthy-only anomaly comparisons.
+- Added OpenCV calibration, classical vision, supervised U-Net, TorchVision MobileNet/boxes, patch-memory and teacher/student educational anomaly models.
+- Added tested synthetic YOLO/COCO dataset export, optional documented specialist recipes, three workflow diagrams and two diagnostic images.
+- Recorded actual CPU synthetic results and 38 local passing tests. Full vendor training, runtime conversion, broker and field integration remain open.
+
 ## 2026-12-27 — Volumes 01–02 engineering labs
 - Added advanced statistics: crossed gauge R&R, blocked factorial DOE, Bayesian defect-rate estimation, censored Weibull and energy regression.
 - Added or enhanced all six standalone ML projects, including temporal/purged splits, decision economics, calibration, conformal warranty intervals, supplier inner tuning and pump TreeSHAP.

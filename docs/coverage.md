@@ -8,9 +8,9 @@ The original conversation is represented by the six problem families, 13 chapter
 | Statistics, FFT, hydraulic physics | Local synthetic execution; advanced statistical examples in [Volume 01B](../chapters/01-statistics/advanced-labs.md) |
 | Croston, SBA, TSB, Holt-Winters | Local execution and unit checks |
 | MILP, expected value | Local execution and unit checks |
-| LSTM, 1D CNN, dense AE, sequence AE | Local demonstration; not a validated benchmark |
-| OpenCV and U-Net | Small demonstration; see run report for execution status |
-| Specialist vision, forecasting, robotics, cloud and serving frameworks | Optional recipes; not integration-tested |
+| LSTM, GRU, 1D CNN, TCN, dense/sequence AE | Local synthetic model comparisons, separate PyTorch/Keras; [evidence](../reports/volume-03-05-validation.md) |
+| OpenCV, TorchVision and U-Net | Local synthetic calibration, classification, shape/mask and box comparison |
+| Specialist vision, forecasting, robotics, cloud and serving frameworks | Optional recipes; synthetic YOLO/COCO export executed, full specialist runtimes not integration-tested |
 | Enterprise leadership, governance and ROI | Reference guidance |
 
 Corrections to earlier discussion: the Croston example yields 3.7375 and SBA 3.36375. The production MILP optimum is 15 and 30 units, $285,000 margin. For the two-job welding/painting/assembly example, B-first gives a 15-hour schedule rather than the previously stated 16-hour optimum.

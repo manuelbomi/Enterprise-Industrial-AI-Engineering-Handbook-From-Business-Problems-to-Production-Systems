@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "hydraulic": {
+    "hydraulic_kw": 20.0,
+    "apparent_efficiency": 0.8,
+    "loss_or_balance_residual_kw": 5.0,
+    "inconsistent_steady_state": false
+  },
+  "raw_pressure_mae_bar": 2.131471827245522,
+  "filtered_pressure_mae_bar": 0.921811947072718,
+  "trailing_rms_example": 3.5355339059327378
+}

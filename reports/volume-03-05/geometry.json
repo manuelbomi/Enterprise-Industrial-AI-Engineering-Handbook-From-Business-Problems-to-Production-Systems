@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "planar": {
+    "known_mm": 50.0,
+    "measured_mm": 50.0,
+    "raw_pixel_distance": 98.92872619628906
+  },
+  "contour": {
+    "true_diameter_mm": 16.0,
+    "measured_mm": 16.000039672851564,
+    "scale_pixels_per_mm": 5.0
+  },
+  "calibration": {
+    "train_views": 12,
+    "heldout_views": 2,
+    "training_reprojection_rms_px": 0.16098229833323988,
+    "heldout_pose_reprojection_rms_px": 0.15266333520412445,
+    "estimated_fx_px": 798.1449939875587,
+    "true_fx_px": 800.0,
+    "estimated_fy_px": 803.6267304097593,
+    "true_fy_px": 805.0
+  }
+}

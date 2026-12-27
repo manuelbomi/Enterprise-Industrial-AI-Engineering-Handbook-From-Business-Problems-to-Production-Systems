@@ -1,0 +1,107 @@
+{
+  "synthetic": true,
+  "window_days": 24,
+  "horizon_days": 5,
+  "fold_sizes": [
+    1714,
+    275,
+    276,
+    216
+  ],
+  "prevalence": [
+    0.07292882147024504,
+    0.06909090909090909,
+    0.06159420289855073,
+    0.10648148148148148
+  ],
+  "models": [
+    {
+      "model": "training_prior",
+      "AP": 0.10648148148148148,
+      "ROC_AUC": 0.5,
+      "raw_Brier": 0.09626895657682003,
+      "precision": 0.10648148148148148,
+      "recall": 1.0,
+      "threshold": 0.06999999999999999,
+      "alerts": 216,
+      "scenario_row_value": 56400.0,
+      "fit_seconds": 0.0
+    },
+    {
+      "model": "summary_logistic",
+      "AP": 0.21736088022364425,
+      "ROC_AUC": 0.696102725839153,
+      "raw_Brier": 0.09200615498636634,
+      "precision": 0.1794871794871795,
+      "recall": 0.30434782608695654,
+      "threshold": 0.13,
+      "alerts": 39,
+      "scenario_row_value": 23850.0,
+      "fit_seconds": 0.00819123300004776
+    },
+    {
+      "model": "summary_XGBoost",
+      "AP": 0.150598369709174,
+      "ROC_AUC": 0.5872944356837124,
+      "raw_Brier": 0.09861870110034943,
+      "precision": 0.11224489795918367,
+      "recall": 0.9565217391304348,
+      "threshold": 0.01,
+      "alerts": 196,
+      "scenario_row_value": 56600.0,
+      "fit_seconds": 0.06835493599999154
+    },
+    {
+      "model": "LSTM",
+      "AP": 0.1662356622905079,
+      "ROC_AUC": 0.6159044829916649,
+      "raw_Brier": 0.09280241280794144,
+      "precision": 0.18888888888888888,
+      "recall": 0.7391304347826086,
+      "threshold": 0.11,
+      "alerts": 90,
+      "scenario_row_value": 59100.0,
+      "fit_seconds": 2.5328826830000253,
+      "best_epoch": 9
+    },
+    {
+      "model": "GRU",
+      "AP": 0.25005997037199096,
+      "ROC_AUC": 0.6014868213561613,
+      "raw_Brier": 0.09620735049247742,
+      "precision": 0.11428571428571428,
+      "recall": 0.34782608695652173,
+      "threshold": 0.17,
+      "alerts": 70,
+      "scenario_row_value": 20900.0,
+      "fit_seconds": 1.5276075430000446,
+      "best_epoch": 1
+    },
+    {
+      "model": "1D_CNN",
+      "AP": 0.2545982582929498,
+      "ROC_AUC": 0.6990313133588646,
+      "raw_Brier": 0.0927785262465477,
+      "precision": 0.10714285714285714,
+      "recall": 0.782608695652174,
+      "threshold": 0.04,
+      "alerts": 168,
+      "scenario_row_value": 44400.0,
+      "fit_seconds": 0.7185469789999388,
+      "best_epoch": 5
+    },
+    {
+      "model": "TCN",
+      "AP": 0.1918919489784184,
+      "ROC_AUC": 0.6825861680558685,
+      "raw_Brier": 0.0918421670794487,
+      "precision": 0.17307692307692307,
+      "recall": 0.782608695652174,
+      "threshold": 0.06999999999999999,
+      "alerts": 104,
+      "scenario_row_value": 60400.0,
+      "fit_seconds": 1.6157137580000835,
+      "best_epoch": 1
+    }
+  ]
+}

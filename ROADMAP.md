@@ -8,9 +8,9 @@ This is the **master plan**, not a claim that every section is already implement
 |---|---|---|---|
 | 01 | Statistics and industrial mathematics | Introductory and advanced statistics labs locally executed; crossed R&R, blocked DOE, Bayesian, censored Weibull, energy regression | Public/approved real dataset adapters, robustness and industrial statistical validation |
 | 02 | Traditional ML | Six standalone synthetic projects locally executed; chronological folds, cost policies, calibration, quantile intervals, TreeSHAP, inner-fold tuning, native batch artifact check | Event-level pump policy, wider tuning, real/approved data, authenticated serving and registry integration |
-| 03 | Signals and industrial IoT | FFT and physics examples | Bearing vibration/condition monitoring, CAN/J1939 data contracts, stream feature pipeline |
-| 04 | Deep learning and sequences | LSTM, CNN, autoencoder shape/training demos | Asset-aware LSTM/GRU/TCN benchmark; healthy-only AE and threshold validation |
-| 05 | Industrial computer vision | Basic OpenCV/U-Net demo, framework recipes | Real dataset adapters, YOLO/RT-DETR/U-Net/PatchCore/EfficientAD tests; camera calibration |
+| 03 | Signals and industrial IoT | Local spectral, wavelet, causal filter, order tracking, hydraulic/Kalman and event-time simulation executed | Real sensor/approved DBC, broker integration, field validation |
+| 04 | Deep learning and sequences | Asset/time isolated PyTorch LSTM/GRU/CNN/TCN, Keras, XGBoost/logistic, healthy-only AE/PCA/IForest executed | Event-level metrics, calibrated probabilities, real RUL/survival, full PINN/VAE and deployment |
+| 05 | Industrial computer vision | OpenCV calibration, U-Net, TorchVision classifier/box ops, educational anomaly analogues, synthetic YOLO/COCO export executed | Real dataset and full YOLO/RT-DETR/MMDetection/Anomalib/TAO, runtime benchmarks |
 | 06 | Forecasting and uncertainty | Croston/SBA/TSB/ETS | Rolling-origin evaluation, Croston vs TSB vs TFT/N-HiTS/DeepAR, service-level optimization |
 | 07 | Operations research | SciPy MILP production demo | CP-SAT scheduling, stochastic inventory MILP, simulation and solver validation |
 | 08 | LLMs, RAG, VLMs and agents | High-level starter references | Permission-aware RAG, prompt-injection evaluation, source attribution, tool constraints |
@@ -22,7 +22,7 @@ This is the **master plan**, not a claim that every section is already implement
 | 14 | End-to-end industrial capstones | Planned | Seven independently executable vertical slices |
 | 15 | Architecture and troubleshooting | Planned | Searchable decision records, reference architectures, runbooks, incidents |
 
-**Current milestone:** Volumes 01–02 have expanded, locally tested learning labs; see [evidence](reports/volume-01-02-validation.md). Start next with Volumes 03–05 (IoT, sequence models, vision). Full production integration is not yet complete.
+**Current milestone:** Volumes 01–05 have expanded, locally tested learning labs; see [01–02 evidence](reports/volume-01-02-validation.md) and [03–05 evidence](reports/volume-03-05-validation.md). Start next with Volumes 06–07 (forecasting, uncertainty, operations research). Full production/vendor integration is not yet complete.
 
 **Sequential roadmap:** (1) standards and Volume 01; (2) structured ML and signals; (3) vision and deep learning; (4) forecasting and optimization; (5) language, robotics, platform, deployment and governance; (6) leadership; (7) capstone integration and runbooks. Core examples must continue to work throughout.
 

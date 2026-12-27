@@ -2,6 +2,9 @@
 
 Choose the visual output you actually need.
 
+
+**Expanded engineering labs:** [Volume 05 learning guide](../../projects/industrial_vision/README.md) — camera calibration, classical CV, TorchVision classification/localization, U-Net, normal-only visual anomalies and YOLO/COCO data adapters. Each guide includes data contracts, math, annotated implementation, independent evaluation, alternatives, deployment, ROI and exercises. [Measured local evidence](../../reports/volume-03-05-validation.md).
+
 ## What you will learn
 
 OpenCV, TorchVision, YOLO, RT-DETR, U-Net, MMDetection, Mask R-CNN, PatchCore, EfficientAD, Anomalib, NVIDIA TAO, camera calibration.
@@ -21,6 +24,8 @@ Assembly verification, paint and weld inspection, dimensional measurement, novel
 ## Architecture
 
 ![Reference architecture](../../images/05-vision.svg)
+
+[Specialist vision framework recipes](../../projects/industrial_vision/framework-recipes.md) are explicitly unexecuted third-party integrations; see evidence ledger.
 
 ## Before production
 
