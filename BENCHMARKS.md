@@ -1,0 +1,38 @@
+# Benchmark evidence and reproducibility
+
+**Not all example metrics are benchmarks.** A benchmark compares alternatives under equivalent data splits, hardware, targets and evaluation budgets. The initial synthetic numbers from the V1 repository are recorded in [reports/local-run.txt](reports/local-run.txt); they are educational smoke-run measurements, not predictive performance guarantees.
+
+## Benchmark reporting template
+
+| Field | Fill this in |
+|---|---|
+| Business decision and horizon | e.g. flag pump failure *before* the next 7 days |
+| Data source and permissions | public dataset URL/version or synthetic generation code |
+| Observation unit | asset/event/inspection/order rather than repeated rows |
+| Dataset size / prevalence | positive events, assets, time spans, missingness |
+| Leakage controls | chronology, grouping, purge/embargo length, label availability |
+| Baseline | engineering rule or seasonal naïve |
+| Algorithms and versions | exact package/environment versions |
+| Hyperparameter/tuning budget | same training and tuning constraints |
+| Threshold and calibration | calibration method, validation period, costs |
+| Metrics | PR-AUC/recall/false alerts per asset-month or MAE/quantile coverage |
+| Hardware/latency | CPU/GPU model, RAM, cold/warm inference p50/p95 |
+| Robustness tests | unseen assets, domains, missing sensors, drift |
+| ROI | prevention effectiveness, operating cost, counterfactual assumptions |
+| Evidence | run command, timestamp, raw log/artifact, CI run |
+
+## Reporting language
+- Say "simulated on 4,000 independent synthetic rows", not "works in production".
+- Say "expected cost under stated assumptions", not "verified savings".
+- Compare an LSTM against a feature-engineered boosted-tree baseline; compare neural forecasting against seasonal naïve / ETS and intermittent-demand methods.
+- For safety-relevant cases, document explicit safe fallback and independent engineering checks.
+
+## Repeatable commands
+`python -m pytest -q`
+`python -m labs.structured`
+`python -m labs.statistics_signals`
+`python -m labs.forecasting`
+`python -m labs.optimization`
+`python -m labs.industrial_statistics`
+
+Once the Volume 01 tests complete in CI, record the CI run link and environment before using "verified by CI" language.

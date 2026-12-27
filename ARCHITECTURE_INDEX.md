@@ -1,0 +1,23 @@
+# Architecture diagram index
+
+Diagrams describe **reference patterns**, not an employer's existing production environment. SVG files are editable text.
+
+| Diagram | What it illustrates | Safety / deployment note |
+|---|---|---|
+| [Six enterprise AI families](source-concept.svg) | Match problem families to mathematical tools | Explanatory taxonomy |
+| [Statistical decision workflow](images/01-statistics.svg) | Measurement, process monitoring, inference and decisions | Existing conceptual illustration |
+| [Industrial measurement and evidence pipeline](images/industrial-statistics-workflow.svg) | Gauges and sensors → quality checks → descriptive statistics → SPC/DOE/capability → human decision | New; no automated machinery controls |
+| [Structured ML](images/02-structured-ml.svg) | Data → fitted model → business action | Validate leakage and calibration |
+| [Signals and IoT](images/03-signals-iot.svg) | Sensor feature creation and maintenance | Hardware safety rules remain independent |
+| [Deep learning](images/04-deep-learning.svg) | Sequence modeling | Requires asset-aware validation |
+| [Vision](images/05-vision.svg) | Industrial inspection | Calibrate optics and confirm physical specifications |
+| [Forecasting](images/06-forecasting.svg) | Predict demand | Forecast ≠ reorder decision |
+| [Optimization](images/07-optimization.svg) | Constrained resource plans | Hard constraints in solver, not prompt |
+| [Language/RAG](images/08-generative-ai.svg) | Knowledge retrieval and answer | Source permissions and citations |
+| [Robotics](images/09-robotics.svg) | Perception → navigation | Independent e-stop and safety envelope |
+| [Enterprise data](images/10-data-platform.svg) | Governed data products | Enforce data contract |
+| [Serving](images/11-deployment.svg) | Model deployment | Validate target runtime |
+| [MLOps](images/12-mlops.svg) | Lifecycle governance | Version, monitor, rollback |
+| [Engineering leadership](images/13-business-leadership.svg) | Business-to-technical value | Pilot and measurable ROI |
+
+When adding an architecture, include: input contracts, quality/authorization gates, offline training, online inference, storage, telemetry, human review, failure path, and the decision owner.
