@@ -1,0 +1,47 @@
+{
+  "synthetic": true,
+  "fold_sizes": [
+    500,
+    180,
+    240
+  ],
+  "test_prevalence": 0.30833333333333335,
+  "models": [
+    {
+      "model": "PCA",
+      "AP": 0.9996443812233285,
+      "ROC_AUC": 0.9998371865841745,
+      "healthy_threshold": 0.03324686735868454,
+      "test_FPR": 0.4036144578313253,
+      "test_recall": 1.0,
+      "fit_seconds": 0.01560151700005008
+    },
+    {
+      "model": "IsolationForest",
+      "AP": 0.682806453414481,
+      "ROC_AUC": 0.8130901986323674,
+      "healthy_threshold": 0.5133283236944534,
+      "test_FPR": 0.0783132530120482,
+      "test_recall": 0.44594594594594594,
+      "fit_seconds": 0.15843211999992945
+    },
+    {
+      "model": "dense_AE",
+      "AP": 0.9981481802726989,
+      "ROC_AUC": 0.9991045262129599,
+      "healthy_threshold": 0.04050210118293762,
+      "test_FPR": 0.39759036144578314,
+      "test_recall": 1.0,
+      "fit_seconds": 1.6183622830000104
+    },
+    {
+      "model": "LSTM_AE",
+      "AP": 0.9813261114890293,
+      "ROC_AUC": 0.9886030608922174,
+      "healthy_threshold": 0.09168904274702072,
+      "test_FPR": 0.12048192771084337,
+      "test_recall": 0.972972972972973,
+      "fit_seconds": 1.4985724379999965
+    }
+  ]
+}

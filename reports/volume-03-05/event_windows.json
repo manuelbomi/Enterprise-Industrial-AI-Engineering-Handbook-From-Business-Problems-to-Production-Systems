@@ -1,0 +1,16 @@
+{
+  "emitted": [
+    {
+      "asset_id": "pump-1",
+      "start_ms": 1000,
+      "end_ms": 2000,
+      "sample_count": 2,
+      "sample_rms_m_s2": 3.5355339059327378,
+      "schema_version": "vibration-v1"
+    }
+  ],
+  "late": 1,
+  "duplicate": 1,
+  "invalid": 1,
+  "open_windows": 1
+}

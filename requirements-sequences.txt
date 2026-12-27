@@ -1,0 +1,3 @@
+-r requirements.txt
+# Install matched CPU/CUDA torch separately according to the official selector.
+torch>=2.2

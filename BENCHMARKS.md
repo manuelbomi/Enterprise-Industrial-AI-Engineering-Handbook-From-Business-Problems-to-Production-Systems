@@ -36,3 +36,5 @@
 `python -m labs.industrial_statistics`
 
 This handbook uses local validation only; no active GitHub Actions. See [observed Volumes 01–02 runs](reports/volume-01-02-validation.md) for versioned execution evidence and limitations. Record local commands, environment and raw logs before claiming execution.
+
+[Volumes 03–05 observed evaluation](reports/volume-03-05-validation.md): sensor classification, sequence prediction, healthy-only anomaly, camera geometry and visual inspection. Compare scores only on identical folds; distinguish image-level AP, pixel AP, IoU and box precision/recall.

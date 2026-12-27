@@ -1,0 +1,47 @@
+{
+  "synthetic": true,
+  "generated_windows": 1200,
+  "split_rows": [
+    360,
+    60,
+    60
+  ],
+  "test_prevalence": 0.3333333333333333,
+  "known_expected_order": 3,
+  "measured_order": 3.0007814535035164,
+  "models": [
+    {
+      "model": "RMS_logistic",
+      "AP": 0.5289049283947895,
+      "ROC_AUC": 0.67875,
+      "Brier": 0.21830034501963655,
+      "precision": 0.3448275862068966,
+      "recall": 1.0,
+      "threshold": 0.25,
+      "scenario_value": 840.0,
+      "fit_seconds": 0.003400586999987354
+    },
+    {
+      "model": "spectral_logistic",
+      "AP": 0.7703988238083721,
+      "ROC_AUC": 0.7875,
+      "Brier": 0.21315286547657725,
+      "precision": 0.4838709677419355,
+      "recall": 0.75,
+      "threshold": 0.3,
+      "scenario_value": 880.0,
+      "fit_seconds": 0.0031575900000007096
+    },
+    {
+      "model": "spectral_forest",
+      "AP": 0.6559654801342637,
+      "ROC_AUC": 0.70875,
+      "Brier": 0.37047250626058703,
+      "precision": 0.37254901960784315,
+      "recall": 0.95,
+      "threshold": 0.56,
+      "scenario_value": 880.0,
+      "fit_seconds": 0.1619753300000184
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "synthetic": true,
+  "fold_sizes": [
+    180,
+    90,
+    120
+  ],
+  "test_prevalence": 0.5083333333333333,
+  "memory_patches": 3840,
+  "models": [
+    {
+      "model": "normal_patch_memory",
+      "image_AP": 0.8127544483780049,
+      "image_ROC_AUC": 0.7946651847735482,
+      "pixel_AP": 0.17495244977165178,
+      "healthy_threshold": 0.951483746139845,
+      "test_FPR": 0.3389830508474576,
+      "test_recall": 0.7049180327868853,
+      "fit_seconds": 0.016766698000083124
+    },
+    {
+      "model": "local_teacher_student",
+      "image_AP": 0.6734257043850836,
+      "image_ROC_AUC": 0.5629341483745486,
+      "pixel_AP": 0.1185365668282861,
+      "healthy_threshold": 0.0041976203210651875,
+      "test_FPR": 0.2711864406779661,
+      "test_recall": 0.39344262295081966,
+      "fit_seconds": 3.9960702250000395
+    }
+  ]
+}

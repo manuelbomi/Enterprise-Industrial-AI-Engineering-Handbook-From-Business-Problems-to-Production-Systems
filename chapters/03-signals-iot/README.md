@@ -2,6 +2,9 @@
 
 A sensor stream is not a spreadsheet until you summarize it.
 
+
+**Expanded engineering labs:** [Volume 03 learning guide](../../projects/signal_iot/README.md) — spectral features, stateful filtering, order tracking, wavelets, physics and event-time stream-window simulation. Each guide includes data contracts, math, annotated implementation, independent evaluation, alternatives, deployment, ROI and exercises. [Measured local evidence](../../reports/volume-03-05-validation.md).
+
 ## What you will learn
 
 CAN/J1939, MQTT, FFT, RMS, kurtosis, rolling statistics, order tracking, hydraulic efficiency, Kalman filtering, anomaly detection.

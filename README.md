@@ -80,6 +80,10 @@ Explore the [16 disciplines and technology categories](DISCIPLINE_INDEX.md), fro
 
 - [Volume 01B: advanced industrial statistics](chapters/01-statistics/advanced-labs.md) — crossed gauge R&R, blocked DOE, Bayesian quality, censored reliability and energy regression.
 - [Volume 02: six standalone industrial ML projects](projects/structured_ml/README.md) — code, mathematical explanations, diagrams, evaluation, cost assumptions and deployment scenarios.
+- [Volume 03: signal processing and IoT](projects/signal_iot/README.md) — FFT, wavelets, order tracking, hydraulic balance and event-time simulation.
+- [Volume 04: deep learning and sequences](projects/sequence_models/README.md) — PyTorch and Keras comparisons against ML, healthy-only AE and anomaly thresholds.
+- [Volume 05: industrial computer vision](projects/industrial_vision/README.md) — calibrated geometry, U-Net, TorchVision, healthy-only anomaly concepts and data adapters.
+- [Volumes 03–05 measured evidence](reports/volume-03-05-validation.md) — actual CPU results and explicit untested integrations.
 - [Local verification and observed comparison report](reports/volume-01-02-validation.md) — reproducible commands, real synthetic-run metrics and outstanding limitations.
 
 ## How to use this at work

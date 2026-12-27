@@ -23,3 +23,9 @@
 5. Only then repeat training or deployment.
 
 For hardware-specific problems, check the deployed device's manufacturer documentation and runtime version. Never issue physical machine commands from these educational examples.
+
+## Volumes 03–05 lab-specific troubleshooting
+
+- [Signal processing](projects/signal_iot/README.md#7-troubleshooting-and-exercises) — Nyquist, order tracking, state, watermark and physical units.
+- [Sequence learning](projects/sequence_models/README.md#7-exercises-and-troubleshooting) — leakage, tensor shapes, healthy-only thresholds, rare events.
+- [Vision](projects/industrial_vision/README.md#8-troubleshooting-and-exercises) — optical scale, fixture mask, lighting, memory and latency.
