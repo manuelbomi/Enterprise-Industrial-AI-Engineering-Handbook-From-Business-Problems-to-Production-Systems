@@ -2,6 +2,29 @@
 
 You do **not** need to know a model name before arriving here. Start by asking: *Which decision changes if this analysis is accurate? What does a mistake cost?*
 
+## Business problem → technology quick reference
+
+| If your business problem is… | Consult these technologies |
+|---|---|
+| Excessive manufacturing scrap | SPC, XGBoost, U-Net, DOE, causal inference |
+| Unexpected equipment failures | FFT, Weibull, LSTM, XGBoost, autoencoders |
+| Excessive inventory | Croston, TSB, TFT, MILP |
+| Supplier delivery delays | Random Forest, survival analysis, stochastic optimization |
+| Increasing warranty costs | CatBoost, reliability analysis, causal inference |
+| Poor production throughput | Discrete-event simulation, CP-SAT, MILP |
+| Inconsistent product quality | OpenCV, PatchCore, EfficientAD, SPC |
+| High energy consumption | Regression, physics-informed ML, MPC |
+| Warehouse congestion | Queueing theory, simulation, ROS 2, optimization |
+| Low customer conversion | Logistic regression, uplift modeling, propensity scoring |
+| Difficulty accessing enterprise knowledge | RAG, knowledge graphs, LLMs |
+| High AI inference costs | Quantization, distillation, TensorRT, model routing |
+| Unreliable AI deployments | MLflow, monitoring, CI/CD, canary deployments |
+| Difficulty justifying AI investments | ROI, NPV, TCO, sensitivity analysis |
+
+These are candidate technologies, not a requirement to use all of them. Start with the simplest validated baseline, compare alternatives, and choose according to the decision, data, physical constraints, cost and measurable outcomes. CI/CD here refers to production-system engineering; this handbook itself uses local validation without active GitHub Actions workflows. Some topics remain planned; consult the [coverage matrix](COVERAGE_MATRIX.md) before assuming executable coverage.
+
+## Detailed decision index
+
 | Business question | First baseline | Candidate methods | Decision / action | Read next |
 |---|---|---|---|---|
 | Is hydraulic equipment likely to fail? | Rules + rolling FFT/RMS trends | XGBoost/LightGBM, survival, LSTM, AE | Review maintenance work order | [02](chapters/02-structured-ml/README.md), [03](chapters/03-signals-iot/README.md) |
