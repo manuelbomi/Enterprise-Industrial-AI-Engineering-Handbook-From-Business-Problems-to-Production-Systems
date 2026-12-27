@@ -7,7 +7,7 @@ This is the **master plan**, not a claim that every section is already implement
 | Volume | Subject | Current evidence | Next acceptance milestone |
 |---|---|---|---|
 | 01 | Statistics and industrial mathematics | Core `statistics_signals.py` lab; expanded curriculum and executable statistical quality tools in this PR | DOE, gauge R&R, capability, uncertainty, reliability and inference tests with clear assumptions |
-| 02 | Traditional ML | Six synthetic demonstrations | Six independent explained end-to-end case studies; temporal split, calibration, SHAP, monitoring |
+| 02 | Traditional ML | Six documented cases and shared three-way comparison lab | Independent temporal datasets, calibration, SHAP, tuning and tested serving |
 | 03 | Signals and industrial IoT | FFT and physics examples | Bearing vibration/condition monitoring, CAN/J1939 data contracts, stream feature pipeline |
 | 04 | Deep learning and sequences | LSTM, CNN, autoencoder shape/training demos | Asset-aware LSTM/GRU/TCN benchmark; healthy-only AE and threshold validation |
 | 05 | Industrial computer vision | Basic OpenCV/U-Net demo, framework recipes | Real dataset adapters, YOLO/RT-DETR/U-Net/PatchCore/EfficientAD tests; camera calibration |

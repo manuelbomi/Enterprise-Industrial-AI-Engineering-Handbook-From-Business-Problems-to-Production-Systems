@@ -7,7 +7,7 @@ Read statuses literally: **executed** means someone ran the example; **documente
 | Hypothesis tests, control charts, capability | `chapters/01-statistics/` and `labs/industrial_statistics.py` | Expanded code; CI checks in this PR | Real measurement system and factory datasets |
 | Gauge R&R, experiment design | `labs/industrial_statistics.py` and `chapters/01-statistics/` | Deterministic synthetic examples and tests | Full crossed mixed-effects R&R, blocked DOE |
 | Reliability, Weibull and censored observations | Volume 01 | Explained; synthetic estimation example | Censored fleet survival, competing risks |
-| Six tabular ML applications | `labs/structured.py` | Previously executed on synthetic independent rows | Independent production-style studies, asset/time splits |
+| Six tabular ML applications | `labs/structured.py` | Previously executed on synthetic independent rows | Expanded comparison in labs/structured_study.py; CI pending; independent temporal studies, calibration and serving remain |
 | FFT and hydraulic physics | `labs/statistics_signals.py` | Existing unit check and demo | Sensor calibration, streaming windows, equipment validation |
 | LSTM/CNN/autoencoders | `labs/deep_learning.py` | Prior demonstration only | Reproducible train/validation/test benchmark |
 | OpenCV and U-Net | `labs/vision.py` | Demo; previous run report has limitations | Full tests and visual datasets |

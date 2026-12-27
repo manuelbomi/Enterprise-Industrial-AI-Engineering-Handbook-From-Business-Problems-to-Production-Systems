@@ -2,7 +2,11 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
-## Unreleased — handbook foundations and Volume 01
+## Unreleased — Volume 02 initial expansion
+- Six explained business cases, shared three-way model comparison, validation-only cost threshold and regression tests.
+- Temporal datasets, calibration, SHAP and tested serving remain follow-ups.
+
+## Volume 01 — handbook foundations
 - Added permanent contributor/AI-agent standards, 15-volume roadmap and seven capstone acceptance definitions.
 - Added business-problem and architecture indexes, coverage ledger, benchmark evidence policy, glossary and troubleshooting guide.
 - Expanded Volume 01 from an outline into an instructional statistics, industrial variation, experimentation and reliability resource.
