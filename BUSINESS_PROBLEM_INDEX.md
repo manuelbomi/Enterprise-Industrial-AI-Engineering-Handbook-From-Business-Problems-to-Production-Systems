@@ -52,3 +52,9 @@ These are candidate technologies, not a requirement to use all of them. Start wi
 5. **How will we verify the change?** Separate held-out predictive accuracy, causal effect of intervention and financial return.
 
 Examples are generic, synthetic and not claims about any particular manufacturer's internal systems.
+
+## Runnables for the first two volumes
+
+- [Advanced industrial statistics](chapters/01-statistics/advanced-labs.md): gauge R&R, DOE, Bayesian defects, reliability and energy regression.
+- [Six independent structured ML case projects](projects/structured_ml/README.md): pump, warranty, supplier, resale, customer, and scrap. Each has a run command, decision economics, alternatives and architecture.
+- [Local benchmark evidence](reports/volume-01-02-validation.md): compare observed synthetic test results; do not confuse them with field performance.

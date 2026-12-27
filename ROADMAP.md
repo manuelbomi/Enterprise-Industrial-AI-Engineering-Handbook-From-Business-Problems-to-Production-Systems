@@ -6,8 +6,8 @@ This is the **master plan**, not a claim that every section is already implement
 
 | Volume | Subject | Current evidence | Next acceptance milestone |
 |---|---|---|---|
-| 01 | Statistics and industrial mathematics | Core `statistics_signals.py` lab; expanded curriculum and executable statistical quality tools in this PR | DOE, gauge R&R, capability, uncertainty, reliability and inference tests with clear assumptions |
-| 02 | Traditional ML | Six documented cases and shared three-way comparison lab | Independent temporal datasets, calibration, SHAP, tuning and tested serving |
+| 01 | Statistics and industrial mathematics | Introductory and advanced statistics labs locally executed; crossed R&R, blocked DOE, Bayesian, censored Weibull, energy regression | Public/approved real dataset adapters, robustness and industrial statistical validation |
+| 02 | Traditional ML | Six standalone synthetic projects locally executed; chronological folds, cost policies, calibration, quantile intervals, TreeSHAP, inner-fold tuning, native batch artifact check | Event-level pump policy, wider tuning, real/approved data, authenticated serving and registry integration |
 | 03 | Signals and industrial IoT | FFT and physics examples | Bearing vibration/condition monitoring, CAN/J1939 data contracts, stream feature pipeline |
 | 04 | Deep learning and sequences | LSTM, CNN, autoencoder shape/training demos | Asset-aware LSTM/GRU/TCN benchmark; healthy-only AE and threshold validation |
 | 05 | Industrial computer vision | Basic OpenCV/U-Net demo, framework recipes | Real dataset adapters, YOLO/RT-DETR/U-Net/PatchCore/EfficientAD tests; camera calibration |
@@ -17,10 +17,12 @@ This is the **master plan**, not a claim that every section is already implement
 | 09 | Robotics and autonomous systems | Architectural outline | ROS 2 sensor fusion and Nav2 simulation with independent safety controls |
 | 10 | Enterprise data engineering | SQL snippet and overview | SQL/Spark/Delta/Kafka/Flink CDC and data-contract projects |
 | 11 | Cloud, edge and GPU serving | Starter recipes | ONNX/ORT/TRT/OpenVINO/DeepStream/Triton/LiteRT/KServe tested per target |
-| 12 | MLOps and DevSecOps | CI, reference guidance | MLflow registry, promotion gates, drift monitoring, rollback, cost/security tests |
+| 12 | MLOps and DevSecOps | Inactive CI example, reference guidance | MLflow registry, promotion gates, drift monitoring, rollback, cost/security tests |
 | 13 | Principal engineering leadership | Decision playbook | Executive discovery templates, vendor scorecards, ROI, operating model, mentoring |
 | 14 | End-to-end industrial capstones | Planned | Seven independently executable vertical slices |
 | 15 | Architecture and troubleshooting | Planned | Searchable decision records, reference architectures, runbooks, incidents |
+
+**Current milestone:** Volumes 01–02 have expanded, locally tested learning labs; see [evidence](reports/volume-01-02-validation.md). Start next with Volumes 03–05 (IoT, sequence models, vision). Full production integration is not yet complete.
 
 **Sequential roadmap:** (1) standards and Volume 01; (2) structured ML and signals; (3) vision and deep learning; (4) forecasting and optimization; (5) language, robotics, platform, deployment and governance; (6) leadership; (7) capstone integration and runbooks. Core examples must continue to work throughout.
 

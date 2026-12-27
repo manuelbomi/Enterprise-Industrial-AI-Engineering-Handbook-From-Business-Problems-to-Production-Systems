@@ -19,7 +19,7 @@
 | Hardware/latency | CPU/GPU model, RAM, cold/warm inference p50/p95 |
 | Robustness tests | unseen assets, domains, missing sensors, drift |
 | ROI | prevention effectiveness, operating cost, counterfactual assumptions |
-| Evidence | run command, timestamp, raw log/artifact, CI run |
+| Evidence | run command, timestamp, raw local log/artifact |
 
 ## Reporting language
 - Say "simulated on 4,000 independent synthetic rows", not "works in production".
@@ -35,4 +35,4 @@
 `python -m labs.optimization`
 `python -m labs.industrial_statistics`
 
-Once the Volume 01 tests complete in CI, record the CI run link and environment before using "verified by CI" language.
+This handbook uses local validation only; no active GitHub Actions. See [observed Volumes 01–02 runs](reports/volume-01-02-validation.md) for versioned execution evidence and limitations. Record local commands, environment and raw logs before claiming execution.

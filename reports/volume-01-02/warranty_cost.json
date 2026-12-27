@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "fold_sizes": [
+    4200,
+    900,
+    900
+  ],
+  "baseline_mae_usd": 1124.366511425205,
+  "mean_model_mae_usd": 426.41430404028,
+  "mean_model_signed_error_usd": -10.116915303365337,
+  "pinball_q0.1": 97.59926952461035,
+  "pinball_q0.5": 213.6770976682641,
+  "pinball_q0.9": 100.65004802811166,
+  "median_mae_usd": 427.3541953365282,
+  "raw_interval_coverage": 0.8188888888888889,
+  "quantile_crossing_fraction": 0.0,
+  "conformal_radius_usd": 0.0,
+  "calibrated_interval_coverage": 0.8188888888888889,
+  "average_interval_width_usd": 1503.9589219087552,
+  "coverage_by_component": {
+    "electrical": 0.85,
+    "engine": 0.7847682119205298,
+    "pump": 0.8221476510067114
+  }
+}

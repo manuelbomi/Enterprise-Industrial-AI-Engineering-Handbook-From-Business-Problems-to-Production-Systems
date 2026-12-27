@@ -7,3 +7,5 @@ outputs/
 *.joblib
 .env
 mlruns/
+
+catboost_info/

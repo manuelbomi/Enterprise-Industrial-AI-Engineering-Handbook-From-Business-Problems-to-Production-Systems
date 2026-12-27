@@ -1,0 +1,50 @@
+{
+  "synthetic": true,
+  "fold_sizes": [
+    7378,
+    655,
+    655
+  ],
+  "test_prevalence": 0.05648854961832061,
+  "models": [
+    {
+      "model": "prior",
+      "AP": 0.05648854961832061,
+      "ROC_AUC": 0.5,
+      "Brier": 0.05330510971828539,
+      "precision": 0.05648854961832061,
+      "recall": 1.0,
+      "threshold": 0.05,
+      "alert_fraction": 1.0,
+      "scenario_row_value": 13850.0
+    },
+    {
+      "model": "logistic",
+      "AP": 0.41941968822168124,
+      "ROC_AUC": 0.934619085104522,
+      "Brier": 0.0444832459828828,
+      "precision": 0.09762532981530343,
+      "recall": 1.0,
+      "threshold": 0.04,
+      "alert_fraction": 0.5786259541984733,
+      "scenario_row_value": 82850.0
+    },
+    {
+      "model": "xgboost",
+      "AP": 0.3294921988280524,
+      "ROC_AUC": 0.9192687833464532,
+      "Brier": 0.04647942632436752,
+      "precision": 0.09788359788359788,
+      "recall": 1.0,
+      "threshold": 0.04,
+      "alert_fraction": 0.5770992366412214,
+      "scenario_row_value": 83100.0,
+      "first_row_log_odds_contributions": {
+        "temperature": -0.5226287245750427,
+        "vibration": -0.9998980164527893,
+        "pressure": -0.008519836701452732,
+        "bias": -2.774569511413574
+      }
+    }
+  ]
+}

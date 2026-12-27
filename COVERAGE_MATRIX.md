@@ -4,10 +4,12 @@ Read statuses literally: **executed** means someone ran the example; **documente
 
 | Business or technical thread | Existing or new entry | Evidence level | Remaining gaps |
 |---|---|---|---|
-| Hypothesis tests, control charts, capability | `chapters/01-statistics/` and `labs/industrial_statistics.py` | Expanded code; CI checks in this PR | Real measurement system and factory datasets |
-| Gauge R&R, experiment design | `labs/industrial_statistics.py` and `chapters/01-statistics/` | Deterministic synthetic examples and tests | Full crossed mixed-effects R&R, blocked DOE |
-| Reliability, Weibull and censored observations | Volume 01 | Explained; synthetic estimation example | Censored fleet survival, competing risks |
-| Six tabular ML applications | `labs/structured.py` | Previously executed on synthetic independent rows | Expanded comparison in labs/structured_study.py; CI pending; independent temporal studies, calibration and serving remain |
+| Hypothesis tests, control charts, capability | `chapters/01-statistics/` and `labs/industrial_statistics.py` | Locally executed with tests | Real measurement system and factory datasets |
+| Gauge R&R, experiment design | `labs/industrial_statistics.py` and `chapters/01-statistics/` | Balanced crossed ANOVA R&R, blocked factorial and tests executed | Unbalanced mixed-effects study, representative gauge data |
+| Reliability, Weibull and censored observations | Volume 01 | Right-censored Weibull maximum likelihood and tests executed | Representative fleet survival, competing risks |
+| Six tabular ML applications | `labs/structured.py` | Six independent projects plus shared comparison executed | Real datasets; full service/registry, event-level maintenance metrics |
+| Bayesian defect rates, energy regression | [Advanced statistics](chapters/01-statistics/advanced-labs.md) | Executed synthetic posterior and holdout regression | Time-varying/hierarchical rates, causal energy evaluation |
+| Model calibration, tuning and batch inference | [Volume 02 projects](projects/structured_ml/README.md) | Three calibration examples, supplier inner tuning, warranty conformal interval, pump TreeSHAP, scrap native artifact round trip executed | Pump calibration, wider SHAP/tuning, production runtime benchmarking |
 | FFT and hydraulic physics | `labs/statistics_signals.py` | Existing unit check and demo | Sensor calibration, streaming windows, equipment validation |
 | LSTM/CNN/autoencoders | `labs/deep_learning.py` | Prior demonstration only | Reproducible train/validation/test benchmark |
 | OpenCV and U-Net | `labs/vision.py` | Demo; previous run report has limitations | Full tests and visual datasets |
@@ -22,4 +24,6 @@ Read statuses literally: **executed** means someone ran the example; **documente
 | Business ROI, build/buy/partner, mentorship | `docs/decision-playbook.md`, Volume 13 | Reference | Worked financial models and communication scripts |
 | Seven vertical capstones | `ROADMAP.md` | Planned | Complete integrated applications |
 
-**Evidence policy:** Never mark a tool "tested" solely because a code snippet was written, an import succeeded, or a hypothetical benchmark was described. Automated CI checks verify small algorithms and invariants; they do not establish industrial field safety, model calibration or actual ROI.
+**Evidence policy:** Never mark a tool "tested" solely because a code snippet was written, an import succeeded, or a hypothetical benchmark was described. Local tests verify small algorithms and invariants; they do not establish industrial field safety, model calibration or actual ROI.
+
+See [Volumes 01–02 validation](reports/volume-01-02-validation.md) for actual metrics and reproducible commands.

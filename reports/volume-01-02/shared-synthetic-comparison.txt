@@ -1,0 +1,318 @@
+{
+  "case": "pump_failure",
+  "synthetic": true,
+  "seed": 42,
+  "split_sizes": [
+    2400,
+    800,
+    800
+  ],
+  "test_prevalence": 0.22625,
+  "results": [
+    {
+      "model": "naive",
+      "fit_seconds": 0.0009772619999921517,
+      "AP": 0.22625,
+      "ROC_AUC": 0.5,
+      "Brier": 0.1750611111111111,
+      "precision": 0.22625,
+      "recall": 1.0,
+      "threshold": 0.0,
+      "confusion": [
+        0,
+        619,
+        0,
+        181
+      ],
+      "scenario_error_cost": 30950
+    },
+    {
+      "model": "linear",
+      "fit_seconds": 0.012405966999949669,
+      "AP": 0.6567531324439282,
+      "ROC_AUC": 0.8494809843001098,
+      "Brier": 0.1203742015976799,
+      "precision": 0.4015151515151515,
+      "recall": 0.8784530386740331,
+      "threshold": 0.13967156742663292,
+      "confusion": [
+        382,
+        237,
+        22,
+        159
+      ],
+      "scenario_error_cost": 22850
+    },
+    {
+      "model": "primary",
+      "fit_seconds": 0.11484205700003258,
+      "AP": 0.6127581554568629,
+      "ROC_AUC": 0.8161265273699336,
+      "Brier": 0.1302933245897293,
+      "precision": 0.32745098039215687,
+      "recall": 0.9226519337016574,
+      "threshold": 0.08591336756944656,
+      "confusion": [
+        276,
+        343,
+        14,
+        167
+      ],
+      "scenario_error_cost": 24150
+    }
+  ]
+}
+{
+  "case": "warranty_cost",
+  "synthetic": true,
+  "seed": 42,
+  "split_sizes": [
+    2400,
+    800,
+    800
+  ],
+  "test_prevalence": null,
+  "results": [
+    {
+      "model": "naive",
+      "fit_seconds": 0.002347122999935891,
+      "MAE": 2293.177221346855,
+      "RMSE": 2800.060672044333
+    },
+    {
+      "model": "linear",
+      "fit_seconds": 0.010811547999992399,
+      "MAE": 379.322083764463,
+      "RMSE": 470.7953249894277
+    },
+    {
+      "model": "primary",
+      "fit_seconds": 0.2411842679999836,
+      "MAE": 337.75817914988795,
+      "RMSE": 425.92416151722523
+    }
+  ]
+}
+{
+  "case": "supplier_delay",
+  "synthetic": true,
+  "seed": 42,
+  "split_sizes": [
+    2400,
+    800,
+    800
+  ],
+  "test_prevalence": 0.47,
+  "results": [
+    {
+      "model": "naive",
+      "fit_seconds": 0.0004173949999994875,
+      "AP": 0.47,
+      "ROC_AUC": 0.5,
+      "Brier": 0.24909999999999996,
+      "precision": 0.47,
+      "recall": 1.0,
+      "threshold": 0.0,
+      "confusion": [
+        0,
+        424,
+        0,
+        376
+      ],
+      "scenario_error_cost": 21200
+    },
+    {
+      "model": "linear",
+      "fit_seconds": 0.005697958000041581,
+      "AP": 0.7348855671498434,
+      "ROC_AUC": 0.7545664391810518,
+      "Brier": 0.20106375544008234,
+      "precision": 0.4875491480996068,
+      "recall": 0.9893617021276596,
+      "threshold": 0.09531289847320054,
+      "confusion": [
+        33,
+        391,
+        4,
+        372
+      ],
+      "scenario_error_cost": 21550
+    },
+    {
+      "model": "primary",
+      "fit_seconds": 0.3697666079999635,
+      "AP": 0.71939043176479,
+      "ROC_AUC": 0.7394871537535127,
+      "Brier": 0.20580875434874416,
+      "precision": 0.47876447876447875,
+      "recall": 0.9893617021276596,
+      "threshold": 0.10829693917193912,
+      "confusion": [
+        19,
+        405,
+        4,
+        372
+      ],
+      "scenario_error_cost": 22250
+    }
+  ]
+}
+{
+  "case": "resale_value",
+  "synthetic": true,
+  "seed": 42,
+  "split_sizes": [
+    2400,
+    800,
+    800
+  ],
+  "test_prevalence": null,
+  "results": [
+    {
+      "model": "naive",
+      "fit_seconds": 0.0007795099999157173,
+      "MAE": 20527.83662565995,
+      "RMSE": 28743.04591998599
+    },
+    {
+      "model": "linear",
+      "fit_seconds": 0.006436363000034362,
+      "MAE": 7178.566532308133,
+      "RMSE": 10156.644167411556
+    },
+    {
+      "model": "primary",
+      "fit_seconds": 0.18337237299999742,
+      "MAE": 4025.7547449698136,
+      "RMSE": 5502.607251667849
+    }
+  ]
+}
+{
+  "case": "purchase_propensity",
+  "synthetic": true,
+  "seed": 42,
+  "split_sizes": [
+    2400,
+    800,
+    800
+  ],
+  "test_prevalence": 0.23375,
+  "results": [
+    {
+      "model": "naive",
+      "fit_seconds": 0.0006620460000021922,
+      "AP": 0.23375,
+      "ROC_AUC": 0.5,
+      "Brier": 0.1791111111111111,
+      "precision": 0.23375,
+      "recall": 1.0,
+      "threshold": 0.0,
+      "confusion": [
+        0,
+        613,
+        0,
+        187
+      ],
+      "scenario_error_cost": 30650
+    },
+    {
+      "model": "linear",
+      "fit_seconds": 0.007726545999958034,
+      "AP": 0.49996725755082455,
+      "ROC_AUC": 0.7648018424335477,
+      "Brier": 0.14847074546448444,
+      "precision": 0.28180354267310787,
+      "recall": 0.9358288770053476,
+      "threshold": 0.07231370141935187,
+      "confusion": [
+        167,
+        446,
+        12,
+        175
+      ],
+      "scenario_error_cost": 28300
+    },
+    {
+      "model": "primary",
+      "fit_seconds": 0.004835068000033971,
+      "AP": 0.49996725755082455,
+      "ROC_AUC": 0.7648018424335477,
+      "Brier": 0.14847074546448444,
+      "precision": 0.28180354267310787,
+      "recall": 0.9358288770053476,
+      "threshold": 0.07231370141935187,
+      "confusion": [
+        167,
+        446,
+        12,
+        175
+      ],
+      "scenario_error_cost": 28300
+    }
+  ]
+}
+{
+  "case": "scrap_risk",
+  "synthetic": true,
+  "seed": 42,
+  "split_sizes": [
+    2400,
+    800,
+    800
+  ],
+  "test_prevalence": 0.115,
+  "results": [
+    {
+      "model": "naive",
+      "fit_seconds": 0.0009096179999232845,
+      "AP": 0.115,
+      "ROC_AUC": 0.5,
+      "Brier": 0.10177517361111113,
+      "precision": 0.115,
+      "recall": 1.0,
+      "threshold": 0.0,
+      "confusion": [
+        0,
+        708,
+        0,
+        92
+      ],
+      "scenario_error_cost": 35400
+    },
+    {
+      "model": "linear",
+      "fit_seconds": 0.008241092000048411,
+      "AP": 0.2598246642758193,
+      "ROC_AUC": 0.7026375583394744,
+      "Brier": 0.09597198656553804,
+      "precision": 0.16790123456790124,
+      "recall": 0.7391304347826086,
+      "threshold": 0.08478276866072372,
+      "confusion": [
+        371,
+        337,
+        24,
+        68
+      ],
+      "scenario_error_cost": 28850
+    },
+    {
+      "model": "primary",
+      "fit_seconds": 0.10664872899997135,
+      "AP": 0.23824897605693499,
+      "ROC_AUC": 0.6868705477769589,
+      "Brier": 0.09767243266105652,
+      "precision": 0.19934640522875818,
+      "recall": 0.6630434782608695,
+      "threshold": 0.0923134833574295,
+      "confusion": [
+        463,
+        245,
+        31,
+        61
+      ],
+      "scenario_error_cost": 27750
+    }
+  ]
+}

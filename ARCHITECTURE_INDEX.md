@@ -21,3 +21,12 @@ Diagrams describe **reference patterns**, not an employer's existing production 
 | [Engineering leadership](images/13-business-leadership.svg) | Business-to-technical value | Pilot and measurable ROI |
 
 When adding an architecture, include: input contracts, quality/authorization gates, offline training, online inference, storage, telemetry, human review, failure path, and the decision owner.
+
+## Standalone Volume 02 reference workflows
+
+- [Hydraulic pump risk](projects/structured_ml/pump_failure/architecture.svg)
+- [Warranty estimate](projects/structured_ml/warranty_cost/architecture.svg)
+- [Supplier delay](projects/structured_ml/supplier_delay/architecture.svg)
+- [Resale appraisal](projects/structured_ml/resale_value/architecture.svg)
+- [Sales propensity](projects/structured_ml/purchase_propensity/architecture.svg)
+- [Scrap screening](projects/structured_ml/scrap_risk/architecture.svg)

@@ -76,6 +76,12 @@ Explore the [16 disciplines and technology categories](DISCIPLINE_INDEX.md), fro
 - [MLOps, security and responsible AI](chapters/12-mlops/README.md) — A model is not finished when training ends.
 - [Principal engineering and business leadership](chapters/13-business-leadership/README.md) — Start with the executive decision and measurable outcome.
 
+## Expanded learning modules — start with a real decision
+
+- [Volume 01B: advanced industrial statistics](chapters/01-statistics/advanced-labs.md) — crossed gauge R&R, blocked DOE, Bayesian quality, censored reliability and energy regression.
+- [Volume 02: six standalone industrial ML projects](projects/structured_ml/README.md) — code, mathematical explanations, diagrams, evaluation, cost assumptions and deployment scenarios.
+- [Local verification and observed comparison report](reports/volume-01-02-validation.md) — reproducible commands, real synthetic-run metrics and outstanding limitations.
+
 ## How to use this at work
 
 Read the relevant chapter, run the small lab, then use the [decision playbook](docs/decision-playbook.md) to turn the prototype into a business case. The [optional recipes](examples/optional-recipes.md) introduce specialist frameworks. The [coverage matrix](docs/coverage.md) distinguishes executed labs from reference material and future work. The [local run report](reports/local-run.txt) records observed synthetic results, not production performance.

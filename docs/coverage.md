@@ -4,8 +4,8 @@ The original conversation is represented by the six problem families, 13 chapter
 
 | Area | Status |
 |---|---|
-| Six structured ML cases | Local synthetic execution |
-| Statistics, FFT, hydraulic physics | Local synthetic execution |
+| Six structured ML cases | Six standalone projects and shared comparisons locally executed; [evidence](../reports/volume-01-02-validation.md) |
+| Statistics, FFT, hydraulic physics | Local synthetic execution; advanced statistical examples in [Volume 01B](../chapters/01-statistics/advanced-labs.md) |
 | Croston, SBA, TSB, Holt-Winters | Local execution and unit checks |
 | MILP, expected value | Local execution and unit checks |
 | LSTM, 1D CNN, dense AE, sequence AE | Local demonstration; not a validated benchmark |
