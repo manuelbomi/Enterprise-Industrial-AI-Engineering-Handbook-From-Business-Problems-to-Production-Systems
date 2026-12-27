@@ -17,8 +17,8 @@ This is an **independent, general-purpose** engineering learning repository, not
 ## Working with GitHub
 - Make changes on small named feature branches; submit pull requests with concise scope, changed paths, reproducible checks, known gaps and consequences.
 - Do not force-push, rewrite main, merge your own PR, change secrets, publish artifacts, deploy a service, incur paid cloud costs, or alter repository visibility without an explicit instruction.
-- Keep independent examples runnable from the repository root. The core dependency group should remain CPU-first and CI-friendly. Put heavyweight GPU/ROS/vendor stacks in optional isolated environments.
-- Respect code review and CI. On failures, fix the actual failure; do not bypass tests or loosen security gates to obtain a green badge.
+- Keep independent examples runnable from the repository root. The core dependency group should remain CPU-first and locally runnable. Put heavyweight GPU/ROS/vendor stacks in optional isolated environments.
+- Respect code review and local validation. On failures, fix the actual failure; do not bypass tests or loosen security gates to obtain a green badge.
 - Do not substitute hypothetical benchmarks for measured evidence. Document publication dates and compatibility for version-sensitive framework examples.
 - Public source links or citation references should support factual claims; the handbook must not impersonate company-specific internal architecture.
 
@@ -28,3 +28,6 @@ This is an **independent, general-purpose** engineering learning repository, not
 - For time-series and maintenance, split by asset/time and purge overlapping prediction horizons. No random row split unless examples explicitly simulate independent observations.
 - For classification, report prevalence, precision, recall, PR-AUC, calibration and intervention cost alongside ROC-AUC. For forecasting, use rolling-origin backtests and naïve baselines.
 - Check feature units and validate impossible measurements. Physical safety rules and operator approvals must remain outside predictive inference.
+
+## Local-only validation policy
+This reference handbook must not trigger GitHub Actions on pushes, pull requests, schedules or manual dispatch. Keep workflow examples outside `.github/workflows/`. Run tests and benchmarks locally where possible; report unexecuted examples honestly. No remote CI gate is required. Do not enable Actions without explicit owner approval. This policy applies only to this handbook.
