@@ -18,6 +18,19 @@ Supervised learning fits a function f(x) from known examples (features x, target
 - XGBoost uses gradient and curvature information with regularization; LightGBM uses histogram-based splitting and typically leaf-wise growth; CatBoost uses ordered boosting and categorical handling. These are not interchangeable guarantees of accuracy.
 - GAMs sum smooth feature effects; useful when nonlinear but interpretable relationships matter. Survival models handle time-to-event and censoring. Isolation Forest and autoencoders address unusual patterns rather than directly predicting known failure labels.
 
+## Volume 2 project roadmap
+
+| Project | Primary algorithm | Business application |
+|---|---|---|
+| Hydraulic pump failure prediction | XGBoost | Predictive maintenance |
+| Warranty claim cost estimation | CatBoost | Lifecycle services |
+| Supplier delivery delay prediction | Random Forest | Supply chain |
+| Equipment resale valuation | LightGBM | Aftermarket services |
+| Customer purchase propensity | Logistic regression | Sales and revenue growth |
+| Manufacturing scrap prediction | XGBoost | Manufacturing quality |
+
+The goal is six comprehensive, independently runnable projects. Existing shared synthetic demonstrations are the starting point, not completed production implementations.
+
 ## Six practical case studies
 
 | Case / command suffix | Target and decision | Primary model | Alternatives |
