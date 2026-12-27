@@ -1,0 +1,36 @@
+# Plain-English technical glossary
+
+| Term | What it means in practice |
+|---|---|
+| **Observation / unit of analysis** | The thing each row represents, e.g. one truck at one inspection, one weld, or one warranty claim. |
+| **Label** | The answer a supervised model learns to predict, such as a failure within seven days. It must be created from information that genuinely becomes known later. |
+| **Data leakage** | Training uses information unavailable when the real decision would be made, making evaluation unrealistically good. |
+| **Baseline** | A simpler comparator: an engineering limit, simple regression, moving average or current business rule. |
+| **SPC (statistical process control)** | Repeatedly plot process observations and ask whether observed variation exceeds expected common-cause limits. |
+| **Control limit** | Boundary computed from the behavior of a stable process to signal unusual variation; not a customer specification or a safety limit. |
+| **Specification limit** | Range the customer/engineering requirement accepts; may be narrower or wider than process control limits. |
+| **Cp / Cpk** | Measures how process spread/centering compare with specifications, **only under appropriate stability and distribution assumptions**. |
+| **Gauge R&R** | A measurement-system study separating variation caused by instrument repeatability and different operators (reproducibility). |
+| **Confidence interval** | A procedure whose intervals contain the population parameter at a stated long-run frequency under modeling assumptions. |
+| **p-value** | Probability of data at least this extreme under a particular null model; not the probability that the null is true. |
+| **Effect size** | How large a difference is in physical or financial units, not just whether it is statistically detectable. |
+| **DOE (design of experiments)** | Deliberately vary controllable factors to estimate which cause a change in the outcome. |
+| **Randomization / blocking** | Randomization limits assignment bias; blocking groups known nuisance variation (e.g. shift or material lot). |
+| **Weibull distribution** | Flexible distribution for time-to-event failures; its shape can suggest decreasing, constant or increasing hazard. |
+| **Censoring** | You stopped observing an asset before learning its true failure time, so "not failed yet" is not equivalent to infinite lifetime. |
+| **Precision / recall** | Precision: among flagged items, proportion actually positive. Recall: among true positives, proportion caught. |
+| **Calibration** | When a model says 20% risk, roughly 20% of similar cases experience the event under comparable conditions. |
+| **PR-AUC** | Area under the precision–recall curve; useful for rare events and operational alerts. |
+| **FFT** | Fast Fourier transform, an efficient way to examine signal frequencies, often after sampling/windowing. |
+| **XGBoost** | Gradient-boosted decision trees, often strong on well-designed tabular data. |
+| **LSTM / TCN** | Neural architectures for learning patterns across time; LSTM is recurrent, TCN uses temporal convolutions. |
+| **Autoencoder** | Compresses and reconstructs examples; abnormality may be inferred from reconstruction error but is not inherently a failure probability. |
+| **MILP** | Mixed-integer linear programming: optimize a linear objective subject to linear constraints, with some integer choices. |
+| **LLM / VLM** | Language model / vision-language model: valuable for text and multimodal knowledge tasks, not a universal numerical or control solver. |
+| **MLOps** | Engineering practices to version, test, deploy, monitor and roll back ML systems safely. |
+| **RAG** | Retrieval-augmented generation: search trusted sources and provide them as context to an LLM. |
+| **ROI / TCO** | Return on investment / total cost of ownership, including deployment and recurring operations rather than training alone. |
+| **SLO** | Service level objective, such as acceptable inference latency and uptime. |
+| **Champion/challenger** | Current deployed model compared with a candidate under explicit acceptance criteria. |
+
+Add links to in-depth chapter sections when the corresponding content becomes mature. This glossary is a map, not a substitute for worked lessons.
