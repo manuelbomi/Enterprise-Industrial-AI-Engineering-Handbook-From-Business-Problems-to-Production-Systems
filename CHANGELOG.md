@@ -2,7 +2,13 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
-## Unreleased — Volume 02 initial expansion
+## 2026-12-27 — Volumes 01–02 engineering labs
+- Added advanced statistics: crossed gauge R&R, blocked factorial DOE, Bayesian defect-rate estimation, censored Weibull and energy regression.
+- Added or enhanced all six standalone ML projects, including temporal/purged splits, decision economics, calibration, conformal warranty intervals, supplier inner tuning and pump TreeSHAP.
+- Added a tested local scrap artifact hand-off, six project architecture references, explanatory guides and raw synthetic benchmark records.
+- Local tests and all six standalone experiments executed; no active Actions workflows. Real-data and production integration remain outstanding.
+
+## Volume 02 initial expansion
 - Six explained business cases, shared three-way model comparison, validation-only cost threshold and regression tests.
 - Temporal datasets, calibration, SHAP and tested serving remain follow-ups.
 

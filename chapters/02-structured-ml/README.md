@@ -29,7 +29,7 @@ Supervised learning fits a function f(x) from known examples (features x, target
 | Customer purchase propensity | Logistic regression | Sales and revenue growth |
 | Manufacturing scrap prediction | XGBoost | Manufacturing quality |
 
-The goal is six comprehensive, independently runnable projects. Existing shared synthetic demonstrations are the starting point, not completed production implementations.
+All six independent synthetic projects are now runnable and locally executed. Open the [project learning guide](../../projects/structured_ml/README.md) for the code, explanations, architecture diagrams, tradeoffs and exercises. The [local validation report](../../reports/volume-01-02-validation.md) shows observed test metrics and limitations. The shared older independent-row demos remain useful for comparison. No production deployment is implied.
 
 ## Six practical case studies
 
@@ -74,7 +74,7 @@ The expanded code in [structured_study.py](../../labs/structured_study.py) separ
 
 For classifiers: average precision measures ranking under imbalance; ROC AUC measures ranking across thresholds; Brier score averages squared probability error (lower is better). Precision = TP/(TP+FP); recall = TP/(TP+FN). Choose an alert threshold on validation, never on test. The lab uses illustrative false-positive cost $50 and false-negative cost $500 for every classification case solely to demonstrate policy mechanics. Replace these with case-specific costs and include true-positive intervention expense, capacity and effectiveness. Brier is not a complete calibration assessment: plot reliability curves and fit sigmoid or isotonic calibration on a separate calibration set when needed.
 
-For regressors: MAE = mean(abs(y − prediction)); RMSE = sqrt(mean((y − prediction)^2)). RMSE penalizes large errors more. Compare models on the same held-out data. Tune on training folds or validation, not the final test. The current study uses fixed hyperparameters; a tuning experiment is a follow-up.
+For regressors: MAE = mean(abs(y − prediction)); RMSE = sqrt(mean((y − prediction)^2)). RMSE penalizes large errors more. Compare models on the same held-out data. Tune on training folds or validation, not the final test. The original shared study uses fixed hyperparameters. The independent supplier project additionally demonstrates tuning inside the outer training period, with distinct calibration, policy, and test periods.
 
 ## Production pattern
 
@@ -82,7 +82,7 @@ Source systems → timestamped validated features → model training and indepen
 
 Use SQL point-in-time joins; for each observation select the latest feature record with feature_timestamp <= decision_timestamp. Preserve schema, units, model version and score timestamp. Log MLflow parameters, dataset identifiers, metrics and artifact hashes. Package a FastAPI endpoint in Docker with a strict input schema, authentication, resource limits and health checks; batch score procurement and sales, use low-latency inference for inspection only when justified. Monitor missingness, feature drift, delayed labels, calibration, alert volume, latency and realized intervention outcomes. Roll back to a validated model or manual process when contracts fail. Do not deserialize untrusted model artifacts.
 
-SHAP can explain model contributions, not causality; compare local explanations with engineering knowledge. Optional deployment and SHAP recipes require their own versioned dependencies and validation; this installment does not claim deployed services.
+SHAP can explain model contributions, not causality; compare local explanations with engineering knowledge. The independent pump project demonstrates XGBoost TreeSHAP raw-margin reconstruction. The scrap project includes a locally executed native-model artifact round trip and strict numeric batch-input check (not a served API). Optional deployment recipes require versioned dependencies and integration validation.
 
 ## Exercises and answers
 
@@ -95,6 +95,6 @@ SHAP can explain model contributions, not causality; compare local explanations 
 
 ## Troubleshooting and next work
 
-Unexpectedly high accuracy: inspect target leakage and duplicates. Poor precision: check prevalence and threshold. Unknown categories: verify schema and use an explicit unknown policy. Slow inference: measure warm/cold latency before changing runtimes. Negative price predictions: validate domain and consider constrained targets. No measured field ROI is claimed. Full independent temporal datasets, calibration/SHAP experiments, hyperparameter tuning and tested API/container/registry deployments remain follow-up work.
+Unexpectedly high accuracy: inspect target leakage and duplicates. Poor precision: check prevalence and threshold. Unknown categories: verify schema and use an explicit unknown policy. Slow inference: measure warm/cold latency before changing runtimes. Negative price predictions: validate domain and consider constrained targets. No measured field ROI is claimed. The independent cases now include synthetic time-aware evaluation, calibration in three classification cases, conformal warranty interval expansion, training-only supplier tuning, a TreeSHAP example and a local artifact round trip. Real datasets, service/container/registry integration, event-level pump economics and wider tuning remain follow-up work.
 
 [Return to handbook](../../README.md)

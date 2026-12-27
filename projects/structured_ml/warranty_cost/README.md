@@ -4,6 +4,8 @@ A service organization needs a defensible reserve when a claim arrives, before t
 
 ## Data and architecture
 
+![Warranty workflow](architecture.svg)
+
 Intake records → feature validation → categorical model → cost quantiles → finance review → settlement monitoring.
 
 The synthetic generator includes component, region, vehicle, age (years), estimated repair hours and labor rate (dollars/hour). The target combines component cost, labor, age and random noise. Actual invoice and final labor hours are forbidden intake predictors. All observations are artificial independent claims.
@@ -20,7 +22,7 @@ P10/P90 describe a nominal 80% predictive interval, not a confidence interval on
 
     python -m projects.structured_ml.warranty_cost.run
 
-Compare with a component median baseline. The script prints MAE, quantile loss, interval coverage and crossing frequency. No measured results are claimed until execution.
+Compare with a component median baseline. The script prints MAE, signed mean error, quantile loss, interval coverage, crossing frequency and interval width. It uses separate 4,200 training, 900 calibration and 900 test claims, with a component-median comparator and conditional-mean CatBoost model.
 
 ## Business application
 
@@ -30,6 +32,18 @@ For 1000 assets with 5% claim probability and $4000 conditional mean claim cost,
 
 Use ridge with one-hot encoding or a generalized linear model as interpretable alternatives. For real claims, use time-aware splits, settlement maturity and group by vehicle. Validate currency, units and feature availability. Serve versioned predictions to finance; monitor segment errors, interval coverage and cost inflation. Fall back to component reserve rules. Keep human authorization for reserve changes.
 
-Exercise: compare quantile coverage by component and investigate crossing. Add a separate validation set for calibration before final test evaluation.
+The conformal interval uses calibration residuals s=max(0, lower-y, y-upper),
+where s is in USD. Sort them and select the ceil((n+1)×0.8)-th value
+for an 80% interval, then expand both ends by that radius. For four
+calibration scores [0,1,2,3] and target coverage 80%, rank=4 and radius
+=$3. Quantiles are sorted before this operation and the lower endpoint
+is clipped to zero because claim amounts are nonnegative. Exchangeability
+is necessary for the marginal finite-sample guarantee; it does not imply
+per-component coverage or preserved coverage after claim inflation.
 
-Status: implementation not locally executed.
+Exercise: compare coverage by component and investigate crossing; if the
+engine category falls below target, examine small sample uncertainty, costs,
+and separate calibration data before revisiting the model.
+
+Status: locally executed; [measured report](../../../reports/volume-01-02-validation.md).
+Real chronological settlement-aware validation remains future work.

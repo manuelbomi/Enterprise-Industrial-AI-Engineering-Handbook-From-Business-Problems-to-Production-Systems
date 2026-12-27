@@ -1,0 +1,147 @@
+{
+  "case": "supplier_delay",
+  "synthetic": true,
+  "fold_sizes": [
+    2875,
+    577,
+    532,
+    1274
+  ],
+  "gap_days": 45,
+  "test_prevalence": 0.22684458398744112,
+  "models": [
+    {
+      "model": "training_prior",
+      "fit_seconds": 0.0003460519999407552,
+      "ap": 0.22684458398744112,
+      "roc_auc": 0.5,
+      "raw_brier": 0.1786869980443537,
+      "calibrated_brier": 0.1786869980443537,
+      "threshold": 1.0000000000000002,
+      "alerts": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "confusion_tn_fp_fn_tp": [
+        985,
+        0,
+        289,
+        0
+      ],
+      "scenario_value": 0.0,
+      "reliability_bins": [
+        {
+          "count": 1274,
+          "mean_probability": 0.1693913043478261,
+          "event_rate": 0.22684458398744112
+        }
+      ]
+    },
+    {
+      "model": "logistic_baseline",
+      "fit_seconds": 0.006598211000095944,
+      "ap": 0.42640548481276785,
+      "roc_auc": 0.7063003881755748,
+      "raw_brier": 0.1593446405332793,
+      "calibrated_brier": 0.1612519550272223,
+      "threshold": 0.16,
+      "alerts": 554,
+      "precision": 0.3483754512635379,
+      "recall": 0.6678200692041523,
+      "confusion_tn_fp_fn_tp": [
+        624,
+        361,
+        96,
+        193
+      ],
+      "scenario_value": 1233000.0,
+      "reliability_bins": [
+        {
+          "count": 897,
+          "mean_probability": 0.11548010863449598,
+          "event_rate": 0.14604236343366778
+        },
+        {
+          "count": 321,
+          "mean_probability": 0.27048168961922087,
+          "event_rate": 0.3894080996884735
+        },
+        {
+          "count": 54,
+          "mean_probability": 0.4582275191532816,
+          "event_rate": 0.5740740740740741
+        },
+        {
+          "count": 2,
+          "mean_probability": 0.6514825099670178,
+          "event_rate": 1.0
+        }
+      ]
+    },
+    {
+      "model": "primary",
+      "fit_seconds": 0.4047604219999812,
+      "ap": 0.5216489192254979,
+      "roc_auc": 0.7385839495547399,
+      "raw_brier": 0.146351356461994,
+      "calibrated_brier": 0.14659151014548563,
+      "threshold": 0.18000000000000002,
+      "alerts": 384,
+      "precision": 0.4505208333333333,
+      "recall": 0.5986159169550173,
+      "confusion_tn_fp_fn_tp": [
+        774,
+        211,
+        116,
+        173
+      ],
+      "scenario_value": 1443000.0,
+      "reliability_bins": [
+        {
+          "count": 956,
+          "mean_probability": 0.10493270033190553,
+          "event_rate": 0.13702928870292888
+        },
+        {
+          "count": 177,
+          "mean_probability": 0.2690119371651494,
+          "event_rate": 0.3615819209039548
+        },
+        {
+          "count": 95,
+          "mean_probability": 0.4973423274011458,
+          "event_rate": 0.6421052631578947
+        },
+        {
+          "count": 44,
+          "mean_probability": 0.6699193294958995,
+          "event_rate": 0.7045454545454546
+        },
+        {
+          "count": 2,
+          "mean_probability": 0.8102166326176901,
+          "event_rate": 1.0
+        }
+      ]
+    }
+  ],
+  "assumptions": {
+    "action_cost_usd": 3000,
+    "loss_or_margin_usd": 25000,
+    "effectiveness_assumption": 0.6
+  },
+  "training_only_tuning": [
+    {
+      "min_samples_leaf": 8,
+      "inner_validation_AP": 0.4553673338604018
+    },
+    {
+      "min_samples_leaf": 18,
+      "inner_validation_AP": 0.47209014646266667
+    },
+    {
+      "min_samples_leaf": 36,
+      "inner_validation_AP": 0.4518731251876337
+    }
+  ],
+  "selected_min_samples_leaf": 18
+}

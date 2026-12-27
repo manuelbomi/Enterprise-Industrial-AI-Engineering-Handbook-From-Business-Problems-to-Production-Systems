@@ -1,0 +1,8 @@
+Baseline: 60 synthetic parts; mean=20.0033 mm
+Cp=1.70; Cpk=1.67; estimated sigma=0.0393 mm
+XmR baseline limits: [19.887, 20.120] mm
+Out-of-control positions (zero-indexed): [25, 26]
+Randomized synthetic trial: after-before=-0.315; 95% CI=(-0.6433522601111695, 0.01320471925145783); p=0.05983
+Gauge repeatability SD=0.0063 mm; operator mean difference=0.0397 mm
+Conditional Weibull 500-h failure chance at age 4000 h: 0.0416
+Hypothetical scrap business case: {'avoided_scrap_units': 6000.0, 'gross_value': 900000.0, 'net_value': 650000.0, 'roi_fraction': 2.6}

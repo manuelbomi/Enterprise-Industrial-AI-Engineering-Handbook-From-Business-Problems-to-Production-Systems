@@ -6,6 +6,8 @@
 
 ![From measurement to evidence and action](../../images/industrial-statistics-workflow.svg)
 
+**Continue with [Volume 01B: advanced industrial statistics](advanced-labs.md)** for crossed gauge R&R, randomized blocked factorial designs, Bayesian defect-rate estimation, energy regression and censored Weibull fitting. All five executable examples have a [local validation record](../../reports/volume-01-02-validation.md).
+
 ## Learning path
 
 1. Understand the observation and unit: one measured part, not a stream of repeated copies; millimeters are not centimeters.

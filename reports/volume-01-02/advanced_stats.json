@@ -1,0 +1,58 @@
+{
+  "gauge_rr": {
+    "variance_components_mm2": {
+      "repeatability": 2.5279838228360606e-05,
+      "part_operator_interaction": 1.5587818015961366e-05,
+      "operator": 5.634145521388295e-05,
+      "part": 0.004407285012381525
+    },
+    "clipped_components": [],
+    "gauge_percent_study_variation": 14.690293555979029
+  },
+  "blocked_doe": {
+    "A": {
+      "effect": 1.1894081394735396,
+      "ci95": [
+        0.9955701255081721,
+        1.3832461534389071
+      ]
+    },
+    "B": {
+      "effect": -0.8703548160436241,
+      "ci95": [
+        -1.0641928300089916,
+        -0.6765168020782566
+      ]
+    },
+    "A_times_B": {
+      "effect": 1.036538269374885,
+      "ci95": [
+        0.8427002554095175,
+        1.2303762833402525
+      ]
+    }
+  },
+  "bayesian_defect_rate": {
+    "posterior_mean": 0.017777777777777778,
+    "credible_interval_95": [
+      0.007722875768019427,
+      0.031856777405943185
+    ],
+    "probability_above_2pct": 0.32388899750609595
+  },
+  "censored_reliability": {
+    "shape": 1.9056906817288695,
+    "scale_hours": 5141.008229542637,
+    "events": 331,
+    "censored": 269
+  },
+  "energy_regression": {
+    "coefficients_intercept_units_temperature": [
+      71.46171242495964,
+      2.5698727502578076,
+      2.987498880605849
+    ],
+    "holdout_mae_kwh": 12.379806150453735,
+    "baseline_mae_kwh": 79.37817607366935
+  }
+}

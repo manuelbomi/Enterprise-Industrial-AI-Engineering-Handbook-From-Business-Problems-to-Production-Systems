@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "contract": "scrap-risk-v1",
+  "rows": 10,
+  "max_roundtrip_error": 0.0,
+  "artifact_bytes": 172822
+}

@@ -1,0 +1,32 @@
+{
+  "case": "resale_value",
+  "synthetic": true,
+  "train_rows": 2895,
+  "test_rows": 1257,
+  "models": [
+    {
+      "model": "median",
+      "fit_seconds": 0.0010010299999976269,
+      "mae_usd": 19155.552571374843,
+      "rmse_usd": 25231.344112770967,
+      "mean_signed_error_usd": -2768.5751568912674,
+      "older_equipment_mae_usd": 15990.82588216718
+    },
+    {
+      "model": "ridge",
+      "fit_seconds": 0.006978490999983933,
+      "mae_usd": 6652.7442592538655,
+      "rmse_usd": 8428.460086916715,
+      "mean_signed_error_usd": 1143.8799884527016,
+      "older_equipment_mae_usd": 6533.335575773089
+    },
+    {
+      "model": "primary",
+      "fit_seconds": 0.15515136599998414,
+      "mae_usd": 3602.790789368701,
+      "rmse_usd": 4535.520902086578,
+      "mean_signed_error_usd": 415.00260951768524,
+      "older_equipment_mae_usd": 3285.9520411138988
+    }
+  ]
+}
