@@ -26,7 +26,10 @@ Use: **business goal → baseline → data contract → assumptions → math →
 `python -m pytest -q`
 `python -m labs.industrial_statistics`
 
-Optional GPU/ROS/cloud stacks should have their own dependency files and tests; do not force expensive vendor SDKs into the core CI environment. Keep experimental notebooks out of the core import path.
+Optional GPU/ROS/cloud stacks should have their own dependency files and tests; do not force expensive vendor SDKs into the core local environment. Keep experimental notebooks out of the core import path.
 
 ## Style
 Prefer simple, complete equations, concrete numbers, SVG diagrams, and comments explaining WHY. Avoid self-congratulatory hype, jargon without definition, and unverified accuracy/ROI statements.
+
+## Local-only validation policy
+This reference handbook must not trigger GitHub Actions on pushes, pull requests, schedules or manual dispatch. Keep workflow examples outside `.github/workflows/`. Run tests and benchmarks locally where possible; report unexecuted examples honestly. No remote CI gate is required. Do not enable Actions without explicit owner approval. This policy applies only to this handbook.
