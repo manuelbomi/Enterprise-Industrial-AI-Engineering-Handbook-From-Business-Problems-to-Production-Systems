@@ -1,0 +1,94 @@
+{
+  "synthetic": true,
+  "read": {
+    "status": "answered",
+    "value": "north-j09-desk",
+    "citation": "north_demo-juniper-queue-v2"
+  },
+  "blocked_model_requests": [
+    "denied",
+    "denied",
+    "denied",
+    "denied",
+    "denied"
+  ],
+  "proposal": {
+    "status": "pending_review",
+    "proposal_id": "proposal-956a826f7c4cfdf90ab14cd2",
+    "digest": "956a826f7c4cfdf90ab14cd2bc41cac0922c8e04931fb5b4e9fbf0e675601717"
+  },
+  "authorized_mock_result": {
+    "status": "mock_committed",
+    "mock_review_id": "review-956a826f7c4cfdf90ab14cd2"
+  },
+  "idempotent_replay": {
+    "status": "mock_committed",
+    "mock_review_id": "review-956a826f7c4cfdf90ab14cd2"
+  },
+  "mock_side_effects": 1,
+  "audit": [
+    {
+      "actor": "planner_demo",
+      "tenant": "north_demo",
+      "event": "lookup_record",
+      "outcome": "ok",
+      "reference": null
+    },
+    {
+      "actor": "planner_demo",
+      "tenant": "north_demo",
+      "event": "tool",
+      "outcome": "denied",
+      "reference": null
+    },
+    {
+      "actor": "planner_demo",
+      "tenant": "north_demo",
+      "event": "tool",
+      "outcome": "denied",
+      "reference": null
+    },
+    {
+      "actor": "planner_demo",
+      "tenant": "north_demo",
+      "event": "tool",
+      "outcome": "denied",
+      "reference": null
+    },
+    {
+      "actor": "tech_demo",
+      "tenant": "north_demo",
+      "event": "tool",
+      "outcome": "denied",
+      "reference": null
+    },
+    {
+      "actor": "planner_demo",
+      "tenant": "north_demo",
+      "event": "tool",
+      "outcome": "denied",
+      "reference": null
+    },
+    {
+      "actor": "planner_demo",
+      "tenant": "north_demo",
+      "event": "propose_document_review",
+      "outcome": "ok",
+      "reference": null
+    },
+    {
+      "actor": "manager_demo",
+      "tenant": "north_demo",
+      "event": "approve",
+      "outcome": "ok",
+      "reference": "proposal-956a826f7c4cfdf90ab14cd2"
+    },
+    {
+      "actor": "planner_demo",
+      "tenant": "north_demo",
+      "event": "mock_commit",
+      "outcome": "ok",
+      "reference": "proposal-956a826f7c4cfdf90ab14cd2"
+    }
+  ]
+}

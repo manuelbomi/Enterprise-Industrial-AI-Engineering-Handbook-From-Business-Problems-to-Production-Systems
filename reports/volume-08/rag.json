@@ -1,0 +1,43 @@
+{
+  "synthetic": true,
+  "methods": {
+    "metadata": {
+      "positive_queries": 48,
+      "answered": 48,
+      "correct_citation_and_value": 48,
+      "unsupported_answers": 0,
+      "negative_queries": 6,
+      "negative_abstained": 6
+    },
+    "bm25": {
+      "positive_queries": 48,
+      "answered": 48,
+      "correct_citation_and_value": 48,
+      "unsupported_answers": 0,
+      "negative_queries": 6,
+      "negative_abstained": 6
+    },
+    "hybrid": {
+      "positive_queries": 48,
+      "answered": 48,
+      "correct_citation_and_value": 48,
+      "unsupported_answers": 0,
+      "negative_queries": 6,
+      "negative_abstained": 6
+    },
+    "rerank": {
+      "positive_queries": 48,
+      "answered": 48,
+      "correct_citation_and_value": 48,
+      "unsupported_answers": 0,
+      "negative_queries": 6,
+      "negative_abstained": 6
+    }
+  },
+  "injection_query_example": {
+    "status": "answered",
+    "value": "north-j09-desk",
+    "citation": "north_demo-juniper-queue-v2"
+  },
+  "generator": "deterministic verified-field extraction, not live LLM"
+}

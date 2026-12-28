@@ -1,0 +1,64 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "training_queries": 96,
+  "train_documents": 48,
+  "steps": 120,
+  "dimension": 48,
+  "tokenizer_vocab": 380,
+  "train_families": [
+    "alder",
+    "birch",
+    "cedar",
+    "dogwood",
+    "elm",
+    "fir",
+    "ginkgo",
+    "hemlock"
+  ],
+  "test_families": [
+    "juniper",
+    "larch",
+    "maple",
+    "willow"
+  ],
+  "untrained_bert_faiss": {
+    "recall_at_1": 0.0625,
+    "recall_at_3": 0.125,
+    "recall_at_5": 0.1875,
+    "mrr_at_5": 0.10833333333333334,
+    "queries": 48,
+    "unauthorized_candidates": 0
+  },
+  "trained_bert_faiss": {
+    "recall_at_1": 0.125,
+    "recall_at_3": 0.3958333333333333,
+    "recall_at_5": 0.625,
+    "mrr_at_5": 0.2951388888888889,
+    "queries": 48,
+    "unauthorized_candidates": 0
+  },
+  "loss_trace": [
+    {
+      "step": 1,
+      "training_loss": 2.708352565765381
+    },
+    {
+      "step": 30,
+      "training_loss": 0.012966770678758621
+    },
+    {
+      "step": 60,
+      "training_loss": 0.0031752903014421463
+    },
+    {
+      "step": 90,
+      "training_loss": 0.002993397880345583
+    },
+    {
+      "step": 120,
+      "training_loss": 0.0021062414161860943
+    }
+  ],
+  "model_weights_committed": false
+}

@@ -1,0 +1,53 @@
+{
+  "synthetic": true,
+  "documents": 218,
+  "train_families": [
+    "alder",
+    "birch",
+    "cedar",
+    "dogwood",
+    "elm",
+    "fir",
+    "ginkgo",
+    "hemlock"
+  ],
+  "test_families": [
+    "juniper",
+    "larch",
+    "maple",
+    "willow"
+  ],
+  "training_pairs": 2304,
+  "positive_pairs": 96,
+  "training_queries": 96,
+  "metrics": {
+    "bm25": {
+      "recall_at_1": 0.6666666666666666,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.7777777777777777,
+      "queries": 48
+    },
+    "lsa": {
+      "recall_at_1": 0.5833333333333334,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.7881944444444443,
+      "queries": 48
+    },
+    "hybrid": {
+      "recall_at_1": 0.6666666666666666,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.8263888888888888,
+      "queries": 48
+    },
+    "rerank": {
+      "recall_at_1": 0.3333333333333333,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.611111111111111,
+      "queries": 48
+    }
+  }
+}

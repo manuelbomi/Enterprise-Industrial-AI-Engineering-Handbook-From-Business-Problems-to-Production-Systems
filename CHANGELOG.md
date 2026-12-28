@@ -2,6 +2,12 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
+## 2026-12-28 UTC — Volume 08 enterprise language, knowledge and bounded agents
+- Added permission-aware synthetic versioned corpus, chunking, BM25/LSA/RRF/reranking, citation verification and graph retrieval.
+- Executed real scratch Hugging Face BERT/SentenceTransformer/FAISS, full SFT and PEFT LoRA, ViT closed-answer visual QA and quantized matrix comparison; retained weak held-out results.
+- Tested actual LangGraph state workflow and local MCP client/server, strict tool gateway and mock authorization/replay, FastAPI scoped cache and revocation; added 22 tests (86 total passing).
+- Added comprehensive math/model/serving and enterprise security/ROI guides, architecture/diagnostics, raw benchmarks and local-only setup. No live model/provider deployment or GitHub Actions.
+
 ## 2026-12-28 UTC — Volume 07 operations research and optimization
 - Added first-principles LP/MILP, production lot economics and multi-objective constraints, shared independent model audit and enumeration, local SciPy/PuLP/Pyomo/opt-in Gurobi equivalence.
 - Tested CP-SAT schedules, OR-Tools vehicle routing with tiny exact oracle, transportation LP, sourcing, workforce and optional maintenance risk economics.

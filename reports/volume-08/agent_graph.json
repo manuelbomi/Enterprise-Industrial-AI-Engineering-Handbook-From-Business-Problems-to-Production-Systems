@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "read_only": {
+    "status": "answered",
+    "value": "north-j09-desk",
+    "citation": "north_demo-juniper-queue-v2"
+  },
+  "pending_only": {
+    "status": "pending_review",
+    "proposal_id": "proposal-5bbe624420053c63c0b63384",
+    "digest": "5bbe624420053c63c0b63384ff84172f3251913e7d0749f5c2aa5881b16d8194"
+  },
+  "abstention": {
+    "status": "abstain",
+    "value": null,
+    "citation": null
+  },
+  "actual_mock_commits": 0,
+  "planner": "deterministic; LangGraph used for orchestration, not a live LLM multi-agent claim"
+}
