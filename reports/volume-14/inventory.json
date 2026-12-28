@@ -1,0 +1,189 @@
+{
+  "seed": 1421,
+  "sku_count": 3,
+  "months_per_sku": 96,
+  "point_forecasts": {
+    "dense-01": {
+      "selected": "naive",
+      "validation_absolute_error": {
+        "naive": 70.0,
+        "mean": 114.20820707070708,
+        "seasonal_naive": 90.0,
+        "SES": 79.50557418929957,
+        "Croston": 78.09728395216311,
+        "SBA": 97.53877565246867,
+        "TSB": 78.09728395216311
+      },
+      "test_actual_units": 290.0,
+      "test_absolute_error": {
+        "naive": 31.0
+      }
+    },
+    "seasonal-01": {
+      "selected": "seasonal_naive",
+      "validation_absolute_error": {
+        "naive": 154.0,
+        "mean": 99.13228114478116,
+        "seasonal_naive": 52.0,
+        "SES": 155.23835268395516,
+        "Croston": 122.44262132784505,
+        "SBA": 131.09834323820593,
+        "TSB": 122.44262132784505
+      },
+      "test_actual_units": 231.0,
+      "test_absolute_error": {
+        "naive": 70.0,
+        "seasonal_naive": 56.0
+      }
+    },
+    "lumpy-01": {
+      "selected": "SES",
+      "validation_absolute_error": {
+        "naive": 33.0,
+        "mean": 19.517760942760944,
+        "seasonal_naive": 21.0,
+        "SES": 19.517760794712196,
+        "Croston": 24.980724567277033,
+        "SBA": 23.48265211054933,
+        "TSB": 21.776925088693595
+      },
+      "test_actual_units": 0.0,
+      "test_absolute_error": {
+        "naive": 0.0,
+        "SES": 11.392856994457153
+      }
+    }
+  },
+  "point_fallbacks": [
+    {
+      "sku": "lumpy-01",
+      "origin": 84,
+      "method": "SES",
+      "fallback": "mean"
+    }
+  ],
+  "scenario_count_per_origin": 24,
+  "planning": [
+    {
+      "origin": 84,
+      "stock": [
+        31,
+        21,
+        3
+      ],
+      "actual_demand": [
+        136.0,
+        125.0,
+        0.0
+      ],
+      "baseline_order": [
+        95,
+        80,
+        10
+      ],
+      "candidate_order": [
+        90,
+        95,
+        0
+      ],
+      "baseline_realized": {
+        "n_scenarios": 1,
+        "order_units": [
+          95,
+          80,
+          10
+        ],
+        "purchase_usd": 1875.0,
+        "storage_units": 240.0,
+        "average_cost_usd": 3507.0,
+        "worst_cost_usd": 3507.0,
+        "empirical_cvar_usd": 3507.0,
+        "fill_rate": 0.8697318007662835,
+        "average_unmet_units": 34.0,
+        "average_leftover_units": 13.0,
+        "mean_total_demand_units": 261.0
+      },
+      "candidate_realized": {
+        "n_scenarios": 1,
+        "order_units": [
+          90,
+          95,
+          0
+        ],
+        "purchase_usd": 1855.0,
+        "storage_units": 240.0,
+        "average_cost_usd": 2887.0,
+        "worst_cost_usd": 2887.0,
+        "empirical_cvar_usd": 2887.0,
+        "fill_rate": 0.9080459770114943,
+        "average_unmet_units": 24.0,
+        "average_leftover_units": 3.0,
+        "mean_total_demand_units": 261.0
+      }
+    },
+    {
+      "origin": 90,
+      "stock": [
+        31,
+        22,
+        1
+      ],
+      "actual_demand": [
+        154.0,
+        106.0,
+        0.0
+      ],
+      "baseline_order": [
+        100,
+        85,
+        0
+      ],
+      "candidate_order": [
+        115,
+        70,
+        0
+      ],
+      "baseline_realized": {
+        "n_scenarios": 1,
+        "order_units": [
+          100,
+          85,
+          0
+        ],
+        "purchase_usd": 1835.0,
+        "storage_units": 239.0,
+        "average_cost_usd": 2716.0,
+        "worst_cost_usd": 2716.0,
+        "empirical_cvar_usd": 2716.0000000000005,
+        "fill_rate": 0.9115384615384615,
+        "average_unmet_units": 23.0,
+        "average_leftover_units": 2.0,
+        "mean_total_demand_units": 260.0
+      },
+      "candidate_realized": {
+        "n_scenarios": 1,
+        "order_units": [
+          115,
+          70,
+          0
+        ],
+        "purchase_usd": 1805.0,
+        "storage_units": 239.0,
+        "average_cost_usd": 2813.0,
+        "worst_cost_usd": 2813.0,
+        "empirical_cvar_usd": 2813.0,
+        "fill_rate": 0.9153846153846154,
+        "average_unmet_units": 22.0,
+        "average_leftover_units": 1.0,
+        "mean_total_demand_units": 260.0
+      }
+    }
+  ],
+  "ledger": {
+    "pending_human_review": 4,
+    "deduplicated_retries": 4,
+    "external_actions": 0
+  },
+  "note": "Point forecast comparison is separate from Volume 06 empirical paths used by MILP; no neural claims.",
+  "local_wall_seconds": 1.7183235670001977
+}

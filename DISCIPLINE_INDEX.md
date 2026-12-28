@@ -114,3 +114,5 @@ These are learning targets, not claims that all topics have executable implement
 [Expanded MLOps, DevSecOps and LLMOps](projects/mlops/README.md): tested local lifecycle, governance and optional framework recipes.
 
 [Expanded principal engineering and leadership](projects/principal_engineering/README.md): business economics, prioritization, sourcing, causal-pilot evidence, communication and mentorship.
+
+[Volume 14 integrated capstones](projects/capstones/README.md) combine the disciplines into seven locally executable vertical slices.

@@ -1,0 +1,110 @@
+{
+  "sizes": [
+    300,
+    100,
+    150
+  ],
+  "durable_test_windows": 150,
+  "deduplicated_window_replays": 150,
+  "seeds": [
+    1401,
+    1402,
+    1403
+  ],
+  "validation": {
+    "prior": {
+      "n": 100,
+      "threshold": 0.05,
+      "prevalence": 0.25,
+      "precision": 0.25,
+      "recall": 1.0,
+      "ap": 0.25,
+      "roc_auc": 0.5,
+      "brier": 0.18821111111111105,
+      "reviews": 100,
+      "fp": 75,
+      "fn": 0,
+      "error_cost_usd": 3750
+    },
+    "xgboost": {
+      "n": 100,
+      "threshold": 0.05,
+      "prevalence": 0.25,
+      "precision": 0.27586206896551724,
+      "recall": 0.96,
+      "ap": 0.4052911487184841,
+      "roc_auc": 0.6122666666666667,
+      "brier": 0.19308846576129335,
+      "reviews": 87,
+      "fp": 63,
+      "fn": 1,
+      "error_cost_usd": 3650
+    },
+    "lstm": {
+      "n": 100,
+      "threshold": 0.05,
+      "prevalence": 0.25,
+      "precision": 0.2840909090909091,
+      "recall": 1.0,
+      "ap": 0.47490047321940204,
+      "roc_auc": 0.7237333333333333,
+      "brier": 0.1683542409625391,
+      "reviews": 88,
+      "fp": 63,
+      "fn": 0,
+      "error_cost_usd": 3150
+    }
+  },
+  "holdout": {
+    "prior": {
+      "n": 150,
+      "threshold": 0.05,
+      "prevalence": 0.3333333333333333,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "ap": 0.3333333333333333,
+      "roc_auc": 0.5,
+      "brier": 0.23432222222222213,
+      "reviews": 150,
+      "fp": 100,
+      "fn": 0,
+      "error_cost_usd": 5000
+    },
+    "xgboost": {
+      "n": 150,
+      "threshold": 0.05,
+      "prevalence": 0.3333333333333333,
+      "precision": 0.3546099290780142,
+      "recall": 1.0,
+      "ap": 0.5446246263293119,
+      "roc_auc": 0.6894999999999999,
+      "brier": 0.21892365342621437,
+      "reviews": 141,
+      "fp": 91,
+      "fn": 0,
+      "error_cost_usd": 4550
+    },
+    "lstm": {
+      "n": 150,
+      "threshold": 0.05,
+      "prevalence": 0.3333333333333333,
+      "precision": 0.36231884057971014,
+      "recall": 1.0,
+      "ap": 0.5791729759896233,
+      "roc_auc": 0.7387999999999999,
+      "brier": 0.2010974274476097,
+      "reviews": 138,
+      "fp": 88,
+      "fn": 0,
+      "error_cost_usd": 4400
+    }
+  },
+  "policy_selected_on_validation": "lstm",
+  "ledger": {
+    "pending_human_review": 138,
+    "deduplicated_retries": 138,
+    "external_actions": 0
+  },
+  "note": "LSTM pressure/temp sequences; XGB adds spectral features. Not an architecture-only comparison.",
+  "local_wall_seconds": 7.892779897000082
+}

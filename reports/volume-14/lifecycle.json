@@ -1,0 +1,62 @@
+{
+  "sizes": [
+    800,
+    200,
+    200
+  ],
+  "seeds": [
+    1441,
+    1442,
+    1443
+  ],
+  "holdout": {
+    "warranty_conditional_cost": {
+      "baseline": {
+        "mae_usd": 556.9267089525958,
+        "rmse_usd": 691.6934521287915
+      },
+      "model": {
+        "mae_usd": 279.88813074629974,
+        "rmse_usd": 337.75494617460373
+      },
+      "interval_radius_usd": 482.7220749525218,
+      "empirical_90_interval_coverage": 0.815
+    },
+    "resale_price": {
+      "baseline": {
+        "mae_usd": 11462.859104910242,
+        "rmse_usd": 13575.435808948047
+      },
+      "model": {
+        "mae_usd": 2714.0604170887136,
+        "rmse_usd": 3354.156627603771
+      },
+      "interval_radius_usd": 5316.650829247112,
+      "empirical_90_interval_coverage": 0.905
+    }
+  },
+  "retrieval": {
+    "allowed": {
+      "status": "answered",
+      "value": "north-j09-desk",
+      "citation": "north_demo-juniper-queue-v2"
+    },
+    "role_denied": {
+      "status": "abstain",
+      "value": null,
+      "citation": null
+    },
+    "action_denied": {
+      "status": "abstain",
+      "value": null,
+      "citation": null
+    }
+  },
+  "ledger": {
+    "pending_human_review": 10,
+    "deduplicated_retries": 10,
+    "external_actions": 0
+  },
+  "boundary": "Conditional warranty severity is not claim probability or actual liability; RAG is extractive and fictional.",
+  "local_wall_seconds": 0.37679290900018714
+}

@@ -1,0 +1,15 @@
+# CPU-first, compatibility ranges not a production lock; approved mirrors only.
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.3
+pandas>=2
+statsmodels>=0.14
+PyWavelets>=1.5
+xgboost>=2
+catboost>=1.2
+lightgbm>=4
+torch>=2
+opencv-python-headless>=4.8
+jsonschema>=4
+cryptography>=42
+pytest>=7

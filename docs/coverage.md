@@ -25,3 +25,5 @@ Future work: real public dataset adapters, full temporal backtests, calibrated p
 Volume 12 expanded: [MLOps / DevSecOps / LLMOps](../projects/mlops/README.md), [local evidence](../reports/volume-12-validation.md). Optional vendor tools remain reference-only.
 
 Volume 13 expanded: [business strategy and principal engineering](../projects/principal_engineering/README.md), [local evidence](../reports/volume-13-validation.md). Financial and pilot outputs synthetic, not real operating outcomes.
+
+Volume 14 expanded: [seven local capstone slices](../projects/capstones/README.md), [validation](../reports/volume-14-validation.md). Actual external business interfaces and field qualification remain future integrations.

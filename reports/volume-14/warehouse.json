@@ -1,0 +1,210 @@
+{
+  "fleet": {
+    "synthetic": true,
+    "allocation": {
+      "assignment": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "optimal_pickup_steps": 3,
+      "fifo_pickup_steps": 19
+    },
+    "independent_shortest_paths": {
+      "valid": false,
+      "vertex_conflicts": 1,
+      "swap_conflicts": 0,
+      "invalid_moves": 0,
+      "makespan_ticks": 6,
+      "total_arrival_ticks": 16,
+      "wait_ticks": 0
+    },
+    "prioritized_reservations": {
+      "valid": true,
+      "vertex_conflicts": 0,
+      "swap_conflicts": 0,
+      "invalid_moves": 0,
+      "makespan_ticks": 8,
+      "total_arrival_ticks": 18,
+      "wait_ticks": 0
+    },
+    "corridor_exchange_no_plan": true,
+    "paths": [
+      [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ]
+      ]
+    ]
+  },
+  "localization": {
+    "seed": 1451,
+    "scenario": "degraded",
+    "metrics": {
+      "wheel_only": {
+        "position_rmse_m": 14.110024350100431,
+        "position_p95_m": 22.958668072996556,
+        "heading_rmse_deg": 108.92192479361057,
+        "final_position_error_m": 24.64305970679298
+      },
+      "ekf_gated": {
+        "position_rmse_m": 0.095722895577774,
+        "position_p95_m": 0.16339160150024123,
+        "heading_rmse_deg": 1.6647189923752892,
+        "final_position_error_m": 0.008750486156101129
+      },
+      "ekf_ungated": {
+        "position_rmse_m": 0.264555321299911,
+        "position_p95_m": 0.4355605251868766,
+        "heading_rmse_deg": 4.516884724275539,
+        "final_position_error_m": 0.16266490517863855
+      }
+    },
+    "gate": {
+      "accepted": 82,
+      "rejected": 2,
+      "injected_outliers": 2,
+      "rejected_outliers": 2,
+      "mean_nis_all": 11.898995601012283,
+      "mean_pose_nees": 1.5287158306414121,
+      "max_position_covariance_trace_m2": 0.04133516272153505
+    }
+  },
+  "recoverable_mission": {
+    "synthetic": true,
+    "closure": false,
+    "reached_goal": true,
+    "goal": [
+      36,
+      52
+    ],
+    "last_cell": [
+      36,
+      52
+    ],
+    "abstract_steps": 81,
+    "denied_or_no_step_ticks": 10,
+    "replans": 1,
+    "blocked_injected_fault_ticks": 4,
+    "denied_progressions": 0
+  },
+  "closed_aisle_mission": {
+    "synthetic": true,
+    "closure": true,
+    "reached_goal": false,
+    "goal": [
+      36,
+      52
+    ],
+    "last_cell": [
+      11,
+      6
+    ],
+    "abstract_steps": 10,
+    "denied_or_no_step_ticks": 6,
+    "replans": 1,
+    "blocked_injected_fault_ticks": 1,
+    "denied_progressions": 0
+  },
+  "ledger": {
+    "pending_human_review": 1,
+    "deduplicated_retries": 1,
+    "external_actions": 0
+  },
+  "boundary": "Abstract grid and independent synthetic fault gate; not ROS or safety-rated control.",
+  "local_wall_seconds": 0.7459104849999676
+}
