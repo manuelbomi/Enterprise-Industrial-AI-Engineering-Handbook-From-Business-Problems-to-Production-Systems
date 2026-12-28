@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "origins": [
+    84,
+    90
+  ],
+  "horizon": 6,
+  "framework": "prophet",
+  "metrics": {
+    "Prophet": {
+      "model": {
+        "n": 72,
+        "MAE": 5.925226710390749,
+        "RMSE": 7.44806979055571,
+        "WAPE": 0.1385117932299136,
+        "bias_units": -0.036331352869141034,
+        "MASE": 0.8137295558685046,
+        "MASE_defined_n": 72,
+        "actual_units": 3080.0,
+        "fallback_rows": 0
+      },
+      "same_rows_seasonal_naive": {
+        "n": 72,
+        "MAE": 8.51388888888889,
+        "RMSE": 10.519162408565512,
+        "WAPE": 0.19902597402597402,
+        "bias_units": -1.625,
+        "MASE": 1.131778110760962,
+        "MASE_defined_n": 72,
+        "actual_units": 3080.0,
+        "fallback_rows": 0
+      },
+      "sku_count": 6,
+      "segments": [
+        "dense",
+        "seasonal"
+      ]
+    }
+  },
+  "wall_seconds": 4.033288184999492
+}

@@ -1,0 +1,16 @@
+# Optional isolated CPU forecasting environment, tested on Python 3.12.
+# Install the CPU torch wheel separately (see projects/forecasting/README.md).
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.10.0
+statsmodels==0.15.0
+matplotlib==3.11.2
+statsforecast==2.1.1
+prophet==1.6.0
+darts==0.48.1
+neuralforecast==3.4.1
+gluonts[torch]==0.17.0
+pytorch-forecasting==1.8.0
+lightning==2.6.6
+pytorch-lightning==2.6.6

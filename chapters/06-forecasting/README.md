@@ -2,6 +2,10 @@
 
 A forecast is not a purchase order.
 
+## Full learning volume
+
+Start with [Volume 06: Forecasting and probabilistic analytics](../../projects/forecasting/README.md). Includes mathematical explanations, commented runnable code, five synthetic demand regimes, rolling backtests, joint uncertainty, actual framework execution, deployment patterns, economic simulation, architecture/diagnostics, practice and troubleshooting. See [measured results](../../reports/volume-06-validation.md).
+
 ## What you will learn
 
 Croston, SBA, TSB, SES, Holt, Holt-Winters, SARIMA, Prophet, DeepAR, N-HiTS, TFT, Darts, PyTorch Forecasting, StatsForecast.

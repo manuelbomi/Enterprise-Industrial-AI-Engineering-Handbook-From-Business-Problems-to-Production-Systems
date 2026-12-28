@@ -6,11 +6,12 @@ The original conversation is represented by the six problem families, 13 chapter
 |---|---|
 | Six structured ML cases | Six standalone projects and shared comparisons locally executed; [evidence](../reports/volume-01-02-validation.md) |
 | Statistics, FFT, hydraulic physics | Local synthetic execution; advanced statistical examples in [Volume 01B](../chapters/01-statistics/advanced-labs.md) |
-| Croston, SBA, TSB, Holt-Winters | Local execution and unit checks |
+| Croston, SBA, TSB, ETS/SARIMA, global XGB and uncertainty | Rolling execution and inventory simulation; [Volume 06 evidence](../reports/volume-06-validation.md) |
+| DeepAR, N-HiTS, TFT, Darts, Prophet, StatsForecast | Actual CPU experiments on synthetic panel; no real ERP/production integration |
 | MILP, expected value | Local execution and unit checks |
 | LSTM, GRU, 1D CNN, TCN, dense/sequence AE | Local synthetic model comparisons, separate PyTorch/Keras; [evidence](../reports/volume-03-05-validation.md) |
 | OpenCV, TorchVision and U-Net | Local synthetic calibration, classification, shape/mask and box comparison |
-| Specialist vision, forecasting, robotics, cloud and serving frameworks | Optional recipes; synthetic YOLO/COCO export executed, full specialist runtimes not integration-tested |
+| Specialist vision, robotics, cloud and serving frameworks | Optional recipes; synthetic YOLO/COCO export executed, full specialist runtimes not integration-tested |
 | Enterprise leadership, governance and ROI | Reference guidance |
 
 Corrections to earlier discussion: the Croston example yields 3.7375 and SBA 3.36375. The production MILP optimum is 15 and 30 units, $285,000 margin. For the two-job welding/painting/assembly example, B-first gives a 15-hour schedule rather than the previously stated 16-hour optimum.

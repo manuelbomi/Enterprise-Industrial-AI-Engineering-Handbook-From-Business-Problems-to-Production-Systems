@@ -36,3 +36,8 @@ When adding an architecture, include: input contracts, quality/authorization gat
 - [Telemetry and condition monitoring](projects/signal_iot/architecture.svg), [generated waveform and spectrum](projects/signal_iot/spectral-example.svg)
 - [Fleet sequence and anomaly review](projects/sequence_models/architecture.svg)
 - [Vision inspection and fallback](projects/industrial_vision/architecture.svg), [generated surface, true mask and residual](projects/industrial_vision/surface-example.svg)
+
+## Volume 06 — demand, uncertainty and replenishment
+
+- [Forecast-to-decision workflow](projects/forecasting/architecture.svg)
+- [Generated demand patterns and uncertainty diagnostics](projects/forecasting/diagnostics.svg)

@@ -98,3 +98,5 @@ These are learning targets, not claims that all topics have executable implement
 - [Signal processing and industrial IoT](projects/signal_iot/README.md)
 - [Deep learning and anomaly detection](projects/sequence_models/README.md)
 - [Industrial computer vision and specialist recipes](projects/industrial_vision/README.md)
+
+**Forecasting deep dive:** [Volume 06](projects/forecasting/README.md) includes statistical, global XGB, DeepAR, N-HiTS, TFT, Darts, Prophet, StatsForecast, uncertainty scoring and inventory economics; all listed forecasting frameworks were locally executed in the synthetic experiment.
