@@ -41,3 +41,9 @@ When adding an architecture, include: input contracts, quality/authorization gat
 
 - [Forecast-to-decision workflow](projects/forecasting/architecture.svg)
 - [Generated demand patterns and uncertainty diagnostics](projects/forecasting/diagnostics.svg)
+
+## Volume 07 — constrained decisions and simulation
+
+- [Forecast/constraints → solve → independent audit → approved proposal](projects/optimization/architecture.svg)
+- [Measured LP feasible region, CP-SAT schedule, inventory and queue diagnostics](projects/optimization/diagnostics.svg)
+- [Production, procurement and scheduling design patterns](projects/optimization/systems-design.md)

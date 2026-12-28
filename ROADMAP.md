@@ -12,7 +12,7 @@ This is the **master plan**, not a claim that every section is already implement
 | 04 | Deep learning and sequences | Asset/time isolated PyTorch LSTM/GRU/CNN/TCN, Keras, XGBoost/logistic, healthy-only AE/PCA/IForest executed | Event-level metrics, calibrated probabilities, real RUL/survival, full PINN/VAE and deployment |
 | 05 | Industrial computer vision | OpenCV calibration, U-Net, TorchVision classifier/box ops, educational anomaly analogues, synthetic YOLO/COCO export executed | Real dataset and full YOLO/RT-DETR/MMDetection/Anomalib/TAO, runtime benchmarks |
 | 06 | Forecasting and uncertainty | Executed rolling statistical, global XGB, probabilistic paths, inventory policy; actual StatsForecast, Darts, Prophet, DeepAR, N-HiTS and TFT | Approved ERP data, segment calibration, cold-start, larger tuning, joint supplier lead scenarios and constrained optimization |
-| 07 | Operations research | SciPy MILP production demo | CP-SAT scheduling, stochastic inventory MILP, simulation and solver validation |
+| 07 | Operations research | Tested LP/MILP, CP-SAT scheduling, sourcing, workforce, transportation/routing, maintenance, Volume 06 forecast-driven two-stage stochastic/robust/CVaR inventory, SimPy queueing and toy MPC; SciPy/PuLP/Pyomo/opt-in Gurobi | Correlated variable-lead, sequential/multiechelon inventory, stronger baselines, large-scale constraints, real ERP/MES and field validation |
 | 08 | LLMs, RAG, VLMs and agents | High-level starter references | Permission-aware RAG, prompt-injection evaluation, source attribution, tool constraints |
 | 09 | Robotics and autonomous systems | Architectural outline | ROS 2 sensor fusion and Nav2 simulation with independent safety controls |
 | 10 | Enterprise data engineering | SQL snippet and overview | SQL/Spark/Delta/Kafka/Flink CDC and data-contract projects |
@@ -22,7 +22,7 @@ This is the **master plan**, not a claim that every section is already implement
 | 14 | End-to-end industrial capstones | Planned | Seven independently executable vertical slices |
 | 15 | Architecture and troubleshooting | Planned | Searchable decision records, reference architectures, runbooks, incidents |
 
-**Current milestone:** Volumes 01–06 have expanded, locally tested learning labs; see [01–02 evidence](reports/volume-01-02-validation.md), [03–05 evidence](reports/volume-03-05-validation.md) and [06 evidence](reports/volume-06-validation.md). Next: Volume 07 operations research (constrained MILP, CP-SAT, simulation). Full production/vendor integration is not yet complete.
+**Current milestone:** Volumes 01–07 have expanded, locally tested learning labs; see [01–02 evidence](reports/volume-01-02-validation.md), [03–05 evidence](reports/volume-03-05-validation.md), [06 evidence](reports/volume-06-validation.md) and [07 evidence](reports/volume-07-validation.md). Next: Volume 08 LLMs, RAG, VLMs and agentic AI (permission-aware retrieval, grounding, tool constraints and evals). Full production/vendor integration is not yet complete.
 
 **Sequential roadmap:** (1) standards and Volume 01; (2) structured ML and signals; (3) vision and deep learning; (4) forecasting and optimization; (5) language, robotics, platform, deployment and governance; (6) leadership; (7) capstone integration and runbooks. Core examples must continue to work throughout.
 

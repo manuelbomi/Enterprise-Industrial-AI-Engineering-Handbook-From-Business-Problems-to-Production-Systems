@@ -1,0 +1,198 @@
+{
+  "synthetic": true,
+  "original": {
+    "units": [
+      15.0,
+      30.0
+    ],
+    "margin_usd": 285000.0,
+    "used_hours": {
+      "fabrication_h": 480.0,
+      "assembly_h": 390.0,
+      "test_h": 120.0
+    },
+    "slack_hours": {
+      "fabrication_h": 0.0,
+      "assembly_h": 10.0,
+      "test_h": 0.0
+    },
+    "carbon_kg_demo": 1800.0,
+    "solver": {
+      "status": "optimal",
+      "objective_min": -285000.0,
+      "mip_gap": 0.0,
+      "solve_seconds": 0.013035310000077516
+    }
+  },
+  "batch_lots": [
+    4,
+    6
+  ],
+  "relaxation": {
+    "units": [
+      17.142857142857142,
+      28.571428571428577
+    ],
+    "margin_usd": 285714.28571428574,
+    "used_hours": {
+      "fabrication_h": 480.0,
+      "assembly_h": 400.00000000000006,
+      "test_h": 120.0
+    },
+    "slack_hours": {
+      "fabrication_h": 0.0,
+      "assembly_h": -5.684341886080802e-14,
+      "test_h": 0.0
+    },
+    "carbon_kg_demo": 1857.1428571428573,
+    "solver": {
+      "status": "optimal",
+      "objective_min": -285714.28571428574,
+      "solve_seconds": 0.0019750980000026175,
+      "transformed_rhs_marginals": {
+        "fabrication_h:upper": -535.7142857142858,
+        "assembly_h:upper": -71.42857142857136,
+        "test_h:upper": -0.0
+      }
+    }
+  },
+  "integer": {
+    "units": [
+      4,
+      36
+    ],
+    "margin_usd": 272000.0,
+    "used_hours": {
+      "fabrication_h": 464.0,
+      "assembly_h": 328.0,
+      "test_h": 116.0
+    },
+    "slack_hours": {
+      "fabrication_h": 16.0,
+      "assembly_h": 72.0,
+      "test_h": 4.0
+    },
+    "carbon_kg_demo": 1460.0,
+    "solver": {
+      "status": "optimal",
+      "objective_min": -272000.0,
+      "mip_gap": 0.0,
+      "solve_seconds": 0.010932572999990953
+    }
+  },
+  "floor_baseline": {
+    "units": [
+      16.0,
+      24.0
+    ],
+    "margin_usd": 248000.0,
+    "used_hours": {
+      "fabrication_h": 416.0,
+      "assembly_h": 352.0,
+      "test_h": 104.0
+    },
+    "slack_hours": {
+      "fabrication_h": 64.0,
+      "assembly_h": 48.0,
+      "test_h": 16.0
+    },
+    "carbon_kg_demo": 1640.0
+  },
+  "B_only_baseline": {
+    "units": [
+      0.0,
+      36.0
+    ],
+    "margin_usd": 252000.0,
+    "used_hours": {
+      "fabrication_h": 432.0,
+      "assembly_h": 288.0,
+      "test_h": 108.0
+    },
+    "slack_hours": {
+      "fabrication_h": 48.0,
+      "assembly_h": 112.0,
+      "test_h": 12.0
+    },
+    "carbon_kg_demo": 1260.0
+  },
+  "integrality_gap_margin_usd": 13714.28571428574,
+  "epsilon_constraint": [
+    {
+      "carbon_cap": 1200,
+      "units": [
+        0,
+        30
+      ],
+      "margin_usd": 210000.0,
+      "used_hours": {
+        "fabrication_h": 360.0,
+        "assembly_h": 240.0,
+        "test_h": 90.0
+      },
+      "slack_hours": {
+        "fabrication_h": 120.0,
+        "assembly_h": 160.0,
+        "test_h": 30.0
+      },
+      "carbon_kg_demo": 1050.0
+    },
+    {
+      "carbon_cap": 1500,
+      "units": [
+        4,
+        36
+      ],
+      "margin_usd": 272000.0,
+      "used_hours": {
+        "fabrication_h": 464.0,
+        "assembly_h": 328.0,
+        "test_h": 116.0
+      },
+      "slack_hours": {
+        "fabrication_h": 16.0,
+        "assembly_h": 72.0,
+        "test_h": 4.0
+      },
+      "carbon_kg_demo": 1460.0
+    },
+    {
+      "carbon_cap": 1800,
+      "units": [
+        4,
+        36
+      ],
+      "margin_usd": 272000.0,
+      "used_hours": {
+        "fabrication_h": 464.0,
+        "assembly_h": 328.0,
+        "test_h": 116.0
+      },
+      "slack_hours": {
+        "fabrication_h": 16.0,
+        "assembly_h": 72.0,
+        "test_h": 4.0
+      },
+      "carbon_kg_demo": 1460.0
+    },
+    {
+      "carbon_cap": 2400,
+      "units": [
+        4,
+        36
+      ],
+      "margin_usd": 272000.0,
+      "used_hours": {
+        "fabrication_h": 464.0,
+        "assembly_h": 328.0,
+        "test_h": 116.0
+      },
+      "slack_hours": {
+        "fabrication_h": 16.0,
+        "assembly_h": 72.0,
+        "test_h": 4.0
+      },
+      "carbon_kg_demo": 1460.0
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "synthetic": true,
+  "baseline": {
+    "travel_minutes": 128,
+    "vehicles": [
+      {
+        "sites": [
+          1,
+          3,
+          6
+        ],
+        "load": 6,
+        "return_min": 75,
+        "travel_min": 60,
+        "stops": [
+          {
+            "site": 1,
+            "service_start_min": 12
+          },
+          {
+            "site": 3,
+            "service_start_min": 27
+          },
+          {
+            "site": 6,
+            "service_start_min": 52
+          }
+        ]
+      },
+      {
+        "sites": [
+          2,
+          4,
+          5
+        ],
+        "load": 6,
+        "return_min": 83,
+        "travel_min": 68,
+        "stops": [
+          {
+            "site": 2,
+            "service_start_min": 18
+          },
+          {
+            "site": 4,
+            "service_start_min": 37
+          },
+          {
+            "site": 5,
+            "service_start_min": 48
+          }
+        ]
+      }
+    ]
+  },
+  "optimized": {
+    "travel_minutes": 112,
+    "vehicles": [
+      {
+        "sites": [
+          3,
+          2,
+          6
+        ],
+        "load": 6,
+        "return_min": 67,
+        "travel_min": 52,
+        "stops": [
+          {
+            "site": 3,
+            "service_start_min": 14
+          },
+          {
+            "site": 2,
+            "service_start_min": 31
+          },
+          {
+            "site": 6,
+            "service_start_min": 44
+          }
+        ]
+      },
+      {
+        "sites": [
+          1,
+          4,
+          5
+        ],
+        "load": 6,
+        "return_min": 75,
+        "travel_min": 60,
+        "stops": [
+          {
+            "site": 1,
+            "service_start_min": 12
+          },
+          {
+            "site": 4,
+            "service_start_min": 29
+          },
+          {
+            "site": 5,
+            "service_start_min": 40
+          }
+        ]
+      }
+    ],
+    "solver_status_code": 1,
+    "solve_seconds": 2.0004554850002023,
+    "optimality_proven": false
+  },
+  "exact_oracle": {
+    "travel_minutes": 112,
+    "vehicles": [
+      {
+        "sites": [
+          1,
+          4,
+          5
+        ],
+        "load": 6,
+        "return_min": 75,
+        "travel_min": 60,
+        "stops": [
+          {
+            "site": 1,
+            "service_start_min": 12
+          },
+          {
+            "site": 4,
+            "service_start_min": 29
+          },
+          {
+            "site": 5,
+            "service_start_min": 40
+          }
+        ]
+      },
+      {
+        "sites": [
+          3,
+          2,
+          6
+        ],
+        "load": 6,
+        "return_min": 67,
+        "travel_min": 52,
+        "stops": [
+          {
+            "site": 3,
+            "service_start_min": 14
+          },
+          {
+            "site": 2,
+            "service_start_min": 31
+          },
+          {
+            "site": 6,
+            "service_start_min": 44
+          }
+        ]
+      }
+    ]
+  },
+  "heuristic_gap_minutes": 0
+}

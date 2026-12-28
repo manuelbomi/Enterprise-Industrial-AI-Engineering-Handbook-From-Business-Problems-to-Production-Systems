@@ -40,3 +40,5 @@ This handbook uses local validation only; no active GitHub Actions. See [observe
 [Volumes 03–05 observed evaluation](reports/volume-03-05-validation.md): sensor classification, sequence prediction, healthy-only anomaly, camera geometry and visual inspection. Compare scores only on identical folds; distinguish image-level AP, pixel AP, IoU and box precision/recall.
 
 [Volume 06 observed evaluation](reports/volume-06-validation.md): rolling statistical/ML, same-row library models, marginal/total uncertainty, policy simulation. No field ROI; do not compare differing SKU populations or pick policies on test.
+
+[Volume 07 observed evaluation](reports/volume-07-validation.md): LP vs indivisible lots, solver/oracle agreement, CP-SAT, independently audited VRP heuristic, expected/robust/CVaR inventory with fresh paths, paired SimPy replications and offline MPC. Report feasibility/status/bounds, compare matched policies and cost assumptions, not hypothetical provider rankings or real business savings.

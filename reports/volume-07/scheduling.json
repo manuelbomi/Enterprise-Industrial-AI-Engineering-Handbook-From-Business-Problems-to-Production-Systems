@@ -1,0 +1,223 @@
+{
+  "synthetic": true,
+  "baseline": {
+    "makespan_h": 41,
+    "weighted_tardiness_h": 69,
+    "completion_h": {
+      "lift_frame": 33,
+      "truck_body": 21,
+      "service_module": 7,
+      "prototype": 41
+    },
+    "tardiness_h": {
+      "lift_frame": 16,
+      "truck_body": 6,
+      "service_module": 0,
+      "prototype": 19
+    },
+    "schedule": [
+      {
+        "job": "service_module",
+        "step": 0,
+        "machine": "paint",
+        "start_h": 0,
+        "end_h": 2
+      },
+      {
+        "job": "service_module",
+        "step": 1,
+        "machine": "weld",
+        "start_h": 2,
+        "end_h": 5
+      },
+      {
+        "job": "service_module",
+        "step": 2,
+        "machine": "assembly",
+        "start_h": 5,
+        "end_h": 7
+      },
+      {
+        "job": "truck_body",
+        "step": 0,
+        "machine": "weld",
+        "start_h": 9,
+        "end_h": 13
+      },
+      {
+        "job": "truck_body",
+        "step": 1,
+        "machine": "paint",
+        "start_h": 13,
+        "end_h": 17
+      },
+      {
+        "job": "truck_body",
+        "step": 2,
+        "machine": "assembly",
+        "start_h": 18,
+        "end_h": 21
+      },
+      {
+        "job": "lift_frame",
+        "step": 0,
+        "machine": "weld",
+        "start_h": 21,
+        "end_h": 26
+      },
+      {
+        "job": "lift_frame",
+        "step": 1,
+        "machine": "paint",
+        "start_h": 26,
+        "end_h": 29
+      },
+      {
+        "job": "lift_frame",
+        "step": 2,
+        "machine": "assembly",
+        "start_h": 29,
+        "end_h": 33
+      },
+      {
+        "job": "prototype",
+        "step": 0,
+        "machine": "weld",
+        "start_h": 33,
+        "end_h": 36
+      },
+      {
+        "job": "prototype",
+        "step": 1,
+        "machine": "assembly",
+        "start_h": 36,
+        "end_h": 41
+      }
+    ]
+  },
+  "optimized": {
+    "makespan_h": 27,
+    "weighted_tardiness_h": 15,
+    "completion_h": {
+      "lift_frame": 22,
+      "truck_body": 12,
+      "service_module": 9,
+      "prototype": 27
+    },
+    "tardiness_h": {
+      "lift_frame": 5,
+      "truck_body": 0,
+      "service_module": 0,
+      "prototype": 5
+    },
+    "status": "optimal",
+    "solver_objective": 1002.0,
+    "best_bound": 1002.0,
+    "solve_seconds": 0.012278998000056163,
+    "schedule": [
+      {
+        "job": "lift_frame",
+        "step": 0,
+        "machine": "weld",
+        "start_h": 9,
+        "end_h": 14
+      },
+      {
+        "job": "lift_frame",
+        "step": 1,
+        "machine": "paint",
+        "start_h": 14,
+        "end_h": 17
+      },
+      {
+        "job": "lift_frame",
+        "step": 2,
+        "machine": "assembly",
+        "start_h": 18,
+        "end_h": 22
+      },
+      {
+        "job": "truck_body",
+        "step": 0,
+        "machine": "weld",
+        "start_h": 0,
+        "end_h": 4
+      },
+      {
+        "job": "truck_body",
+        "step": 1,
+        "machine": "paint",
+        "start_h": 4,
+        "end_h": 8
+      },
+      {
+        "job": "truck_body",
+        "step": 2,
+        "machine": "assembly",
+        "start_h": 9,
+        "end_h": 12
+      },
+      {
+        "job": "service_module",
+        "step": 0,
+        "machine": "paint",
+        "start_h": 0,
+        "end_h": 2
+      },
+      {
+        "job": "service_module",
+        "step": 1,
+        "machine": "weld",
+        "start_h": 4,
+        "end_h": 7
+      },
+      {
+        "job": "service_module",
+        "step": 2,
+        "machine": "assembly",
+        "start_h": 7,
+        "end_h": 9
+      },
+      {
+        "job": "prototype",
+        "step": 0,
+        "machine": "weld",
+        "start_h": 14,
+        "end_h": 17
+      },
+      {
+        "job": "prototype",
+        "step": 1,
+        "machine": "assembly",
+        "start_h": 22,
+        "end_h": 27
+      }
+    ]
+  },
+  "machine_breaks": {
+    "weld": [
+      [
+        7,
+        9
+      ]
+    ],
+    "paint": [
+      [
+        10,
+        12
+      ]
+    ],
+    "assembly": [
+      [
+        16,
+        18
+      ]
+    ]
+  },
+  "job_due_h": {
+    "lift_frame": 17,
+    "truck_body": 15,
+    "service_module": 13,
+    "prototype": 22
+  }
+}

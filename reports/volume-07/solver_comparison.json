@@ -1,0 +1,69 @@
+{
+  "synthetic": true,
+  "status": "optimal_checked",
+  "lot_sizes": [
+    4,
+    6
+  ],
+  "oracle_max_margin_usd": 272000.0,
+  "solvers": {
+    "SciPy_HiGHS": {
+      "units": [
+        4,
+        36
+      ],
+      "margin_usd": 272000.0,
+      "used_hours": {
+        "fabrication_h": 464.0,
+        "assembly_h": 328.0,
+        "test_h": 116.0
+      },
+      "slack_hours": {
+        "fabrication_h": 16.0,
+        "assembly_h": 72.0,
+        "test_h": 4.0
+      },
+      "carbon_kg_demo": 1460.0,
+      "solve_seconds": 0.016619965000018055
+    },
+    "PuLP_HiGHS": {
+      "units": [
+        4.0,
+        36.0
+      ],
+      "margin_usd": 272000.0,
+      "used_hours": {
+        "fabrication_h": 464.0,
+        "assembly_h": 328.0,
+        "test_h": 116.0
+      },
+      "slack_hours": {
+        "fabrication_h": 16.0,
+        "assembly_h": 72.0,
+        "test_h": 4.0
+      },
+      "carbon_kg_demo": 1460.0,
+      "solve_seconds": 0.025851609000028475
+    },
+    "Pyomo_HiGHS": {
+      "units": [
+        4.0,
+        36.0
+      ],
+      "margin_usd": 272000.0,
+      "used_hours": {
+        "fabrication_h": 464.0,
+        "assembly_h": 328.0,
+        "test_h": 116.0
+      },
+      "slack_hours": {
+        "fabrication_h": 16.0,
+        "assembly_h": 72.0,
+        "test_h": 4.0
+      },
+      "carbon_kg_demo": 1460.0,
+      "solve_seconds": 0.01282777400001578
+    }
+  },
+  "gurobi_opted_in": false
+}

@@ -1,0 +1,158 @@
+{
+  "synthetic": true,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+  ],
+  "hours_arrivals": 160,
+  "warmup_h": 40,
+  "arrival_rate_per_h": 9.0,
+  "service_rate_per_h_per_station": 6.0,
+  "results": {
+    "exponential": {
+      "2": {
+        "analytic_mmc": {
+          "utilization": 0.75,
+          "stable": true,
+          "P_wait": 0.6428571428571429,
+          "Wq_minutes": 12.857142857142858,
+          "Lq": 1.9285714285714288
+        },
+        "mean_wait_min": {
+          "mean": 12.304387798556665,
+          "ci95": [
+            10.774845098304551,
+            13.833930498808778
+          ],
+          "replications": 16
+        },
+        "mean_of_rep_p95_wait_min": {
+          "mean": 49.817117110436755,
+          "ci95": [
+            44.27959901079925,
+            55.35463521007426
+          ],
+          "replications": 16
+        },
+        "parts_observed": 17141
+      },
+      "3": {
+        "analytic_mmc": {
+          "utilization": 0.5,
+          "stable": true,
+          "P_wait": 0.23684210526315788,
+          "Wq_minutes": 1.5789473684210527,
+          "Lq": 0.23684210526315788
+        },
+        "mean_wait_min": {
+          "mean": 1.5007644914885572,
+          "ci95": [
+            1.2934741712292819,
+            1.7080548117478325
+          ],
+          "replications": 16
+        },
+        "mean_of_rep_p95_wait_min": {
+          "mean": 10.117692145676855,
+          "ci95": [
+            8.953548407021819,
+            11.281835884331892
+          ],
+          "replications": 16
+        },
+        "parts_observed": 17141
+      },
+      "paired_wait_reduction_min": {
+        "mean": 10.803623307068108,
+        "ci95": [
+          9.43076109373164,
+          12.176485520404576
+        ],
+        "replications": 16
+      },
+      "illustrative_hourly_economics": {
+        "wait_value_usd_per_part_hour": 30.0,
+        "extra_station_usd_per_hour": 40.0,
+        "avoided_wait_value_usd_per_hour": 48.616304881806485,
+        "net_usd_per_hour": 8.616304881806485
+      }
+    },
+    "bursty": {
+      "2": {
+        "analytic_mmc": null,
+        "mean_wait_min": {
+          "mean": 39.37417184689462,
+          "ci95": [
+            32.40846092471652,
+            46.339882769072716
+          ],
+          "replications": 16
+        },
+        "mean_of_rep_p95_wait_min": {
+          "mean": 123.87104154516632,
+          "ci95": [
+            102.43202861798014,
+            145.3100544723525
+          ],
+          "replications": 16
+        },
+        "parts_observed": 17151
+      },
+      "3": {
+        "analytic_mmc": null,
+        "mean_wait_min": {
+          "mean": 8.18251697583939,
+          "ci95": [
+            7.299906985403137,
+            9.065126966275642
+          ],
+          "replications": 16
+        },
+        "mean_of_rep_p95_wait_min": {
+          "mean": 35.463322559749415,
+          "ci95": [
+            32.17298535218614,
+            38.75365976731269
+          ],
+          "replications": 16
+        },
+        "parts_observed": 17151
+      },
+      "paired_wait_reduction_min": {
+        "mean": 31.191654871055228,
+        "ci95": [
+          24.837309607865887,
+          37.546000134244565
+        ],
+        "replications": 16
+      },
+      "illustrative_hourly_economics": {
+        "wait_value_usd_per_part_hour": 30.0,
+        "extra_station_usd_per_hour": 40.0,
+        "avoided_wait_value_usd_per_hour": 140.36244691974852,
+        "net_usd_per_hour": 100.36244691974852
+      }
+    }
+  },
+  "one_station_unstable": {
+    "utilization": 1.5,
+    "stable": false,
+    "P_wait": null,
+    "Wq_minutes": null,
+    "Lq": null
+  }
+}

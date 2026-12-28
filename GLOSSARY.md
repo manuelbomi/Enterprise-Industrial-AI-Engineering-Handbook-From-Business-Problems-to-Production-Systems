@@ -61,3 +61,21 @@ Add links to in-depth chapter sections when the corresponding content becomes ma
 - **Censoring:** observed sales constrained by stock availability, not true latent demand.
 
 [Worked examples](projects/forecasting/README.md).
+
+## Operations research additions
+
+- **LP / MILP:** continuous linear programming / mixed-integer linear programming with some integer decision variables.
+- **Incumbent, bound, MIP gap:** best feasible solution so far, certified objective bound and their normalized separation; distinguish from feasibility and uncertainty.
+- **LP relaxation / integrality gap:** drop discrete restrictions for a bound; objective difference versus integer optimum.
+- **Shadow price:** local LP marginal objective change per unit of RHS; not a general integer sensitivity.
+- **CP-SAT:** integer constraint programming with satisfiability and optimization; intervals, precedence, no-overlap.
+- **Makespan / tardiness:** all-work completion time / positive lateness relative to due time.
+- **VRP:** ordered vehicle routes under payload/time constraints, distinct from transportation quantities.
+- **Recourse / nonanticipativity:** scenario-dependent consequences/actions after observation; first-stage choices shared before observation.
+- **Robust optimization / CVaR:** protect against outcomes in uncertainty set / upper-tail mean cost under a distribution.
+- **Erlang C / Little's law:** wait probability in M/M/c; average items = arrival rate × average time with matching population.
+- **Discrete-event simulation:** clock advances at arrival/service/other events; not itself exact optimization.
+- **MPC:** plan over a moving horizon, review next action/update state; never replace safety controls.
+- **IIS:** diagnostic irreducible infeasible subsystem, not authorization to remove a hard constraint.
+
+[Volume 07 equations and worked examples](projects/optimization/README.md).

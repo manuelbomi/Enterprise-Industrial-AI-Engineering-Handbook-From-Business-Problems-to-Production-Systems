@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600" role="img" aria-labelledby="title desc">
+  <title id="title">From prediction and constraints to an approved industrial plan</title>
+  <desc id="desc">ERP and forecasts feed snapshot validation; model and solver propose decisions; independent feasibility checker and simulation assess alternative plans. A qualified planner authorizes resource decisions. Monitor actuals and fall back safely when constraints, data or solver fail.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" viewBox="0 0 10 10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#526d84"/></marker></defs>
+  <rect width="1120" height="600" rx="18" fill="#f4f7fa"/>
+  <g font-family="Arial,sans-serif" fill="#17334c">
+    <text x="32" y="44" font-size="26" font-weight="bold">Prediction is input. Optimization proposes a decision.</text>
+    <text x="32" y="72" font-size="15">Industrial decision-support architecture • no autonomous physical actuation or purchasing</text>
+    <g stroke="#9aabba" stroke-width="1.4" fill="white">
+      <rect x="30" y="105" width="240" height="112" rx="10"/>
+      <rect x="303" y="105" width="240" height="112" rx="10"/>
+      <rect x="576" y="105" width="240" height="112" rx="10"/>
+      <rect x="849" y="105" width="240" height="112" rx="10"/>
+      <rect x="30" y="275" width="240" height="119" rx="10" fill="#e8f3fb"/>
+      <rect x="303" y="275" width="240" height="119" rx="10" fill="#fff0d6"/>
+      <rect x="576" y="275" width="240" height="119" rx="10" fill="#fff0d6"/>
+      <rect x="849" y="275" width="240" height="119" rx="10" fill="#e7f4eb"/>
+      <rect x="30" y="458" width="335" height="110" rx="10"/>
+      <rect x="392" y="458" width="335" height="110" rx="10"/>
+      <rect x="754" y="458" width="335" height="110" rx="10"/>
+    </g>
+    <g font-size="17" font-weight="bold">
+      <text x="46" y="135">1. Source systems</text><text x="319" y="135">2. Validate snapshot</text>
+      <text x="592" y="135">3. Model the decision</text><text x="865" y="135">4. Solve under limits</text>
+      <text x="46" y="305">5. Independent audit</text><text x="319" y="305">6. Evaluate decisions</text>
+      <text x="592" y="305">7. Planner approval</text><text x="865" y="305">8. Authorized ERP/MES</text>
+      <text x="46" y="489">Monitor and learn</text><text x="408" y="489">Degraded-mode policy</text><text x="770" y="489">Audit and ownership</text>
+    </g>
+    <g font-size="13.5">
+      <text x="46" y="161">ERP, MES, WMS, workforce</text><text x="46" y="181">Forecasts, risk, capacities</text><text x="46" y="201">Approved tariffs / constraints</text>
+      <text x="319" y="161">As-of time, units, completeness</text><text x="319" y="181">Scenario/vintage checks</text><text x="319" y="201">Reject bad or stale inputs</text>
+      <text x="592" y="161">Decision variables + objective</text><text x="592" y="181">Hard business/physical rules</text><text x="592" y="201">LP, MILP, CP-SAT, scenarios</text>
+      <text x="865" y="161">Local CPU or approved service</text><text x="865" y="181">Status, bound, gap, deadline</text><text x="865" y="201">Return proposed incumbent</text>
+      <text x="46" y="331">Original constraints and units</text><text x="46" y="352">Integrality, schedule, routing</text><text x="46" y="373">Recompute objective / reject</text>
+      <text x="319" y="331">Baseline and fresh scenarios</text><text x="319" y="352">Cost, service, queue risk</text><text x="319" y="373">Sensitivity / Pareto choices</text>
+      <text x="592" y="331">Review trade-offs and impact</text><text x="592" y="352">Confirm availability and safety</text><text x="592" y="373">Approve / reject / override</text>
+      <text x="865" y="331">Idempotent, scoped command</text><text x="865" y="352">Version and approval token</text><text x="865" y="373">Execution/receipt outcomes</text>
+      <text x="46" y="512">Cost, margin, service, constraint drift</text><text x="46" y="532">Actual vs proposed; update models only</text><text x="46" y="552">after validation against baseline</text>
+      <text x="408" y="512">Infeasible / timeout / broken contract:</text><text x="408" y="532">validate last approved feasible plan or</text><text x="408" y="552">freeze; request human review</text>
+      <text x="770" y="512">Model / solver / input versions, gap</text><text x="770" y="532">Decision owner, override and reason</text><text x="770" y="552">Independent safety and RBAC gates</text>
+    </g>
+    <g stroke="#526d84" stroke-width="2.2" fill="none" marker-end="url(#arrow)">
+      <path d="M270 161H303"/><path d="M543 161H576"/><path d="M816 161H849"/>
+      <path d="M969 217V242H150V275"/>
+      <path d="M270 335H303"/><path d="M543 335H576"/><path d="M816 335H849"/>
+      <path d="M969 394V430H198V458"/>
+      <path d="M365 513H392"/><path d="M727 513H754"/>
+    </g>
+  </g>
+</svg>

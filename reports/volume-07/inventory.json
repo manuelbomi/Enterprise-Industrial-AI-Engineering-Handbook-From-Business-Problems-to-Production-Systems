@@ -1,0 +1,587 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "skus": [
+    "dense-01",
+    "seasonal-01",
+    "lumpy-01"
+  ],
+  "window_months": 3,
+  "train_scenarios": 40,
+  "fresh_scenarios": 500,
+  "budget_usd": 1900.0,
+  "storage_units": 240,
+  "lots": [
+    5,
+    5,
+    2
+  ],
+  "unit_cost_usd": [
+    9.0,
+    11.0,
+    14.0
+  ],
+  "short_cost_usd": [
+    38.0,
+    50.0,
+    70.0
+  ],
+  "holding_cost_usd": [
+    2.0,
+    3.0,
+    4.0
+  ],
+  "cvar_alpha": 0.9,
+  "origins": [
+    {
+      "origin": 84,
+      "stock": [
+        29,
+        21,
+        2
+      ],
+      "actual_units": [
+        136,
+        149,
+        0
+      ],
+      "policies": {
+        "mean_demand": {
+          "order_units": [
+            75,
+            105,
+            4
+          ],
+          "solver": {
+            "status": "optimal",
+            "objective_min": 3562.5999990000005,
+            "mip_gap": 0.0,
+            "solve_seconds": 0.012114057000076173,
+            "training_risk_metric": "average_cost_usd",
+            "training": {
+              "n_scenarios": 1,
+              "order_units": [
+                75,
+                105,
+                4
+              ],
+              "purchase_usd": 1886.0,
+              "storage_units": 236.0,
+              "average_cost_usd": 3562.600000000001,
+              "worst_cost_usd": 3562.600000000001,
+              "empirical_cvar_usd": 3562.600000000001,
+              "fill_rate": 0.8439373601789709,
+              "average_unmet_units": 43.60000000000001,
+              "average_leftover_units": 0.22499999999999964,
+              "mean_total_demand_units": 279.375
+            }
+          },
+          "fresh_paths": {
+            "n_scenarios": 500,
+            "order_units": [
+              75,
+              105,
+              4
+            ],
+            "purchase_usd": 1886.0,
+            "storage_units": 236.0,
+            "average_cost_usd": 4373.494,
+            "worst_cost_usd": 7320.0,
+            "empirical_cvar_usd": 6080.600000000002,
+            "fill_rate": 0.7953280650008347,
+            "average_unmet_units": 58.844,
+            "average_leftover_units": 7.34,
+            "mean_total_demand_units": 287.504
+          },
+          "heldout_actual": {
+            "n_scenarios": 1,
+            "order_units": [
+              75,
+              105,
+              4
+            ],
+            "purchase_usd": 1886.0,
+            "storage_units": 236.0,
+            "average_cost_usd": 4276.0,
+            "worst_cost_usd": 4276.0,
+            "empirical_cvar_usd": 4276.0,
+            "fill_rate": 0.8070175438596492,
+            "average_unmet_units": 55.0,
+            "average_leftover_units": 6.0,
+            "mean_total_demand_units": 285.0
+          }
+        },
+        "expected": {
+          "order_units": [
+            85,
+            100,
+            2
+          ],
+          "solver": {
+            "status": "optimal",
+            "objective_min": 3929.0249999999996,
+            "mip_gap": 0.0,
+            "solve_seconds": 0.017835722000086207,
+            "training_risk_metric": "average_cost_usd",
+            "training": {
+              "n_scenarios": 40,
+              "order_units": [
+                85,
+                100,
+                2
+              ],
+              "purchase_usd": 1893.0,
+              "storage_units": 239.0,
+              "average_cost_usd": 3929.025,
+              "worst_cost_usd": 6437.0,
+              "empirical_cvar_usd": 5719.500000000001,
+              "fill_rate": 0.8337360178970917,
+              "average_unmet_units": 46.45,
+              "average_leftover_units": 6.075,
+              "mean_total_demand_units": 279.375
+            }
+          },
+          "fresh_paths": {
+            "n_scenarios": 500,
+            "order_units": [
+              85,
+              100,
+              2
+            ],
+            "purchase_usd": 1893.0,
+            "storage_units": 239.0,
+            "average_cost_usd": 4220.128,
+            "worst_cost_usd": 7337.0,
+            "empirical_cvar_usd": 6039.580000000002,
+            "fill_rate": 0.8152095275196172,
+            "average_unmet_units": 53.128,
+            "average_leftover_units": 4.624,
+            "mean_total_demand_units": 287.504
+          },
+          "heldout_actual": {
+            "n_scenarios": 1,
+            "order_units": [
+              85,
+              100,
+              2
+            ],
+            "purchase_usd": 1893.0,
+            "storage_units": 239.0,
+            "average_cost_usd": 4145.0,
+            "worst_cost_usd": 4145.0,
+            "empirical_cvar_usd": 4145.0,
+            "fill_rate": 0.8245614035087719,
+            "average_unmet_units": 50.0,
+            "average_leftover_units": 4.0,
+            "mean_total_demand_units": 285.0
+          }
+        },
+        "robust": {
+          "order_units": [
+            60,
+            100,
+            18
+          ],
+          "solver": {
+            "status": "optimal",
+            "objective_min": 6266.0,
+            "mip_gap": 0.0,
+            "solve_seconds": 0.028519168999991962,
+            "training_risk_metric": "worst_cost_usd",
+            "training": {
+              "n_scenarios": 40,
+              "order_units": [
+                60,
+                100,
+                18
+              ],
+              "purchase_usd": 1892.0,
+              "storage_units": 230.0,
+              "average_cost_usd": 4727.425,
+              "worst_cost_usd": 6266.0,
+              "empirical_cvar_usd": 5994.500000000001,
+              "fill_rate": 0.7546308724832215,
+              "average_unmet_units": 68.55,
+              "average_leftover_units": 19.175,
+              "mean_total_demand_units": 279.375
+            }
+          },
+          "fresh_paths": {
+            "n_scenarios": 500,
+            "order_units": [
+              60,
+              100,
+              18
+            ],
+            "purchase_usd": 1892.0,
+            "storage_units": 230.0,
+            "average_cost_usd": 4990.112,
+            "worst_cost_usd": 7166.0,
+            "empirical_cvar_usd": 6344.240000000002,
+            "fill_rate": 0.739676665368134,
+            "average_unmet_units": 74.844,
+            "average_leftover_units": 17.34,
+            "mean_total_demand_units": 287.504
+          },
+          "heldout_actual": {
+            "n_scenarios": 1,
+            "order_units": [
+              60,
+              100,
+              18
+            ],
+            "purchase_usd": 1892.0,
+            "storage_units": 230.0,
+            "average_cost_usd": 5158.0,
+            "worst_cost_usd": 5158.0,
+            "empirical_cvar_usd": 5158.0,
+            "fill_rate": 0.736842105263158,
+            "average_unmet_units": 75.0,
+            "average_leftover_units": 20.0,
+            "mean_total_demand_units": 285.0
+          }
+        },
+        "cvar": {
+          "order_units": [
+            85,
+            95,
+            6
+          ],
+          "solver": {
+            "status": "optimal",
+            "objective_min": 5692.999999999999,
+            "mip_gap": 0.0,
+            "solve_seconds": 0.02645761900009802,
+            "training_risk_metric": "empirical_cvar_usd",
+            "training": {
+              "n_scenarios": 40,
+              "order_units": [
+                85,
+                95,
+                6
+              ],
+              "purchase_usd": 1894.0,
+              "storage_units": 238.0,
+              "average_cost_usd": 4021.65,
+              "worst_cost_usd": 6408.0,
+              "empirical_cvar_usd": 5693.000000000001,
+              "fill_rate": 0.8257718120805368,
+              "average_unmet_units": 48.675,
+              "average_leftover_units": 7.3,
+              "mean_total_demand_units": 279.375
+            }
+          },
+          "fresh_paths": {
+            "n_scenarios": 500,
+            "order_units": [
+              85,
+              95,
+              6
+            ],
+            "purchase_usd": 1894.0,
+            "storage_units": 238.0,
+            "average_cost_usd": 4326.198,
+            "worst_cost_usd": 7308.0,
+            "empirical_cvar_usd": 6056.800000000002,
+            "fill_rate": 0.8064861706271913,
+            "average_unmet_units": 55.636,
+            "average_leftover_units": 6.132,
+            "mean_total_demand_units": 287.504
+          },
+          "heldout_actual": {
+            "n_scenarios": 1,
+            "order_units": [
+              85,
+              95,
+              6
+            ],
+            "purchase_usd": 1894.0,
+            "storage_units": 238.0,
+            "average_cost_usd": 4412.0,
+            "worst_cost_usd": 4412.0,
+            "empirical_cvar_usd": 4412.0,
+            "fill_rate": 0.8070175438596492,
+            "average_unmet_units": 55.0,
+            "average_leftover_units": 8.0,
+            "mean_total_demand_units": 285.0
+          }
+        }
+      }
+    },
+    {
+      "origin": 90,
+      "stock": [
+        27,
+        23,
+        1
+      ],
+      "actual_units": [
+        150,
+        109,
+        0
+      ],
+      "policies": {
+        "mean_demand": {
+          "order_units": [
+            105,
+            70,
+            12
+          ],
+          "solver": {
+            "status": "optimal",
+            "objective_min": 1945.8499999999997,
+            "mip_gap": 0.0,
+            "solve_seconds": 0.007886149000000842,
+            "training_risk_metric": "average_cost_usd",
+            "training": {
+              "n_scenarios": 1,
+              "order_units": [
+                105,
+                70,
+                12
+              ],
+              "purchase_usd": 1883.0,
+              "storage_units": 238.0,
+              "average_cost_usd": 1945.8499999999997,
+              "worst_cost_usd": 1945.8499999999997,
+              "empirical_cvar_usd": 1945.8499999999997,
+              "fill_rate": 0.9950541934126066,
+              "average_unmet_units": 1.1749999999999972,
+              "average_leftover_units": 1.600000000000005,
+              "mean_total_demand_units": 237.575
+            }
+          },
+          "fresh_paths": {
+            "n_scenarios": 500,
+            "order_units": [
+              105,
+              70,
+              12
+            ],
+            "purchase_usd": 1883.0,
+            "storage_units": 238.0,
+            "average_cost_usd": 2764.022,
+            "worst_cost_usd": 5503.0,
+            "empirical_cvar_usd": 4166.520000000001,
+            "fill_rate": 0.9296463219005424,
+            "average_unmet_units": 16.578,
+            "average_leftover_units": 18.94,
+            "mean_total_demand_units": 235.63800000000003
+          },
+          "heldout_actual": {
+            "n_scenarios": 1,
+            "order_units": [
+              105,
+              70,
+              12
+            ],
+            "purchase_usd": 1883.0,
+            "storage_units": 238.0,
+            "average_cost_usd": 3419.0,
+            "worst_cost_usd": 3419.0,
+            "empirical_cvar_usd": 3419.0,
+            "fill_rate": 0.8687258687258688,
+            "average_unmet_units": 34.0,
+            "average_leftover_units": 13.0,
+            "mean_total_demand_units": 259.0
+          }
+        },
+        "expected": {
+          "order_units": [
+            105,
+            75,
+            8
+          ],
+          "solver": {
+            "status": "optimal",
+            "objective_min": 2888.2,
+            "mip_gap": 0.0,
+            "solve_seconds": 0.013222429000052216,
+            "training_risk_metric": "average_cost_usd",
+            "training": {
+              "n_scenarios": 40,
+              "order_units": [
+                105,
+                75,
+                8
+              ],
+              "purchase_usd": 1882.0,
+              "storage_units": 239.0,
+              "average_cost_usd": 2888.2,
+              "worst_cost_usd": 5796.0,
+              "empirical_cvar_usd": 4618.750000000001,
+              "fill_rate": 0.9241292223508366,
+              "average_unmet_units": 18.025,
+              "average_leftover_units": 19.45,
+              "mean_total_demand_units": 237.575
+            }
+          },
+          "fresh_paths": {
+            "n_scenarios": 500,
+            "order_units": [
+              105,
+              75,
+              8
+            ],
+            "purchase_usd": 1882.0,
+            "storage_units": 239.0,
+            "average_cost_usd": 2727.572,
+            "worst_cost_usd": 5599.0,
+            "empirical_cvar_usd": 4231.580000000001,
+            "fill_rate": 0.9347219039373955,
+            "average_unmet_units": 15.382,
+            "average_leftover_units": 18.744,
+            "mean_total_demand_units": 235.63800000000003
+          },
+          "heldout_actual": {
+            "n_scenarios": 1,
+            "order_units": [
+              105,
+              75,
+              8
+            ],
+            "purchase_usd": 1882.0,
+            "storage_units": 239.0,
+            "average_cost_usd": 3152.0,
+            "worst_cost_usd": 3152.0,
+            "empirical_cvar_usd": 3152.0,
+            "fill_rate": 0.888030888030888,
+            "average_unmet_units": 29.0,
+            "average_leftover_units": 9.0,
+            "mean_total_demand_units": 259.0
+          }
+        },
+        "robust": {
+          "order_units": [
+            60,
+            80,
+            34
+          ],
+          "solver": {
+            "status": "optimal",
+            "objective_min": 5449.999999999998,
+            "mip_gap": 0.0,
+            "solve_seconds": 0.027692365000007158,
+            "training_risk_metric": "worst_cost_usd",
+            "training": {
+              "n_scenarios": 40,
+              "order_units": [
+                60,
+                80,
+                34
+              ],
+              "purchase_usd": 1896.0,
+              "storage_units": 225.0,
+              "average_cost_usd": 3843.575,
+              "worst_cost_usd": 5450.0,
+              "empirical_cvar_usd": 5152.500000000001,
+              "fill_rate": 0.803114805850784,
+              "average_unmet_units": 46.775,
+              "average_leftover_units": 34.2,
+              "mean_total_demand_units": 237.575
+            }
+          },
+          "fresh_paths": {
+            "n_scenarios": 500,
+            "order_units": [
+              60,
+              80,
+              34
+            ],
+            "purchase_usd": 1896.0,
+            "storage_units": 225.0,
+            "average_cost_usd": 3862.688,
+            "worst_cost_usd": 5546.0,
+            "empirical_cvar_usd": 4836.440000000001,
+            "fill_rate": 0.7995739227119565,
+            "average_unmet_units": 47.228,
+            "average_leftover_units": 36.59,
+            "mean_total_demand_units": 235.63800000000003
+          },
+          "heldout_actual": {
+            "n_scenarios": 1,
+            "order_units": [
+              60,
+              80,
+              34
+            ],
+            "purchase_usd": 1896.0,
+            "storage_units": 225.0,
+            "average_cost_usd": 4730.0,
+            "worst_cost_usd": 4730.0,
+            "empirical_cvar_usd": 4730.0,
+            "fill_rate": 0.7335907335907336,
+            "average_unmet_units": 69.0,
+            "average_leftover_units": 35.0,
+            "mean_total_demand_units": 259.0
+          }
+        },
+        "cvar": {
+          "order_units": [
+            100,
+            75,
+            12
+          ],
+          "solver": {
+            "status": "optimal",
+            "objective_min": 4515.25,
+            "mip_gap": 0.0,
+            "solve_seconds": 0.027292805999991288,
+            "training_risk_metric": "empirical_cvar_usd",
+            "training": {
+              "n_scenarios": 40,
+              "order_units": [
+                100,
+                75,
+                12
+              ],
+              "purchase_usd": 1893.0,
+              "storage_units": 238.0,
+              "average_cost_usd": 2902.1,
+              "worst_cost_usd": 5717.0,
+              "empirical_cvar_usd": 4515.250000000001,
+              "fill_rate": 0.918552036199095,
+              "average_unmet_units": 19.35,
+              "average_leftover_units": 19.775,
+              "mean_total_demand_units": 237.575
+            }
+          },
+          "fresh_paths": {
+            "n_scenarios": 500,
+            "order_units": [
+              100,
+              75,
+              12
+            ],
+            "purchase_usd": 1893.0,
+            "storage_units": 238.0,
+            "average_cost_usd": 2764.6,
+            "worst_cost_usd": 5520.0,
+            "empirical_cvar_usd": 4142.780000000002,
+            "fill_rate": 0.9276262742002563,
+            "average_unmet_units": 17.054,
+            "average_leftover_units": 19.416,
+            "mean_total_demand_units": 235.63800000000003
+          },
+          "heldout_actual": {
+            "n_scenarios": 1,
+            "order_units": [
+              100,
+              75,
+              12
+            ],
+            "purchase_usd": 1893.0,
+            "storage_units": 238.0,
+            "average_cost_usd": 3369.0,
+            "worst_cost_usd": 3369.0,
+            "empirical_cvar_usd": 3369.0,
+            "fill_rate": 0.8687258687258688,
+            "average_unmet_units": 34.0,
+            "average_leftover_units": 13.0,
+            "mean_total_demand_units": 259.0
+          }
+        }
+      }
+    }
+  ]
+}

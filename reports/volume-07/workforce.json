@@ -1,0 +1,118 @@
+{
+  "synthetic": true,
+  "hours_per_shift": 8,
+  "baseline": {
+    "labor_usd": 2032.0,
+    "total_shift_hours": 64,
+    "roster": [
+      {
+        "worker": "dual_C",
+        "day": 0,
+        "shift": "day",
+        "role": "weld"
+      },
+      {
+        "worker": "dual_D",
+        "day": 0,
+        "shift": "night",
+        "role": "weld"
+      },
+      {
+        "worker": "assemble_E",
+        "day": 0,
+        "shift": "day",
+        "role": "assembly"
+      },
+      {
+        "worker": "flex_G",
+        "day": 0,
+        "shift": "night",
+        "role": "assembly"
+      },
+      {
+        "worker": "dual_C",
+        "day": 1,
+        "shift": "day",
+        "role": "weld"
+      },
+      {
+        "worker": "dual_D",
+        "day": 1,
+        "shift": "night",
+        "role": "weld"
+      },
+      {
+        "worker": "assemble_E",
+        "day": 1,
+        "shift": "day",
+        "role": "assembly"
+      },
+      {
+        "worker": "flex_G",
+        "day": 1,
+        "shift": "night",
+        "role": "assembly"
+      }
+    ]
+  },
+  "optimized": {
+    "labor_usd": 1615.9999999999998,
+    "total_shift_hours": 64,
+    "roster": [
+      {
+        "worker": "weld_A",
+        "day": 0,
+        "shift": "night",
+        "role": "weld"
+      },
+      {
+        "worker": "weld_A",
+        "day": 1,
+        "shift": "night",
+        "role": "weld"
+      },
+      {
+        "worker": "weld_B",
+        "day": 0,
+        "shift": "day",
+        "role": "weld"
+      },
+      {
+        "worker": "weld_B",
+        "day": 1,
+        "shift": "day",
+        "role": "weld"
+      },
+      {
+        "worker": "assemble_E",
+        "day": 0,
+        "shift": "night",
+        "role": "assembly"
+      },
+      {
+        "worker": "assemble_E",
+        "day": 1,
+        "shift": "night",
+        "role": "assembly"
+      },
+      {
+        "worker": "assemble_F",
+        "day": 0,
+        "shift": "day",
+        "role": "assembly"
+      },
+      {
+        "worker": "assemble_F",
+        "day": 1,
+        "shift": "day",
+        "role": "assembly"
+      }
+    ],
+    "solver": {
+      "status": "optimal",
+      "objective_min": 1616.0,
+      "mip_gap": 0.0,
+      "solve_seconds": 0.023626831999990827
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "synthetic": true,
+  "perfect_known_load_demo": true,
+  "baseline": {
+    "total_cost_usd": 13.255555555555558,
+    "end_buffer_kwh": 6.0,
+    "input_kwh": 46.666666666666664,
+    "trace": [
+      {
+        "hour": 0,
+        "input_kwh": 3.333333333333333,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.1,
+        "cost_usd": 0.3333333333333333
+      },
+      {
+        "hour": 1,
+        "input_kwh": 3.333333333333333,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.1,
+        "cost_usd": 0.3333333333333333
+      },
+      {
+        "hour": 2,
+        "input_kwh": 4.444444444444445,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.12,
+        "cost_usd": 0.5333333333333333
+      },
+      {
+        "hour": 3,
+        "input_kwh": 5.555555555555555,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.45,
+        "cost_usd": 2.5
+      },
+      {
+        "hour": 4,
+        "input_kwh": 4.444444444444445,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.55,
+        "cost_usd": 2.4444444444444446
+      },
+      {
+        "hour": 5,
+        "input_kwh": 3.333333333333333,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.5,
+        "cost_usd": 1.6666666666666665
+      },
+      {
+        "hour": 6,
+        "input_kwh": 2.2222222222222223,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.15,
+        "cost_usd": 0.3333333333333333
+      },
+      {
+        "hour": 7,
+        "input_kwh": 3.333333333333333,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.1,
+        "cost_usd": 0.3333333333333333
+      },
+      {
+        "hour": 8,
+        "input_kwh": 5.555555555555555,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.12,
+        "cost_usd": 0.6666666666666666
+      },
+      {
+        "hour": 9,
+        "input_kwh": 3.333333333333333,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.6,
+        "cost_usd": 1.9999999999999998
+      },
+      {
+        "hour": 10,
+        "input_kwh": 4.444444444444445,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.4,
+        "cost_usd": 1.777777777777778
+      },
+      {
+        "hour": 11,
+        "input_kwh": 3.333333333333333,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.1,
+        "cost_usd": 0.3333333333333333
+      }
+    ]
+  },
+  "mpc": {
+    "total_cost_usd": 6.026666666666666,
+    "end_buffer_kwh": 6.0,
+    "input_kwh": 46.666666666666664,
+    "trace": [
+      {
+        "hour": 0,
+        "input_kwh": 4.222222222222222,
+        "stock_kwh": 6.800000000000001,
+        "price_usd_per_kwh": 0.1,
+        "cost_usd": 0.4222222222222223
+      },
+      {
+        "hour": 1,
+        "input_kwh": 8.0,
+        "stock_kwh": 11.0,
+        "price_usd_per_kwh": 0.1,
+        "cost_usd": 0.8
+      },
+      {
+        "hour": 2,
+        "input_kwh": 5.555555555555555,
+        "stock_kwh": 12.0,
+        "price_usd_per_kwh": 0.12,
+        "cost_usd": 0.6666666666666666
+      },
+      {
+        "hour": 3,
+        "input_kwh": 2.2222222222222223,
+        "stock_kwh": 9.0,
+        "price_usd_per_kwh": 0.45,
+        "cost_usd": 1.0
+      },
+      {
+        "hour": 4,
+        "input_kwh": 0.0,
+        "stock_kwh": 5.0,
+        "price_usd_per_kwh": 0.55,
+        "cost_usd": 0.0
+      },
+      {
+        "hour": 5,
+        "input_kwh": -0.0,
+        "stock_kwh": 2.0,
+        "price_usd_per_kwh": 0.5,
+        "cost_usd": -0.0
+      },
+      {
+        "hour": 6,
+        "input_kwh": 2.2222222222222223,
+        "stock_kwh": 2.0,
+        "price_usd_per_kwh": 0.15,
+        "cost_usd": 0.3333333333333333
+      },
+      {
+        "hour": 7,
+        "input_kwh": 8.0,
+        "stock_kwh": 6.2,
+        "price_usd_per_kwh": 0.1,
+        "cost_usd": 0.8
+      },
+      {
+        "hour": 8,
+        "input_kwh": 8.0,
+        "stock_kwh": 8.4,
+        "price_usd_per_kwh": 0.12,
+        "cost_usd": 0.96
+      },
+      {
+        "hour": 9,
+        "input_kwh": 0.0,
+        "stock_kwh": 5.4,
+        "price_usd_per_kwh": 0.6,
+        "cost_usd": 0.0
+      },
+      {
+        "hour": 10,
+        "input_kwh": 0.6666666666666663,
+        "stock_kwh": 2.0,
+        "price_usd_per_kwh": 0.4,
+        "cost_usd": 0.26666666666666655
+      },
+      {
+        "hour": 11,
+        "input_kwh": 7.777777777777778,
+        "stock_kwh": 6.0,
+        "price_usd_per_kwh": 0.1,
+        "cost_usd": 0.7777777777777778
+      }
+    ]
+  }
+}
