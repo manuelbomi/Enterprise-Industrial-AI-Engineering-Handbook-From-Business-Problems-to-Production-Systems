@@ -2,6 +2,11 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
+## 2026-12-28 UTC — Volume 13 business strategy and principal engineering
+- Added synthetic incremental cash/ROI/NPV/TCO, sensitivity and KPI labs, exact constrained portfolio selection, hard-gated vendor comparison, paired randomized quality pilot, planning approximation and independent-review gate.
+- Added junior-friendly business discovery and industrial technology selection, federated architecture, principal leadership, 90-day roadmap, mentoring, executive/Agile scripts, two SVGs and copyable decision/delivery records.
+- Updated navigation, coverage and roadmap; no GitHub Actions or real financial/vendor/field claims.
+
 ## 2026-12-28 UTC — Volume 12 MLOps, DevSecOps and LLMOps
 - Added commented CPU-first labs for fixed-bin drift, delayed outcomes, paired baseline/champion/challenger comparison, independent release signing/approval, persistent generation/rollback/revocation/backup, stable cohorts, operational guards and deterministic LLMOps evaluation.
 - Added local measured evidence, mathematical foundations, two SVG diagrams, business economics, systems design, standards-informed governance, troubleshooting and optional unexecuted framework recipes.

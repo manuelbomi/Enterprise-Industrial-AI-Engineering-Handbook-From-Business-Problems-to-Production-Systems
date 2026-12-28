@@ -26,3 +26,5 @@ Buy commodity OCR or commercial inspection when acceptance evidence and total co
 ## 90-day plan
 
 Days 1–30: listen to executive and operational owners, map data and baseline economics. Days 31–60: compare simple and complex models, run a controlled pilot, agree acceptance criteria. Days 61–90: deploy with monitoring and rollback, train operators and document a scale decision. Use a backlog, sprint demos and retrospectives; mentor through paired reviews and teach-back. Communicate uncertainty and tradeoffs explicitly.
+
+For the full expansion, executable financial/portfolio/pilot tools, leadership cases and copyable records, see [Volume 13](../projects/principal_engineering/README.md).

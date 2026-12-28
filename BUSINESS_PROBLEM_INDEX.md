@@ -89,3 +89,5 @@ Use the [decision-first data engineering index](projects/data_engineering/README
 ## Volume 11 deployment decisions
 
 [Business problem to runtime/architecture table](projects/deployment/README.md#1-start-with-a-business-problem): maintenance risk, edge quality, scheduled inventory/warranty, technician knowledge, robot perception and serving cost. See [capacity and cloud/hybrid selection](projects/deployment/systems-design.md), [economic worksheet and incident playbook](projects/deployment/operations.md) and [observed runtime benchmarks](reports/volume-11-validation.md). Select simplest reliable architecture, not GPU or LLM by default.
+
+For difficulty justifying investments or selecting technology across business units, use [Volume 13 business discovery](projects/principal_engineering/business-discovery.md), [economics](projects/principal_engineering/economics.md) and [portfolio and sourcing](projects/principal_engineering/portfolio-and-sourcing.md).

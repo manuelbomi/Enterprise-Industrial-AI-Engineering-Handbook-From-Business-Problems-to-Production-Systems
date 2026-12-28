@@ -112,3 +112,5 @@ These are learning targets, not claims that all topics have executable implement
 **Deployment deep dive:** [Volume 11](projects/deployment/README.md) explains inference vs training, hardware/runtime selection, same-row FP32/INT8 comparisons, latency and goodput, GPU transfer timing, camera ingestion, scoped advisory serving, signed releases, cloud/edge and industrial acceptance.
 
 [Expanded MLOps, DevSecOps and LLMOps](projects/mlops/README.md): tested local lifecycle, governance and optional framework recipes.
+
+[Expanded principal engineering and leadership](projects/principal_engineering/README.md): business economics, prioritization, sourcing, causal-pilot evidence, communication and mentorship.
