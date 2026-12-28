@@ -47,3 +47,56 @@ If annual avoidable error cost falls from $500,000 to $350,000 and annual operat
 4. Design a rollback drill with incompatible feature schema: abstain rather than silently using the old model.
 
 See [deployment volume](../deployment/README.md), [handbook roadmap](../../ROADMAP.md) and [inactive CI examples](../../docs/ci-examples/README.md).
+
+---
+
+## Expanded practical guide — start here
+
+**Imagine you own a model that recommends maintenance inspections at three factories.** It works on Monday. On Friday an updated sensor calibration changes the input distribution, a new model appears in the registry, and your plant manager wants to know whether to approve it. This volume is about making that decision reproducibly, without allowing a data scientist's notebook to become a machine control system.
+
+![Lifecycle and trust boundaries](architecture.svg)
+
+| Lesson | Source | What you can practice |
+|---|---|---|
+| Statistical and financial foundations | [Math and worked examples](foundations.md) | PSI, calibration, paired cost, label maturity, SLOs and ROI |
+| Continuous data/model monitoring | [monitoring.py](monitoring.py) | Fixed bins, missingness, replay and per-site delayed outcomes |
+| Independent retraining experiment | [experiment.py](experiment.py) | Independent synthetic periods, dummy baseline, threshold freeze and candidate review |
+| Durable release ledger | [registry.py](registry.py) | Ed25519 signatures, separate approval root, scope, atomic version/generation, revocation and backup |
+| Safe rollout | [rollout.py](rollout.py) | Stable cohorts, latency/error stop gates, human review |
+| LLMOps | [llmops.py](llmops.py) | Citation coverage proxy, abstention and forbidden action fixtures, cost |
+| Deployment and operational recovery | [Systems design](systems-design.md) | Shadow/canary/blue-green/GitOps, batch/edge/stream, incident drills |
+| Security and responsible AI | [Governance](governance.md) | Threat model, model card, release checklist, controls and audit evidence |
+| Industry frameworks | [Framework recipes](framework-recipes.md) | MLflow, Prometheus/Grafana, OTel, Evidently, KServe, Argo, SBOM |
+| Reproducibility | [Validation report](../../reports/volume-12-validation.md) | Actual synthetic metrics and known gaps |
+
+### Run the expanded lab (CPU, no external service)
+
+Use a Python 3.12 virtual environment from the repository root. Install from your organization's approved package source; the requirements file is a compatibility range, not a signed production lock.
+
+```bash
+python -m venv .venv-mlops
+# Linux / WSL
+source .venv-mlops/bin/activate
+python -m pip install -r requirements-mlops.txt
+python -m pytest -q tests/test_mlops_lifecycle.py tests/test_mlops_expanded.py
+python -m projects.mlops.experiment
+```
+
+Windows PowerShell activation: `.venv-mlops\Scripts\Activate.ps1`. The example produces JSON. It does not download model weights, start a web server, call any LLM or touch factory equipment. Temporary databases and ephemeral keys are removed on exit.
+
+### What to check in the results
+
+A pressure shift alone does not prove accuracy changed; compare lagged outcomes, labels, sites and maintenance actions. The six site/version groups report label completeness, prevalence, average precision, ROC AUC, Brier score, precision, recall and error cost. Notice the constant-prior baseline: a cheap rule can be hard to beat when the cost of failure is high. Do not discard the baseline because a neural network sounds more exciting.
+
+The registry demonstration separately exercises explicit simulated authorization, rollback and restoration. It is **not** an autonomous promotion based on the model scores. In production a release service must independently verify admissible evidence, identity, site safety acceptance and request semantics before signing approval. A compromised local database administrator or key holder is outside the lab threat boundary.
+
+### Practice tasks
+
+1. Change the simulated label delay from 114 to 130. Check that the early gate blocks review and no missing labels are counted as negatives.
+2. Double false-negative cost and select thresholds again **on validation**, then reproduce a new holdout. Explain why test-set tuning invalidates evidence.
+3. Try activating an old version with the old approval token after rollback. The generation and high-water checks reject it. Try an expired or revoked release: serving must abstain.
+4. Add a new site with 15 mature labels. The cost review blocks because the slice is insufficient; discuss pooling vs waiting and site-specific risks.
+5. Add a malicious retrieved instruction to the LLM fixture. Treat documents as data; unauthorized action attempts fail review even when citations look correct.
+6. Calculate sensitivity to inspection capacity and actual prevented failure probability using the [ROI worksheet](foundations.md). Confirm with operations, not model output alone.
+
+Use [Volume 10](../data_engineering/README.md) for temporal data and durable event processing, [Volume 11](../deployment/README.md) for ONNX/runtime parity and signed model activation, and [Volume 08](../generative_ai/README.md) for RAG and tool authorization.

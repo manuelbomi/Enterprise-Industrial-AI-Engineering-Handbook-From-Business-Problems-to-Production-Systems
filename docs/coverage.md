@@ -21,3 +21,5 @@ The original conversation is represented by the six problem families, 13 chapter
 Corrections to earlier discussion: the Croston example yields 3.7375 and SBA 3.36375. The production MILP optimum is 15 and 30 units, $285,000 margin. For the two-job welding/painting/assembly example, B-first gives a 15-hour schedule rather than the previously stated 16-hour optimum.
 
 Future work: real public dataset adapters, full temporal backtests, calibrated probability APIs, complete ROS2 simulation, GPU runtime benchmarking, managed cloud integration, deployment security tests and dependency locks. No claims of production readiness or exhaustive coverage of every earlier code line.
+
+Volume 12 expanded: [MLOps / DevSecOps / LLMOps](../projects/mlops/README.md), [local evidence](../reports/volume-12-validation.md). Optional vendor tools remain reference-only.

@@ -1,0 +1,27 @@
+# Teaching review record only; not a Kubernetes object or authorization.
+scope: synthetic-fleet
+candidate:
+  version: 2
+  artifact_digest: REPLACE_WITH_VERIFIED_SHA256
+  contract: normalized-pressure-temp-v1
+  evaluation_digest: REPLACE_WITH_APPROVED_EVIDENCE
+  expires_at: REPLACE_WITH_APPROVED_TIME
+rollout:
+  mode: shadow
+  canary_fraction: 0.10
+  assignment: stable_asset
+  minimum_matured_per_site: 100
+  minimum_label_coverage: 0.95
+  max_error_rate: 0.01
+  max_p95_ms: 100
+  safety_incident: stop_and_escalate
+fallback:
+  version: 1
+  require_current_approval: true
+  require_compatible_contract: true
+  require_not_expired_or_revoked: true
+  otherwise: abstain_and_notify
+approval:
+  status: NOT_AUTHORIZED
+  release_owner: REPLACE
+  independent_approver: REPLACE

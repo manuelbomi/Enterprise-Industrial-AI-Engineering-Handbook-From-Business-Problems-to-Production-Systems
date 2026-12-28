@@ -1,0 +1,5 @@
+# CPU-first, local synthetic lab. Use an approved package mirror; not a lockfile.
+numpy>=1.24
+scikit-learn>=1.3
+cryptography>=42
+pytest>=7

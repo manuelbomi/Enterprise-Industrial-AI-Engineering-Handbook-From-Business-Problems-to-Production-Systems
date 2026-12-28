@@ -53,3 +53,5 @@ For hardware-specific problems, check the deployed device's manufacturer documen
 ## Inference deployment troubleshooting
 
 [Volume 11 runbook](projects/deployment/operations.md#3-runbook--symptom-to-decision): CPU vs GPU, ONNX compatibility, raw INT8 resolution, CUDA OOM, camera dropout, cold starts, signed artifact rejection and offline expiry. Use matched target data; never weaken security or safety checks to recover inference.
+
+- [Volume 12 runbooks](projects/mlops/systems-design.md#suggested-incident-runbook): drift, delayed labels, stale/revoked artifact, latency, prompt injection and recovery.
