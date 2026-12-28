@@ -145,3 +145,5 @@ Add links to in-depth chapter sections when the corresponding content becomes ma
 **Label maturity:** outcome horizon and actual label availability have both elapsed. **Generation:** monotonic release-pointer revision preventing stale approvals. **Error-budget burn:** observed error ratio divided by allowed error ratio. **LLMOps:** versioning and operating model, prompt, retrieval, tools and evaluation together. See [Volume 12](projects/mlops/README.md).
 
 **Incremental contribution:** revenue from an intervention less incremental variable cost. **NPV:** discounted incremental cash flows less initial outlay. **TCO:** total cost over comparable horizon including integration, operation and exit. **ITT:** effect of assignment to intervention regardless of compliance. **ADR:** architecture decision record. See [Volume 13](projects/principal_engineering/README.md).
+
+**Vertical slice:** a small end-to-end business workflow with data, actual processing, evaluation and decision output. **Advisory ledger:** scoped immutable local proposal record awaiting human review, not execution authority. See [Volume 14](projects/capstones/README.md).

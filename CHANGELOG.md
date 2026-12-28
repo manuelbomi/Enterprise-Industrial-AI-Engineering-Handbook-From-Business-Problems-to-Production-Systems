@@ -2,6 +2,11 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
+## 2026-12-28 UTC — Volume 14 seven industrial capstones
+- Added seven executable synthetic business decision slices, actual XGBoost/LSTM, OpenCV/CNN, statistical paths/MILP, RF calibration/intervention, CatBoost/LightGBM/cited retrieval, discrete warehouse/fault checks and contract-stream/signed-registry integration.
+- Added scoped idempotent SQLite advisory ledger, bounded signal inbox, seven SVGs, per-project deployment/alternatives/business/safety guides and raw validation; 10 capstone plus 24 prior tests passed locally.
+- Updated navigation and roadmap; no external actions, no GitHub Actions, no real field/financial or production qualification claims.
+
 ## 2026-12-28 UTC — Volume 13 business strategy and principal engineering
 - Added synthetic incremental cash/ROI/NPV/TCO, sensitivity and KPI labs, exact constrained portfolio selection, hard-gated vendor comparison, paired randomized quality pilot, planning approximation and independent-review gate.
 - Added junior-friendly business discovery and industrial technology selection, federated architecture, principal leadership, 90-day roadmap, mentoring, executive/Agile scripts, two SVGs and copyable decision/delivery records.

@@ -78,3 +78,5 @@ When adding an architecture, include: input contracts, quality/authorization gat
 - [Volume 12 lifecycle architecture](projects/mlops/architecture.svg) and [progressive release/fallback](projects/mlops/release.svg): data, trust, serving and human decision planes.
 
 - [Volume 13 business-to-production decision architecture](projects/principal_engineering/decision-architecture.svg) and [portfolio delivery gates](projects/principal_engineering/portfolio-gates.svg).
+
+- [Volume 14 seven architecture diagrams and integration guide](projects/capstones/README.md): maintenance, quality, inventory, sourcing, lifecycle, warehouse and enterprise platform.

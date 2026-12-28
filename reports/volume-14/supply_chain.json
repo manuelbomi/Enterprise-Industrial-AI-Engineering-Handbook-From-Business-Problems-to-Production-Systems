@@ -1,0 +1,83 @@
+{
+  "sizes": [
+    800,
+    300,
+    160
+  ],
+  "seeds": [
+    1431,
+    1432,
+    1433
+  ],
+  "holdout": {
+    "prior": {
+      "n": 160,
+      "threshold": 0.05,
+      "prevalence": 0.3875,
+      "precision": 0.3875,
+      "recall": 1.0,
+      "ap": 0.3875,
+      "roc_auc": 0.5,
+      "brier": 0.23803281250000002,
+      "reviews": 160,
+      "fp": 98,
+      "fn": 0,
+      "error_cost_usd": 9800
+    },
+    "rf_raw": {
+      "n": 160,
+      "threshold": 0.05,
+      "prevalence": 0.3875,
+      "precision": 0.3875,
+      "recall": 1.0,
+      "ap": 0.6507004188162919,
+      "roc_auc": 0.7360105332455563,
+      "brier": 0.19917262738950445,
+      "reviews": 160,
+      "fp": 98,
+      "fn": 0,
+      "error_cost_usd": 9800
+    },
+    "rf_calibrated": {
+      "n": 160,
+      "threshold": 0.05,
+      "prevalence": 0.3875,
+      "precision": 0.3875,
+      "recall": 1.0,
+      "ap": 0.6507004188162919,
+      "roc_auc": 0.7360105332455563,
+      "brier": 0.2114493748830978,
+      "reviews": 160,
+      "fp": 98,
+      "fn": 0,
+      "error_cost_usd": 9800
+    }
+  },
+  "policy": {
+    "none": {
+      "orders": 0,
+      "spend_usd": 0,
+      "simulated_avoided_delays": 0,
+      "simulated_total_cost_usd": 94768
+    },
+    "probability_rank": {
+      "orders": 18,
+      "spend_usd": 3966,
+      "simulated_avoided_delays": 7,
+      "simulated_total_cost_usd": 87594
+    },
+    "constrained": {
+      "orders": 20,
+      "spend_usd": 3956,
+      "simulated_avoided_delays": 8,
+      "simulated_total_cost_usd": 82698
+    }
+  },
+  "ledger": {
+    "pending_human_review": 20,
+    "deduplicated_retries": 20,
+    "external_actions": 0
+  },
+  "note": "Constant .6 intervention effectiveness is a hypothetical causal assumption.",
+  "local_wall_seconds": 0.4391585109999596
+}

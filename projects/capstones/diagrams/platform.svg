@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="322" viewBox="0 0 1080 322">
+<title>Enterprise AI platform vertical slice</title>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#35546b"/></marker></defs>
+<rect width="1080" height="322" rx="12" fill="#f5f8fb"/>
+<text x="24" y="34" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#17354b">Enterprise AI platform — synthetic local vertical slice</text>
+<rect x="25" y="73" width="230" height="74" rx="8" fill="#dbeaf4" stroke="#527995"/>
+<text x="140" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354b">Gateway event fixtures<tspan x="140" dy="20" font-size="12">input / processing</tspan></text>
+<rect x="290" y="73" width="230" height="74" rx="8" fill="#dbeaf4" stroke="#527995"/>
+<text x="405" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354b">Contract / receipt gate<tspan x="405" dy="20" font-size="12">input / processing</tspan></text>
+<rect x="555" y="73" width="230" height="74" rx="8" fill="#dbeaf4" stroke="#527995"/>
+<text x="670" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354b">Durable windows<tspan x="670" dy="20" font-size="12">input / processing</tspan></text>
+<rect x="820" y="73" width="230" height="74" rx="8" fill="#dbeaf4" stroke="#527995"/>
+<text x="935" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354b">Train + holdout<tspan x="935" dy="20" font-size="12">evaluation / decision</tspan></text>
+<rect x="820" y="208" width="230" height="74" rx="8" fill="#dbeaf4" stroke="#527995"/>
+<text x="935" y="241" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354b">Signed registry<tspan x="935" dy="20" font-size="12">evaluation / decision</tspan></text>
+<rect x="555" y="208" width="230" height="74" rx="8" fill="#dbeaf4" stroke="#527995"/>
+<text x="670" y="241" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354b">Scoped inference<tspan x="670" dy="20" font-size="12">evaluation / decision</tspan></text>
+<rect x="290" y="208" width="230" height="74" rx="8" fill="#d9eedf" stroke="#527995"/>
+<text x="405" y="241" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354b">Advisory review<tspan x="405" dy="20" font-size="12">approved / advisory only</tspan></text>
+<rect x="25" y="208" width="230" height="74" rx="8" fill="#d9eedf" stroke="#527995"/>
+<text x="140" y="241" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#17354b">Mature labels / rollback<tspan x="140" dy="20" font-size="12">approved / advisory only</tspan></text>
+<g stroke="#35546b" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M255 110H285"/><path d="M520 110H550"/><path d="M785 110H815"/><path d="M935 147V203"/><path d="M820 245H790"/><path d="M555 245H525"/><path d="M290 245H260"/></g>
+<text x="24" y="307" font-family="Arial,sans-serif" font-size="13" fill="#35546b">No external execution; human review and independently validated site controls remain outside AI.</text></svg>

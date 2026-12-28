@@ -1,0 +1,163 @@
+{
+  "stream": {
+    "events": 10,
+    "dispositions": [
+      "accepted",
+      "accepted",
+      "accepted",
+      "accepted",
+      "accepted",
+      "accepted",
+      "late-for-reconciliation",
+      "duplicate",
+      "accepted",
+      "accepted"
+    ],
+    "replays": [
+      "replayed-offset",
+      "replayed-offset",
+      "replayed-offset",
+      "replayed-offset",
+      "replayed-offset",
+      "replayed-offset",
+      "replayed-offset",
+      "replayed-offset",
+      "replayed-offset",
+      "replayed-offset"
+    ],
+    "finalized_windows": [
+      [
+        "division-a",
+        "plant-1",
+        "pump-01",
+        1767225600,
+        3,
+        110.0
+      ],
+      [
+        "division-a",
+        "plant-1",
+        "pump-01",
+        1767225660,
+        1,
+        130.0
+      ],
+      [
+        "division-b",
+        "plant-1",
+        "pump-01",
+        1767225600,
+        1,
+        200.0
+      ],
+      [
+        "division-b",
+        "plant-1",
+        "pump-01",
+        1767225660,
+        1,
+        210.0
+      ]
+    ],
+    "watermark_offset_seconds": 150,
+    "open_windows": 2
+  },
+  "seeds": [
+    1461,
+    1462,
+    1463
+  ],
+  "sizes": [
+    800,
+    200,
+    200
+  ],
+  "holdout": {
+    "incumbent": {
+      "n": 200,
+      "threshold": 0.1,
+      "prevalence": 0.255,
+      "precision": 0.2926829268292683,
+      "recall": 0.9411764705882353,
+      "ap": 0.5568211153865636,
+      "roc_auc": 0.7620739570996183,
+      "brier": 0.1623426122982286,
+      "reviews": 164,
+      "fp": 116,
+      "fn": 3,
+      "error_cost_usd": 7300
+    },
+    "candidate": {
+      "n": 200,
+      "threshold": 0.1,
+      "prevalence": 0.255,
+      "precision": 0.29375,
+      "recall": 0.9215686274509803,
+      "ap": 0.5568211153865636,
+      "roc_auc": 0.7620739570996183,
+      "brier": 0.1611238142746692,
+      "reviews": 160,
+      "fp": 113,
+      "fn": 4,
+      "error_cost_usd": 7650
+    },
+    "prior": {
+      "n": 200,
+      "threshold": 0.05,
+      "prevalence": 0.255,
+      "precision": 0.255,
+      "recall": 1.0,
+      "ap": 0.255,
+      "roc_auc": 0.5,
+      "brier": 0.1940390625,
+      "reviews": 200,
+      "fp": 149,
+      "fn": 0,
+      "error_cost_usd": 7450
+    }
+  },
+  "maturity_early": {
+    "division-a/candidate": {
+      "predictions": 200,
+      "eligible": 200,
+      "matured": 160,
+      "label_coverage": 0.8,
+      "precision": 0.3046875,
+      "recall": 0.9285714285714286,
+      "prevalence": 0.2625,
+      "brier": 0.16474605572817466,
+      "pr_auc_ap": 0.5872116234772284,
+      "roc_auc": 0.7691686844229217,
+      "cost_usd": 5950
+    }
+  },
+  "maturity_final": {
+    "division-a/candidate": {
+      "predictions": 200,
+      "eligible": 200,
+      "matured": 200,
+      "label_coverage": 1.0,
+      "precision": 0.29375,
+      "recall": 0.9215686274509803,
+      "prevalence": 0.255,
+      "brier": 0.1611238142746692,
+      "pr_auc_ap": 0.5568211153865636,
+      "roc_auc": 0.7620739570996183,
+      "cost_usd": 7650
+    }
+  },
+  "cross_scope_windows_blocked": 2,
+  "restored_generation": 3,
+  "failure_gates": {
+    "wrong_scope": "abstained",
+    "wrong_contract": "abstained",
+    "expired": "abstained"
+  },
+  "ledger": {
+    "pending_human_review": 2,
+    "deduplicated_retries": 2,
+    "external_actions": 0
+  },
+  "boundary": "Ephemeral keys, scoped local artifact, scripted approval/rollback; no actual external model-serving integration.",
+  "local_wall_seconds": 0.4581169770001452
+}

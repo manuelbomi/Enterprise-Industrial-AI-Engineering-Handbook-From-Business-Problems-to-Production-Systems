@@ -1,0 +1,108 @@
+{
+  "sizes": [
+    320,
+    100,
+    160
+  ],
+  "seeds": [
+    1411,
+    1412,
+    1413
+  ],
+  "validation": {
+    "prior": {
+      "n": 100,
+      "threshold": 0.05,
+      "prevalence": 0.22,
+      "precision": 0.22,
+      "recall": 1.0,
+      "ap": 0.22,
+      "roc_auc": 0.5,
+      "brier": 0.17160351562499992,
+      "reviews": 100,
+      "fp": 78,
+      "fn": 0,
+      "error_cost_usd": 780
+    },
+    "opencv_tabular": {
+      "n": 100,
+      "threshold": 0.1,
+      "prevalence": 0.22,
+      "precision": 0.38461538461538464,
+      "recall": 0.9090909090909091,
+      "ap": 0.7559747131344727,
+      "roc_auc": 0.8741258741258742,
+      "brier": 0.09830223957051797,
+      "reviews": 52,
+      "fp": 32,
+      "fn": 2,
+      "error_cost_usd": 480
+    },
+    "tiny_cnn_sensor": {
+      "n": 100,
+      "threshold": 0.05,
+      "prevalence": 0.22,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "ap": 0.9570346320346319,
+      "roc_auc": 0.9848484848484849,
+      "brier": 0.04215477285019843,
+      "reviews": 33,
+      "fp": 11,
+      "fn": 0,
+      "error_cost_usd": 110
+    }
+  },
+  "holdout": {
+    "prior": {
+      "n": 160,
+      "threshold": 0.05,
+      "prevalence": 0.21875,
+      "precision": 0.21875,
+      "recall": 1.0,
+      "ap": 0.21875,
+      "roc_auc": 0.5,
+      "brier": 0.17090820312499996,
+      "reviews": 160,
+      "fp": 125,
+      "fn": 0,
+      "error_cost_usd": 1250
+    },
+    "opencv_tabular": {
+      "n": 160,
+      "threshold": 0.1,
+      "prevalence": 0.21875,
+      "precision": 0.38095238095238093,
+      "recall": 0.9142857142857143,
+      "ap": 0.8088372261548848,
+      "roc_auc": 0.9177142857142857,
+      "brier": 0.08794391794280824,
+      "reviews": 84,
+      "fp": 52,
+      "fn": 3,
+      "error_cost_usd": 760
+    },
+    "tiny_cnn_sensor": {
+      "n": 160,
+      "threshold": 0.05,
+      "prevalence": 0.21875,
+      "precision": 0.7446808510638298,
+      "recall": 1.0,
+      "ap": 0.9812631894812746,
+      "roc_auc": 0.9938285714285715,
+      "brier": 0.027781380120425324,
+      "reviews": 47,
+      "fp": 12,
+      "fn": 0,
+      "error_cost_usd": 120
+    }
+  },
+  "selected_on_validation": "tiny_cnn_sensor",
+  "ledger": {
+    "pending_human_review": 47,
+    "deduplicated_retries": 47,
+    "external_actions": 0
+  },
+  "boundary": "No reject or machine motion; existing inspection unchanged.",
+  "local_wall_seconds": 4.003775825000048
+}
