@@ -52,3 +52,5 @@ This handbook uses local validation only; no active GitHub Actions. See [observe
 [Volume 11 locally observed deployment](reports/volume-11-validation.md): matched CPU PyTorch/ONNX/ORT/OpenVINO/LiteRT holdout, raw vs normalized INT8, bytes, parity and decision flips, warm batch timings, actual CPU matrix/camera lab, hypothetical queue simulation and signed ASGI checks. No GPU or field performance claim.
 
 [Volume 12 locally observed lifecycle](reports/volume-12-validation.md): synthetic matched holdout, lagged label completeness, cost, local JSON inference timing, signed release recovery and fixture-based LLM checks. Not a field ROI/SLO or LLM benchmark.
+
+[Volume 13 local decision packet](reports/volume-13-validation.md): deterministic illustrative cash flows, 2,000 scenario draws, exact feasible portfolio enumeration, comparable TCO and gated scorecard, 12 synthetic randomized matched pairs with exact test and bootstrap. Not real company savings or field evidence.

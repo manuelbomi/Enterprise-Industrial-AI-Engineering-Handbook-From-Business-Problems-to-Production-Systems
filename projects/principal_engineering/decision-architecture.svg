@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470">
+<title>From business discovery to monitored production decisions</title>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#35546b"/></marker></defs>
+<rect width="1100" height="470" rx="12" fill="#f5f8fb"/>
+<g font-family="Arial,sans-serif" fill="#17354b">
+<text x="28" y="35" font-size="23" font-weight="bold">Business-to-production architecture — evidence at each boundary</text>
+<text x="28" y="76" font-size="15" font-weight="bold">Discover and define</text>
+<text x="28" y="211" font-size="15" font-weight="bold">Develop and evaluate</text>
+<text x="28" y="346" font-size="15" font-weight="bold">Deploy, act and learn</text>
+<g fill="#dbeaf4" stroke="#527995" stroke-width="1.5">
+<rect x="30" y="90" width="220" height="76" rx="8"/><rect x="300" y="90" width="220" height="76" rx="8"/><rect x="570" y="90" width="220" height="76" rx="8"/><rect x="840" y="90" width="220" height="76" rx="8"/>
+<rect x="30" y="225" width="220" height="76" rx="8"/><rect x="300" y="225" width="220" height="76" rx="8"/><rect x="570" y="225" width="220" height="76" rx="8"/><rect x="840" y="225" width="220" height="76" rx="8"/>
+<rect x="30" y="360" width="220" height="76" rx="8"/><rect x="300" y="360" width="220" height="76" rx="8"/><rect x="570" y="360" width="220" height="76" rx="8"/><rect x="840" y="360" width="220" height="76" rx="8"/>
+</g>
+<g text-anchor="middle" font-size="15"><text x="140" y="116">Executive sponsor<tspan x="140" dy="22">Decision and owner</tspan></text><text x="410" y="116">Operations + finance<tspan x="410" dy="22">Baseline + cash drivers</tspan></text><text x="680" y="116">Portfolio and rights<tspan x="680" dy="22">Resource / hard gates</tspan></text><text x="950" y="116">ERP / MES / CMMS / IoT<tspan x="950" dy="22">Authorized data source</tspan></text>
+<text x="140" y="251">Data contract<tspan x="140" dy="22">Quality + lineage</tspan></text><text x="410" y="251">Rules / vendor / ML<tspan x="410" dy="22">Train, compare, validate</tspan></text><text x="680" y="251">Independent holdout<tspan x="680" dy="22">Cost and slice evidence</tspan></text><text x="950" y="251">Pilot / security / site<tspan x="950" dy="22">Independent approvals</tspan></text>
+<text x="140" y="386">Approved serving<tspan x="140" dy="22">Batch / stream / edge</tspan></text><text x="410" y="386">Human decision<tspan x="410" dy="22">Independent controls</tspan></text><text x="680" y="386">Monitor + fallback<tspan x="680" dy="22">Cost, quality, SLO</tspan></text><text x="950" y="386">Finance + sponsor<tspan x="950" dy="22">Scale / hold / retire</tspan></text></g></g>
+<g stroke="#35546b" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M250 128H295"/><path d="M520 128H565"/><path d="M790 128H835"/><path d="M250 263H295"/><path d="M520 263H565"/><path d="M790 263H835"/><path d="M250 398H295"/><path d="M520 398H565"/><path d="M790 398H835"/><path d="M950 166V185H140V220"/><path d="M950 301V320H140V355"/><path stroke-dasharray="5 4" d="M1060 398H1080V61H140V85"/></g>
+</svg>

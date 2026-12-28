@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="360" viewBox="0 0 1050 360">
+<title>Portfolio decisions and evidence gates</title>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#35546b"/></marker></defs>
+<rect width="1050" height="360" rx="12" fill="#f5f8fb"/>
+<g font-family="Arial,sans-serif" fill="#17354b"><text x="25" y="34" font-size="22" font-weight="bold">Portfolio governance — fund the next evidence, not a promise</text>
+<g fill="#dbeaf4" stroke="#527995"><rect x="25" y="78" width="220" height="76" rx="7"/><rect x="285" y="78" width="220" height="76" rx="7"/><rect x="545" y="78" width="220" height="76" rx="7"/><rect x="805" y="78" width="220" height="76" rx="7"/></g>
+<g fill="#f8e4d8" stroke="#b7663e"><rect x="285" y="237" width="220" height="76" rx="7"/><rect x="545" y="237" width="220" height="76" rx="7"/></g>
+<g font-size="15" text-anchor="middle"><text x="135" y="105">Discovery approval<tspan x="135" dy="21">Owner, baseline, ROI</tspan></text><text x="395" y="105">Prioritize / source<tspan x="395" dy="21">Capacity + hard gates</tspan></text><text x="655" y="105">Controlled pilot<tspan x="655" dy="21">Impact + uncertainty</tspan></text><text x="915" y="105">Scale review<tspan x="915" dy="21">Site and benefit owner</tspan></text><text x="395" y="265">Hold / investigate<tspan x="395" dy="21">Missing proof or rights</tspan></text><text x="655" y="265">Stop / retire / fallback<tspan x="655" dy="21">No unsafe deployment</tspan></text></g>
+<g stroke="#35546b" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M245 116H280"/><path d="M505 116H540"/><path d="M765 116H800"/><path d="M395 154V232"/><path d="M655 154V232"/><path d="M505 275H540"/><path d="M915 154V202H655V232"/></g>
+<text x="410" y="196" font-size="13">missing gate</text><text x="670" y="195" font-size="13">fail or harm</text></g></svg>

@@ -14,7 +14,7 @@
 - **10 — Enterprise data engineering:** [Full content](../projects/data_engineering/README.md) · [Validation](../reports/volume-10-validation.md) — Expanded
 - **11 — Cloud, edge and GPU deployment:** [Full content](../projects/deployment/README.md) · [Validation](../reports/volume-11-validation.md) — Expanded
 - **12 — Production MLOps and DevSecOps:** [Full content](../projects/mlops/README.md) — Expanded — [local validation](../reports/volume-12-validation.md)
-- **13 — Principal engineering and leadership:** [Full content](../chapters/13-business-leadership/README.md) — Introductory
+- **13 — Principal engineering and leadership:** [Full content](../projects/principal_engineering/README.md) — Expanded — [local validation](../reports/volume-13-validation.md)
 - **14 — Seven industrial capstones:** [Full content](../ROADMAP.md#seven-capstones-definition-and-boundary) — Planned
 - **15 — Architecture and troubleshooting:** [Full content](../TROUBLESHOOTING.md) — Planned
 

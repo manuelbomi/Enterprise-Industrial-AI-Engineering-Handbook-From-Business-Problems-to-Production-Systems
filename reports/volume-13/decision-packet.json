@@ -1,0 +1,148 @@
+{
+  "scope": "synthetic illustrative decision case; no actual manufacturer data",
+  "maintenance": {
+    "expected_prevented_incidents": 67.2,
+    "gross_avoided_loss_usd": 369600.0,
+    "inspection_cost_usd": 48750,
+    "platform_cost_usd": 85000,
+    "net_operating_cash_usd": 235850.0
+  },
+  "maintenance_financials": {
+    "npv_usd": 426524.04207362875,
+    "undiscounted_net_usd": 547550.0,
+    "simple_roi": 3.4221875,
+    "payback_years": 0.6783972864108544
+  },
+  "uncertainty_scenarios": {
+    "draws": 2000,
+    "seed": 13,
+    "p10_npv_usd": 130882.77578873624,
+    "median_npv_usd": 422191.46835136786,
+    "p90_npv_usd": 797416.5743173168,
+    "fraction_npv_negative": 0.02
+  },
+  "inventory": {
+    "one_time_working_capital_usd": 5000000.0,
+    "annual_carrying_cash_usd": 1100000.0
+  },
+  "sales_incremental_margin_usd": 40000.0,
+  "oee": {
+    "availability": 0.875,
+    "performance": 0.9047619047619048,
+    "quality": 0.95,
+    "oee": 0.7520833333333332
+  },
+  "inventory_turns": 2.4,
+  "portfolio": {
+    "selected": [
+      "data-foundation",
+      "predictive-maintenance",
+      "technician-search"
+    ],
+    "npv_kusd": 401.5240420736287,
+    "investment_kusd": 290,
+    "engineer_months": 13,
+    "feasible_subsets": 10
+  },
+  "portfolio_tight": {
+    "selected": [
+      "data-foundation",
+      "quality-vision"
+    ],
+    "npv_kusd": 130,
+    "investment_kusd": 205,
+    "engineer_months": 10,
+    "feasible_subsets": 5
+  },
+  "sourcing": [
+    {
+      "option": "partner",
+      "eligible": true,
+      "blockers": [],
+      "discounted_tco_usd": 365033.80916604056,
+      "weighted_score_0_to_1": 0.77
+    },
+    {
+      "option": "build",
+      "eligible": true,
+      "blockers": [],
+      "discounted_tco_usd": 386408.7152516904,
+      "weighted_score_0_to_1": 0.75
+    },
+    {
+      "option": "buy",
+      "eligible": false,
+      "blockers": [
+        "data_rights",
+        "exit_plan"
+      ],
+      "discounted_tco_usd": 354981.2171299774,
+      "weighted_score_0_to_1": 0.91
+    }
+  ],
+  "sourcing_portability": [
+    {
+      "option": "build",
+      "eligible": true,
+      "blockers": [],
+      "discounted_tco_usd": 386408.7152516904,
+      "weighted_score_0_to_1": 0.86
+    },
+    {
+      "option": "partner",
+      "eligible": true,
+      "blockers": [],
+      "discounted_tco_usd": 365033.80916604056,
+      "weighted_score_0_to_1": 0.7
+    },
+    {
+      "option": "buy",
+      "eligible": false,
+      "blockers": [
+        "data_rights",
+        "exit_plan"
+      ],
+      "discounted_tco_usd": 354981.2171299774,
+      "weighted_score_0_to_1": 0.7
+    }
+  ],
+  "pilot": {
+    "pairs": 12,
+    "lines": 24,
+    "effect_scrap_per_1000": -8.217637247541722,
+    "exact_randomization_p": 0.00048828125,
+    "bootstrap_pair_interval_95": [
+      -10.153842429739356,
+      -6.052176715093148
+    ],
+    "bootstrap_draws": 2000,
+    "pair_effects": [
+      -12.296525444043837,
+      -8.427193651697628,
+      -0.9414900839398612,
+      -12.266920054343288,
+      -10.85876870869155,
+      -2.485449092407311,
+      -8.404908279672377,
+      -4.436553683343604,
+      -10.460566627470278,
+      -11.81075291672746,
+      -8.357308701879873,
+      -7.865209726283595
+    ]
+  },
+  "pilot_seed": 1301,
+  "analysis_seed": 1302,
+  "illustrative_planning_pairs": 21,
+  "pilot_review": {
+    "status": "HOLD",
+    "blockers": [
+      "site_safety: missing or failed",
+      "security: missing or failed",
+      "quality_escape: missing or failed",
+      "workflow_acceptance: missing or failed",
+      "data_rights: missing or failed",
+      "insufficient matched pairs"
+    ]
+  }
+}

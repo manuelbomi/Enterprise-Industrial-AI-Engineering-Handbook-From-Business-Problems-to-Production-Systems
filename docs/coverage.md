@@ -23,3 +23,5 @@ Corrections to earlier discussion: the Croston example yields 3.7375 and SBA 3.3
 Future work: real public dataset adapters, full temporal backtests, calibrated probability APIs, complete ROS2 simulation, GPU runtime benchmarking, managed cloud integration, deployment security tests and dependency locks. No claims of production readiness or exhaustive coverage of every earlier code line.
 
 Volume 12 expanded: [MLOps / DevSecOps / LLMOps](../projects/mlops/README.md), [local evidence](../reports/volume-12-validation.md). Optional vendor tools remain reference-only.
+
+Volume 13 expanded: [business strategy and principal engineering](../projects/principal_engineering/README.md), [local evidence](../reports/volume-13-validation.md). Financial and pilot outputs synthetic, not real operating outcomes.
