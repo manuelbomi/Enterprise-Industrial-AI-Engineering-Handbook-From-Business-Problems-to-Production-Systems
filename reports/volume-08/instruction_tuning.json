@@ -1,0 +1,99 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "training_prompts": 424,
+  "test_prompts": 104,
+  "train_combinations": 106,
+  "test_combinations": 26,
+  "base_steps": 40,
+  "sft_steps": 200,
+  "base_lm": {
+    "queries": 104,
+    "first_value_accuracy": 0.0,
+    "exact_value_eos_accuracy": 0.0,
+    "verified_answers": 0,
+    "abstained_by_exact_gate": 104,
+    "unsupported_released": 0,
+    "parameter_count": 43824,
+    "trainable_count": 43824
+  },
+  "full_sft": {
+    "queries": 104,
+    "first_value_accuracy": 0.4230769230769231,
+    "exact_value_eos_accuracy": 0.4230769230769231,
+    "verified_answers": 44,
+    "abstained_by_exact_gate": 60,
+    "unsupported_released": 0,
+    "parameter_count": 43824,
+    "trainable_count": 43824
+  },
+  "lora_sft": {
+    "queries": 104,
+    "first_value_accuracy": 0.3076923076923077,
+    "exact_value_eos_accuracy": 0.3076923076923077,
+    "verified_answers": 32,
+    "abstained_by_exact_gate": 72,
+    "unsupported_released": 0,
+    "parameter_count": 49968,
+    "trainable_count": 6144
+  },
+  "extractive_baseline_accuracy": 1.0,
+  "merged_lora_max_absolute_logit_difference": 2.1457672119140625e-06,
+  "training_loss": {
+    "base": [
+      {
+        "step": 1,
+        "train_loss": 3.1411235332489014
+      },
+      {
+        "step": 40,
+        "train_loss": 0.8619385957717896
+      }
+    ],
+    "full": [
+      {
+        "step": 1,
+        "train_loss": 3.303769826889038
+      },
+      {
+        "step": 50,
+        "train_loss": 1.18757963180542
+      },
+      {
+        "step": 100,
+        "train_loss": 1.0153347253799438
+      },
+      {
+        "step": 150,
+        "train_loss": 0.9401888847351074
+      },
+      {
+        "step": 200,
+        "train_loss": 0.6147755980491638
+      }
+    ],
+    "lora": [
+      {
+        "step": 1,
+        "train_loss": 3.303769826889038
+      },
+      {
+        "step": 50,
+        "train_loss": 1.2605314254760742
+      },
+      {
+        "step": 100,
+        "train_loss": 1.2620030641555786
+      },
+      {
+        "step": 150,
+        "train_loss": 1.2487618923187256
+      },
+      {
+        "step": 200,
+        "train_loss": 1.1659396886825562
+      }
+    ]
+  },
+  "note": "random-config tiny Llama architecture; no downloaded pretrained weights; exact gate is domain-specific"
+}

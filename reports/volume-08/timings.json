@@ -1,0 +1,14 @@
+{
+  "chunking": 0.064,
+  "retrieval": 2.66,
+  "rag": 3.841,
+  "graph_retrieval": 0.052,
+  "tool_gateway": 1.722,
+  "agent_graph": 2.676,
+  "mcp_client": 3.597,
+  "dense_encoder": 16.184,
+  "instruction_tuning": 12.693,
+  "vision_language": 12.333,
+  "quantization": 0.125,
+  "serving": 1.651
+}

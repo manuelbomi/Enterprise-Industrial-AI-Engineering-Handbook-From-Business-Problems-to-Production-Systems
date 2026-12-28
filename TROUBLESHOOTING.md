@@ -37,3 +37,7 @@ For hardware-specific problems, check the deployed device's manufacturer documen
 ## Optimization
 
 [Volume 07 failure/recovery and exercises](projects/optimization/systems-design.md#5-failure-modes-and-how-to-recover): infeasible/unbounded models, deadline and gap, bad capacity/units, integer rounding and row audits, schedule overlaps, scenario error, queue variability, stale inputs and idempotent ERP review. Never remove a hard constraint, silently substitute a solver or issue a physical action to make an optimization run appear successful.
+
+## Language and knowledge systems
+
+[Volume 08](projects/generative_ai/README.md#7-deployment-troubleshooting-and-practice) and [incident runbook](projects/generative_ai/systems-design.md#6-exercises-and-common-incident-runbook): verify source/version/scope before ranking, revalidate citations, expire stale actions, isolate permission failures, avoid cross-tenant cache, compare baseline/reranker on same holdout, reject blank images independently of model confidence.

@@ -1,0 +1,48 @@
+{
+  "synthetic": true,
+  "north": {
+    "status": "answered",
+    "value": "north-j09-desk",
+    "citation": "north_demo-juniper-queue-v2",
+    "route": "metadata",
+    "cache_hit": false
+  },
+  "north_repeat": {
+    "status": "answered",
+    "value": "north-j09-desk",
+    "citation": "north_demo-juniper-queue-v2",
+    "route": "metadata",
+    "cache_hit": true
+  },
+  "south": {
+    "status": "answered",
+    "value": "south-j09-desk",
+    "citation": "south_demo-juniper-queue-v2",
+    "route": "metadata",
+    "cache_hit": false
+  },
+  "technician_restricted": {
+    "status": "abstain",
+    "value": null,
+    "citation": null,
+    "route": "metadata",
+    "cache_hit": false
+  },
+  "unsupported_route": {
+    "status": "abstain",
+    "value": null,
+    "citation": null,
+    "route": "abstain_or_review",
+    "cache_hit": false
+  },
+  "revoked": {
+    "status": "abstain",
+    "value": null,
+    "citation": null,
+    "route": "metadata",
+    "cache_hit": false
+  },
+  "unauthenticated_http_status": 401,
+  "extra_tenant_argument_http_status": 422,
+  "transport": "local ASGI TestClient; no listening server"
+}

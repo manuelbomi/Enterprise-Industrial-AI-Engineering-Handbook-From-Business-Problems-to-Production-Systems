@@ -1,0 +1,93 @@
+{
+  "synthetic": true,
+  "planner_queue_comparison": [
+    {
+      "family": "juniper",
+      "field": "queue",
+      "value": "north-j09-desk",
+      "citation": "north_demo-juniper-queue-v2",
+      "path": [
+        [
+          "family",
+          "juniper"
+        ],
+        [
+          "field",
+          "juniper",
+          "queue"
+        ],
+        [
+          "record",
+          "north_demo-juniper-queue-v2"
+        ]
+      ]
+    },
+    {
+      "family": "willow",
+      "field": "queue",
+      "value": "north-w12-desk",
+      "citation": "north_demo-willow-queue-v2",
+      "path": [
+        [
+          "family",
+          "willow"
+        ],
+        [
+          "field",
+          "willow",
+          "queue"
+        ],
+        [
+          "record",
+          "north_demo-willow-queue-v2"
+        ]
+      ]
+    }
+  ],
+  "planner_review_windows": [
+    {
+      "family": "juniper",
+      "field": "window",
+      "value": "15 calendar days",
+      "citation": "north_demo-juniper-window-v2",
+      "path": [
+        [
+          "family",
+          "juniper"
+        ],
+        [
+          "field",
+          "juniper",
+          "window"
+        ],
+        [
+          "record",
+          "north_demo-juniper-window-v2"
+        ]
+      ]
+    },
+    {
+      "family": "willow",
+      "field": "window",
+      "value": "18 calendar days",
+      "citation": "north_demo-willow-window-v2",
+      "path": [
+        [
+          "family",
+          "willow"
+        ],
+        [
+          "field",
+          "willow",
+          "window"
+        ],
+        [
+          "record",
+          "north_demo-willow-window-v2"
+        ]
+      ]
+    }
+  ],
+  "technician_restricted_windows": [],
+  "method": "metadata graph traversal; not model-generated graph facts"
+}

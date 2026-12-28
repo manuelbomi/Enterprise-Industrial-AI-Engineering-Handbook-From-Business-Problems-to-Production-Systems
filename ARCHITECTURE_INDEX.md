@@ -47,3 +47,9 @@ When adding an architecture, include: input contracts, quality/authorization gat
 - [Forecast/constraints → solve → independent audit → approved proposal](projects/optimization/architecture.svg)
 - [Measured LP feasible region, CP-SAT schedule, inventory and queue diagnostics](projects/optimization/diagnostics.svg)
 - [Production, procurement and scheduling design patterns](projects/optimization/systems-design.md)
+
+## Volume 08 — enterprise knowledge and bounded actions
+
+- [Authorized retrieval, verification, review and operations](projects/generative_ai/architecture.svg)
+- [Measured retrieval, fine-tuning, VLM and matrix quantization diagnostics](projects/generative_ai/diagnostics.svg)
+- [Enterprise architecture, threat model and ROI](projects/generative_ai/systems-design.md)

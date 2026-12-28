@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "transport": "local stdio",
+  "tools": [
+    "lookup_record"
+  ],
+  "results": {
+    "allowed": {
+      "status": "answered",
+      "value": "north-j09-desk",
+      "citation": "north_demo-juniper-queue-v2"
+    },
+    "forbidden_role": {
+      "status": "abstain",
+      "value": null,
+      "citation": null
+    },
+    "cross_tenant_prompt": {
+      "status": "abstain",
+      "value": null,
+      "citation": null
+    }
+  },
+  "unknown_tool_rejected": true
+}

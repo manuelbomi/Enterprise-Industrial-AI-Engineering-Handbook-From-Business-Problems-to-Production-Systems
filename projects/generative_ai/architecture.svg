@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+<title id="title">Permission-aware enterprise knowledge and bounded tool decisions</title>
+<desc id="desc">Approved sources and identity go through scoped retrieval, optional generation and independent verification. Separately, evaluation trains and validates offline. Proposals must go through human approval and host-side checks; failed checks fall back to review.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#35526d"/></marker><style>text{font-family:Arial,sans-serif;fill:#183047}.heading{font-size:28px;font-weight:bold}.sub{font-size:15px}.label{font-size:16px;font-weight:bold}.small{font-size:13px}.box{fill:#eaf2f9;stroke:#5c7e99;stroke-width:1.6;rx:10}.gate{fill:#e1f3ec;stroke:#3e8872;stroke-width:1.8;rx:10}.review{fill:#fff2d8;stroke:#a87527;stroke-width:1.6;rx:10}.line{stroke:#35526d;stroke-width:2.2;fill:none;marker-end:url(#arrow)}.dash{stroke:#35526d;stroke-width:2;stroke-dasharray:6 5;fill:none;marker-end:url(#arrow)}</style></defs>
+<rect width="1400" height="760" fill="#f9fbfd"/>
+<text x="34" y="42" class="heading">Enterprise knowledge architecture — authorize, retrieve, verify, review</text>
+<text x="34" y="68" class="sub">Reference pattern • source content and model output are untrusted data • no physical or external actuation in the lab</text>
+<!-- ingestion and offline plane -->
+<rect x="30" y="93" width="1340" height="163" rx="16" fill="#edf2f6" stroke="#bacbd7"/>
+<text x="48" y="120" class="label">OFFLINE / DATA AND RELEASE PLANE</text>
+<rect x="50" y="140" width="244" height="95" class="box"/>
+<text x="62" y="165" class="label">Approved source systems</text><text x="62" y="187" class="small">ERP / QMS / service PDFs / CRM</text><text x="62" y="208" class="small">Owner, grant, date and provenance</text>
+<rect x="332" y="140" width="249" height="95" class="gate"/>
+<text x="344" y="165" class="label">Ingest and version gate</text><text x="344" y="187" class="small">OCR, section offsets, ACL, hash</text><text x="344" y="208" class="small">Current approval; reject bad snapshot</text>
+<rect x="620" y="140" width="239" height="95" class="box"/>
+<text x="632" y="165" class="label">Versioned index/store</text><text x="632" y="187" class="small">Lexical / vector / metadata graph</text><text x="632" y="208" class="small">Tenant + source version + grant</text>
+<rect x="945" y="140" width="398" height="95" class="box"/>
+<text x="957" y="165" class="label">Offline training &amp; release evaluation</text><text x="957" y="187" class="small">Independent split · baseline · injection / role tests</text><text x="957" y="208" class="small">Registry: model, tokenizer, policy, index; rollback</text>
+<path d="M294 187 H329" class="line"/><path d="M581 187 H617" class="line"/><path d="M859 187 H942" class="dash"/>
+<!-- runtime -->
+<rect x="30" y="271" width="1340" height="317" rx="16" fill="#f1f5f8" stroke="#bacbd7"/>
+<text x="48" y="299" class="label">ONLINE / REQUEST AND ACTION PLANE</text>
+<rect x="50" y="321" width="190" height="92" class="box"/>
+<text x="62" y="347" class="label">User / business app</text><text x="62" y="369" class="small">Authenticated identity</text><text x="62" y="390" class="small">Question / image / request</text>
+<rect x="269" y="321" width="192" height="92" class="gate"/>
+<text x="281" y="347" class="label">Auth + route policy</text><text x="281" y="369" class="small">Trusted roles, bounded query</text><text x="281" y="390" class="small">Exact lookup when sufficient</text>
+<rect x="491" y="321" width="205" height="92" class="gate"/>
+<text x="503" y="347" class="label">Scoped retrieval</text><text x="503" y="369" class="small">Filter before rank / graph</text><text x="503" y="390" class="small">Current evidence + offsets</text>
+<rect x="727" y="321" width="208" height="92" class="box"/>
+<text x="739" y="347" class="label">Answer / proposal</text><text x="739" y="369" class="small">Extractive / optional LLM</text><text x="739" y="390" class="small">Structured result, no authority</text>
+<rect x="966" y="321" width="204" height="92" class="gate"/>
+<text x="978" y="347" class="label">Independent verifier</text><text x="978" y="369" class="small">Schema, current ACL, source</text><text x="978" y="390" class="small">Claim support / abstention</text>
+<rect x="1200" y="321" width="143" height="92" class="box"/>
+<text x="1212" y="347" class="label">Answer</text><text x="1212" y="369" class="small">Cited evidence</text><text x="1212" y="390" class="small">Reviewer owns use</text>
+<path d="M240 367 H266" class="line"/><path d="M461 367 H488" class="line"/><path d="M696 367 H724" class="line"/><path d="M935 367 H963" class="line"/><path d="M1170 367 H1197" class="line"/>
+<path d="M738 235 V282 H592 V318" class="line"/><path d="M1143 235 V279 H831 V318" class="dash"/>
+<rect x="50" y="462" width="294" height="91" class="review"/>
+<text x="62" y="488" class="label">Abstain / manual review</text><text x="62" y="510" class="small">Unavailable, denied, unsupported, stale</text><text x="62" y="531" class="small">Never broaden rights or guess facts</text>
+<rect x="404" y="462" width="241" height="91" class="gate"/>
+<text x="416" y="488" class="label">Allowlisted tool gateway</text><text x="416" y="510" class="small">Strict schema + role + quotas</text><text x="416" y="531" class="small">Read or pending proposal only</text>
+<rect x="690" y="462" width="239" height="91" class="review"/>
+<text x="702" y="488" class="label">Trusted human review</text><text x="702" y="510" class="small">Exact record / proposal digest</text><text x="702" y="531" class="small">Approve, reject or expire</text>
+<rect x="978" y="462" width="365" height="91" class="gate"/>
+<text x="990" y="488" class="label">Host-side business system boundary</text><text x="990" y="510" class="small">Revalidate identity, version, expiry and approval</text><text x="990" y="531" class="small">Idempotent transaction (mock only in lab)</text>
+<path d="M831 413 V438 H525 V459" class="line"/><path d="M645 508 H687" class="line"/><path d="M929 508 H975" class="line"/>
+<path d="M1068 413 V425 H197 V459" class="dash"/>
+<!-- operations -->
+<rect x="30" y="608" width="1340" height="122" rx="16" fill="#e6eef5" stroke="#bacbd7"/>
+<text x="48" y="636" class="label">OPERATIONS / CONTROL PLANE</text>
+<text x="62" y="666" class="sub">Scoped audit records • source and policy versions • retrieval and citation quality • latency / tokens / GPU / cost • review backlog</text>
+<text x="62" y="694" class="sub">Security incident → isolate affected route; revoke access / invalidate cache; verified rollback excludes stale ACL and unapproved source versions.</text>
+<path d="M524 553 V605" class="dash"/><path d="M1161 553 V605" class="dash"/>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "synthetic": true,
+  "weight_shape": [
+    128,
+    256
+  ],
+  "heldout_vectors": 256,
+  "seed": 42,
+  "fp32_bytes": 131072,
+  "quantization": {
+    "8": {
+      "weight_mse": 1.8995788195752539e-06,
+      "max_absolute_logit_error": 0.10307145118713379,
+      "top1_agreement": 0.99609375,
+      "payload_bytes": 32768,
+      "scale_bytes": 512,
+      "total_bytes": 33280,
+      "compression_ratio_vs_fp32": 3.9384615384615387
+    },
+    "4": {
+      "weight_mse": 0.0006232106825336814,
+      "max_absolute_logit_error": 1.7510011196136475,
+      "top1_agreement": 0.8359375,
+      "payload_bytes": 16384,
+      "scale_bytes": 512,
+      "total_bytes": 16896,
+      "compression_ratio_vs_fp32": 7.757575757575758
+    }
+  }
+}

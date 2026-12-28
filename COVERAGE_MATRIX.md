@@ -26,7 +26,9 @@ Read statuses literally: **executed** means someone ran the example; **documente
 | DeepAR, N-HiTS, TFT, Darts, StatsForecast, Prophet | [Actual optional framework benchmark](projects/forecasting/library_benchmarks.py) | Six commands executed CPU, same-row baseline, small neural budgets, TFT unknown-target invariant | Larger panel, inner tuning, probabilistic hierarchy and real deployment |
 | NVIDIA TAO, ROS 2, TensorRT, DeepStream | `examples/optional-recipes.md` | Reference guidance | Hardware/SDK integration tests |
 | ONNX, ORT, OpenVINO, Triton, LiteRT, KServe | Chapter 11 and optional recipes | High-level reference | Verified serving endpoints and deployment contracts |
-| RAG, VLMs and agents | Chapter 08 | Initial documentation | RBAC, citation quality, tool-safety tests |
+| BM25, LSA, dense embeddings, FAISS, RRF/rerank, RAG and graph retrieval | [Volume 08](projects/generative_ai/README.md) | Executed separated-family retrieval and deterministic source/ACL verification, graph traversal and contrastive BERT | Real approved documents, pretrained/cross-encoder retrieval, open-ended generation, remote vector store |
+| Transformers, LoRA, VLM, quantization | [Volume 08 model engineering](projects/generative_ai/model-training-and-serving.md) | Executed scratch Llama full SFT/PEFT LoRA and merge, ViT closed-answer visual QA, 4/8-bit toy matrix | Pretrained weights, real image/text QA, QLoRA/distillation, hardware serving |
+| Agentic workflows, MCP and FastAPI | [Volume 08 systems design](projects/generative_ai/systems-design.md) | Actual deterministic LangGraph, local MCP, strict model-tool gateway, mock human approval and idempotency, scoped cache tests | Live model orchestration, production identity, remote MCP, persistent transactional enforcement and concurrent testing |
 | Business ROI, build/buy/partner, mentorship | `docs/decision-playbook.md`, Volume 13 | Reference | Worked financial models and communication scripts |
 | Seven vertical capstones | `ROADMAP.md` | Planned | Complete integrated applications |
 
@@ -39,3 +41,5 @@ See [Volumes 03–05 validation](reports/volume-03-05-validation.md) for execute
 See [Volume 06 validation](reports/volume-06-validation.md) for local results, uncertainty and inventory limitations.
 
 See [Volume 07 validation](reports/volume-07-validation.md) for actual local execution, exact vs heuristic status, risk/queue metrics and limitations.
+
+See [Volume 08 validation](reports/volume-08-validation.md) for actual retrieval and model results, tool permissions, local MCP/API and explicit remaining gaps.

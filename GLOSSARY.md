@@ -79,3 +79,19 @@ Add links to in-depth chapter sections when the corresponding content becomes ma
 - **IIS:** diagnostic irreducible infeasible subsystem, not authorization to remove a hard constraint.
 
 [Volume 07 equations and worked examples](projects/optimization/README.md).
+
+## Language and knowledge additions
+
+- **Tokenizer / embedding / attention:** text→IDs / vectors / context-dependent weighted feature aggregation.
+- **BM25 / LSA / RRF:** lexical rarity and frequency/length normalization / low-rank semantic representation / rank-based fusion.
+- **FAISS / ANN:** vector search library / approximate nearest-neighbor search; not authorization.
+- **Recall@k / MRR:** relevant retrieval coverage in first k / mean reciprocal relevant rank.
+- **RAG / grounding / abstention:** retrieve evidence then generate / verify claims from evidence / refuse to invent an unsupported answer.
+- **SFT / LoRA / QLoRA:** supervised fine-tuning / low-rank adapter on frozen base / low-rank adapter on quantized base.
+- **VLM / visual QA:** image-language model / answer questions about images; not calibrated metrology.
+- **MCP / tool call / agent:** connectivity protocol / structured request to tool / model or workflow selecting tasks; authorization remains outside model.
+- **TTFT / TPOT / KV cache:** time to first token / time per output token / retained attention key/value tensors.
+- **Prompt injection / confused deputy:** untrusted instruction influencing a model / privileged service wrongly acting for unauthorized request.
+- **Idempotency / digest-bound approval:** repeated request has one effect / approval specific to exact content and source version.
+
+[Volume 08 first-principles explanations](projects/generative_ai/README.md).

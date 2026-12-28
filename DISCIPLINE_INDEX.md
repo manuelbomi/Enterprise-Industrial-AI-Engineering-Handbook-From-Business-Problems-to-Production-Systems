@@ -12,7 +12,7 @@ Use this map alongside the [business problem index](BUSINESS_PROBLEM_INDEX.md). 
 | Computer vision | OpenCV, TorchVision, YOLO, RT-DETR, U-Net, MMDetection, Anomalib | [Read](chapters/05-vision/README.md) |
 | Forecasting | Croston, SBA, TSB, exponential smoothing, DeepAR, N-HiTS, TFT, Darts | [Read](chapters/06-forecasting/README.md) |
 | Optimization | MILP, linear programming, CP-SAT, Gurobi, OR-Tools, SciPy | [Read](chapters/07-optimization/README.md) |
-| Generative AI | Hugging Face, LLMs, RAG, embeddings, agents, MCP, vision-language models | [Read](chapters/08-generative-ai/README.md) |
+| Generative AI | Hugging Face, LLMs, RAG, BM25, dense embeddings, FAISS, graph retrieval, LoRA/QLoRA, LangGraph, agents, MCP, vision-language models | [Read](chapters/08-generative-ai/README.md) |
 | Robotics | ROS 2, sensor fusion, EKF, SLAM, Nav2, LiDAR, IMU | [Read](chapters/09-robotics/README.md) |
 | Data engineering | Python, SQL, Scala concepts, Spark, Kafka, Flink, Delta Lake | [Read](chapters/10-data-platform/README.md) |
 | Cloud | AWS, Azure, Databricks, Snowflake | [Read](chapters/10-data-platform/README.md) |
@@ -102,3 +102,5 @@ These are learning targets, not claims that all topics have executable implement
 **Forecasting deep dive:** [Volume 06](projects/forecasting/README.md) includes statistical, global XGB, DeepAR, N-HiTS, TFT, Darts, Prophet, StatsForecast, uncertainty scoring and inventory economics; all listed forecasting frameworks were locally executed in the synthetic experiment.
 
 **Optimization deep dive:** [Volume 07](projects/optimization/README.md) includes LP, MILP, CP-SAT, SciPy/HiGHS, PuLP, Pyomo, OR-Tools routing, optional locally exercised Gurobi, stochastic and robust MILP, CVaR, SimPy, queueing, offline MPC, independent solution checks and business-case deployment guidance.
+
+**Language and knowledge deep dive:** [Volume 08](projects/generative_ai/README.md) covers retrieval, source verification, actual HF/SentenceTransformer/PEFT/FAISS, visual QA, quantization, LangGraph, stdio MCP, API and tool boundaries.

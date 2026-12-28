@@ -1,0 +1,84 @@
+{
+  "synthetic": true,
+  "train_seed": 42,
+  "iid_test_seed": 4242,
+  "compositional_test_seed": 8424,
+  "train_panels": 600,
+  "train_questions": 2400,
+  "epochs": 12,
+  "model_parameters": 59110,
+  "untrained": {
+    "panels": 120,
+    "questions": 480,
+    "accuracy": 0.17291666567325592,
+    "by_question": {
+      "left shape": 0.32499998807907104,
+      "left color": 0.0,
+      "right shape": 0.36666667461395264,
+      "right color": 0.0
+    },
+    "confidence_0_8_coverage": 0.0,
+    "conditional_accuracy": null
+  },
+  "heldout_iid": {
+    "panels": 120,
+    "questions": 480,
+    "accuracy": 0.9145833253860474,
+    "by_question": {
+      "left shape": 0.8083333373069763,
+      "left color": 1.0,
+      "right shape": 0.8500000238418579,
+      "right color": 1.0
+    },
+    "confidence_0_8_coverage": 0.8416666388511658,
+    "conditional_accuracy": 0.9702970385551453
+  },
+  "blank_image_ablation": {
+    "panels": 120,
+    "questions": 480,
+    "accuracy": 0.3333333432674408,
+    "by_question": {
+      "left shape": 0.375,
+      "left color": 0.3083333373069763,
+      "right shape": 0.3083333373069763,
+      "right color": 0.34166666865348816
+    },
+    "confidence_0_8_coverage": 1.0,
+    "conditional_accuracy": 0.3333333432674408
+  },
+  "unseen_shape_color_pairs": {
+    "panels": 120,
+    "questions": 480,
+    "accuracy": 0.7124999761581421,
+    "by_question": {
+      "left shape": 0.5083333253860474,
+      "left color": 1.0,
+      "right shape": 0.34166666865348816,
+      "right color": 1.0
+    },
+    "confidence_0_8_coverage": 0.90625,
+    "conditional_accuracy": 0.7218390703201294
+  },
+  "loss_trace": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3397228566805521
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.483405400911967
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.24226432402928672
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.22003482182820638
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.15216384808222452
+    }
+  ]
+}

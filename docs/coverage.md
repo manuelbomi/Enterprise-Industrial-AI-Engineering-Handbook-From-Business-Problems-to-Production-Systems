@@ -11,6 +11,7 @@ The original conversation is represented by the six problem families, 13 chapter
 | LP/MILP, CP-SAT, sourcing, transport/routing, workforce, maintenance, stochastic/robust/CVaR, SimPy and toy MPC | Actual local experiments and independent audits; [Volume 07 evidence](../reports/volume-07-validation.md). No real ERP/MES or controls |
 | LSTM, GRU, 1D CNN, TCN, dense/sequence AE | Local synthetic model comparisons, separate PyTorch/Keras; [evidence](../reports/volume-03-05-validation.md) |
 | OpenCV, TorchVision and U-Net | Local synthetic calibration, classification, shape/mask and box comparison |
+| RAG, LLM/VLM, embeddings, agents, MCP | Local synthetic retrieval, exact citation gate, actual scratch HF/PEFT/SentenceTransformer/FAISS, LangGraph/stdin-out MCP and FastAPI; [evidence](../reports/volume-08-validation.md) |
 | Specialist vision, robotics, cloud and serving frameworks | Optional recipes; synthetic YOLO/COCO export executed, full specialist runtimes not integration-tested |
 | Enterprise leadership, governance and ROI | Reference guidance |
 

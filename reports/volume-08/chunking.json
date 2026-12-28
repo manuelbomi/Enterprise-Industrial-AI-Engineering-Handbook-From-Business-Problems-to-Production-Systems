@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "max_words": 8,
+  "overlap_comparison": {
+    "0": {
+      "chunks": 2,
+      "contains_complete_fact": false
+    },
+    "3": {
+      "chunks": 2,
+      "contains_complete_fact": true
+    }
+  }
+}

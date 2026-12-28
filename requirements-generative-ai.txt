@@ -1,0 +1,13 @@
+# Optional Volume 8 isolated CPU environment; install core requirements first.
+# Install a CPU/GPU-appropriate torch wheel from the PyTorch wheel index first.
+transformers==5.27.1
+tokenizers==0.23.3
+peft==0.22.0
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+langgraph==1.3.6
+langchain-core==1.9.7
+mcp==1.29.0
+pydantic==2.14.4
+fastapi==0.141.1
+httpx==0.28.1
