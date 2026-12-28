@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="805" viewBox="0 0 1440 805">
+ <title>Enterprise industrial data products, read-only OT boundary and governed ML</title>
+ <desc>Approved read-only OT gateway and enterprise sources enter scoped durable transport, bronze, contract validated silver and gold; quality gate controls publication to training and serving, with audited monitoring and independent protective controls.</desc>
+ <defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#385970"/></marker>
+  <marker id="reject" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ae4436"/></marker>
+  <style>text{font-family:Arial,sans-serif;fill:#173347}.title{font-size:28px;font-weight:bold}.subtitle{font-size:14px}.section{font-size:17px;font-weight:bold}.heading{font-size:16px;font-weight:bold}.small{font-size:13px}.panel{fill:#edf3f8;stroke:#bacbd8;stroke-width:1.5}.node{fill:#f9fcfd;stroke:#64819a;stroke-width:1.5}.green{fill:#ddefe5;stroke:#43856f;stroke-width:1.5}.amber{fill:#fff4db;stroke:#b18439;stroke-width:1.5}.red{fill:#fff0ed;stroke:#ae4436;stroke-width:1.5}.arrow{fill:none;stroke:#385970;stroke-width:2.2;marker-end:url(#arrow)}.redarrow{fill:none;stroke:#ae4436;stroke-width:2;marker-end:url(#reject)}</style>
+ </defs>
+ <rect width="1440" height="805" fill="#f8fafb"/>
+ <text x="26" y="40" class="title">Industrial data platform — governed facts before predictions</text>
+ <text x="26" y="66" class="subtitle">Reference architecture • authorized scoped ingestion • no enterprise-to-machine control route • qualified site acceptance required</text>
+ <rect x="25" y="86" width="1390" height="171" rx="13" class="panel"/>
+ <text x="43" y="109" class="section">SOURCE AND TRUST BOUNDARIES</text>
+ <rect x="43" y="122" width="310" height="72" rx="9" class="node"/>
+ <text x="56" y="145" class="heading">OT process / historian</text><text x="56" y="165" class="small">Approved read-only measurements + quality flags</text><text x="56" y="182" class="small">No PLC writes or arbitrary discovery</text>
+ <rect x="382" y="122" width="312" height="72" rx="9" class="green"/>
+ <text x="395" y="145" class="heading">OT gateway / DMZ</text><text x="395" y="165" class="small">OPC UA / MQTT • identity / clock / units</text><text x="395" y="182" class="small">Bounded persistent spool + durable ACK</text>
+ <rect x="723" y="122" width="310" height="72" rx="9" class="node"/>
+ <text x="737" y="145" class="heading">Enterprise business sources</text><text x="737" y="165" class="small">ERP / MES / QMS / CMMS / CRM / warranty</text><text x="737" y="182" class="small">Approved extract or CDC snapshot + log</text>
+ <rect x="1062" y="122" width="335" height="72" rx="9" class="green"/>
+ <text x="1076" y="145" class="heading">Scoped transport / landing</text><text x="1076" y="165" class="small">Kafka / Event Hubs / object storage</text><text x="1076" y="182" class="small">Authenticated envelope, schema ID, cursor, receipt</text>
+ <path class="arrow" d="M353 158H382"/><path class="arrow" d="M1033 158H1062"/>
+ <path class="arrow" d="M694 183V205H1228V194"/>
+ <rect x="43" y="205" width="650" height="38" rx="7" class="red"/>
+ <text x="56" y="228" class="heading">Independent protective controls / machine safety remain outside analytics</text>
+ <rect x="25" y="271" width="1390" height="219" rx="13" class="panel"/>
+ <text x="43" y="295" class="section">DATA PRODUCTS — versioned and reconciled</text>
+ <rect x="43" y="311" width="270" height="77" rx="9" class="node"/>
+ <text x="56" y="334" class="heading">Bronze: restricted raw</text><text x="56" y="354" class="small">Immutable logical deliveries + lineage</text><text x="56" y="372" class="small">Replay, receipt time, retention policy</text>
+ <rect x="342" y="311" width="320" height="77" rx="9" class="amber"/>
+ <text x="355" y="334" class="heading">Contract and quality gate</text><text x="355" y="354" class="small">Scope, auth, types, units, finite values, time</text><text x="355" y="372" class="small">Dedup, version mapping, late/conflict handling</text>
+ <rect x="691" y="311" width="302" height="77" rx="9" class="green"/>
+ <text x="704" y="334" class="heading">Silver: canonical facts</text><text x="704" y="354" class="small">Versioned history / tombstones / SCD2</text><text x="704" y="372" class="small">Spark, Flink, Delta / Iceberg / warehouse</text>
+ <rect x="1022" y="311" width="375" height="77" rx="9" class="green"/>
+ <text x="1036" y="334" class="heading">Gold: scoped analytics / feature candidate</text><text x="1036" y="354" class="small">Point-in-time joins • data &amp; label availability</text><text x="1036" y="372" class="small">OEE, quality, inventory, training/serving features</text>
+ <path class="arrow" d="M1378 194V260H33V350H43"/>
+ <path class="arrow" d="M313 350H342"/><path class="arrow" d="M662 350H691"/><path class="arrow" d="M993 350H1022"/>
+ <rect x="342" y="410" width="320" height="59" rx="9" class="red"/>
+ <text x="355" y="433" class="heading">Quarantine / reconciliation</text><text x="355" y="453" class="small">Restricted evidence; notify source/steward</text>
+ <path class="redarrow" d="M502 388V410"/>
+ <rect x="843" y="410" width="554" height="59" rx="9" class="amber"/>
+ <text x="856" y="433" class="heading">Release gate: manifest, counts, scope, freshness, review</text><text x="856" y="453" class="small">Promote version with compare-and-set • reject/retain approved last-good or abstain</text>
+ <path class="arrow" d="M1220 388V410"/>
+ <path class="redarrow" d="M843 440H662"/>
+ <rect x="25" y="505" width="1390" height="191" rx="13" class="panel"/>
+ <text x="43" y="529" class="section">CONSUMPTION — versioned, authorized, human-supervised</text>
+ <rect x="43" y="545" width="300" height="79" rx="9" class="node"/>
+ <text x="56" y="568" class="heading">Governed SQL / data marts</text><text x="56" y="588" class="small">Operations KPIs, ERP reconciliation</text><text x="56" y="605" class="small">Role + row/column + storage controls</text>
+ <rect x="373" y="545" width="320" height="79" rx="9" class="green"/>
+ <text x="386" y="568" class="heading">Offline features / train &amp; evaluate</text><text x="386" y="588" class="small">Approved snapshots • distinct holdout</text><text x="386" y="605" class="small">Feature contract + model/run version</text>
+ <rect x="723" y="545" width="320" height="79" rx="9" class="green"/>
+ <text x="736" y="568" class="heading">Online features / batch serving</text><text x="736" y="588" class="small">Scoped key, TTL, parity, version, monitoring</text><text x="736" y="605" class="small">Unknown/stale → abstain or validated fallback</text>
+ <rect x="1073" y="545" width="324" height="79" rx="9" class="node"/>
+ <text x="1086" y="568" class="heading">Human-owned decisions</text><text x="1086" y="588" class="small">Maintenance review, quality &amp; stock proposals</text><text x="1086" y="605" class="small">No safety actuation</text>
+ <path class="arrow" d="M1120 469V536H193V545"/><path class="arrow" d="M533 536V545"/><path class="arrow" d="M883 536V545"/>
+ <path class="arrow" d="M1043 584H1073"/><path class="arrow" d="M693 584H723"/>
+ <rect x="43" y="646" width="1354" height="35" rx="7" class="red"/>
+ <text x="56" y="669" class="heading">Failed quality / stale state: do not publish new product • isolate suspect data • notify owner • audited rollback or abstain</text>
+ <rect x="25" y="711" width="1390" height="73" rx="13" class="panel"/>
+ <text x="43" y="735" class="section">CROSS-CUTTING GOVERNANCE AND OPERATIONS</text>
+ <text x="43" y="756" class="small">Identity/ACLs • encrypted approved transport/storage • schema registry • code/data/model provenance • data retention • SLOs, lag, completeness, drift • cost and owner</text>
+ <text x="43" y="773" class="small">Isolated restore + source replay + reconciliation • change control • independent site review. Local labs do not prove field operation or regulatory conformance.</text>
+</svg>

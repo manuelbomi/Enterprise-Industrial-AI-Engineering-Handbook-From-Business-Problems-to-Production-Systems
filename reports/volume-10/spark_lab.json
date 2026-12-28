@@ -1,0 +1,47 @@
+{
+  "spark_version": "4.0.1",
+  "silver_rows": 480,
+  "batch_decisions": 28,
+  "oracle_matches": 28,
+  "stream_input_records": 4,
+  "output_after_first_trigger": 2,
+  "output_after_restart": 3,
+  "output_after_empty_restart": 3,
+  "dedup_output": [
+    [
+      "A",
+      "pump",
+      "1",
+      100.0
+    ],
+    [
+      "A",
+      "pump",
+      "2",
+      120.0
+    ],
+    [
+      "B",
+      "pump",
+      "1",
+      200.0
+    ]
+  ],
+  "batch_windows_of_stream_output": [
+    [
+      "A",
+      1,
+      100.0
+    ],
+    [
+      "A",
+      1,
+      120.0
+    ],
+    [
+      "B",
+      1,
+      200.0
+    ]
+  ]
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="584" viewBox="0 0 1200 584">
+ <title>Decision time versus event availability and watermark</title>
+ <desc>A sample that happened at 10:00 arrives 10:03, too late for 10:01 decision. A global minimum watermark keeps a 0 to 60 second window open until both partitions progress.</desc>
+ <style>text{font-family:Arial,sans-serif;fill:#173347}.title{font-size:27px;font-weight:bold}.head{font-size:19px;font-weight:bold}.body{font-size:15px}.small{font-size:13px}.panel{fill:#edf3f8;stroke:#b8cedc;stroke-width:1.4}.axis{stroke:#698197;stroke-width:2}.tick{stroke:#698197;stroke-width:2}.point{fill:#208372}.decision{stroke:#ac4436;stroke-width:3;stroke-dasharray:6 5}.green{fill:#dcefe7;stroke:#43856f;stroke-width:1.2}.amber{fill:#fff4db;stroke:#b18439;stroke-width:1.2}.red{fill:#fff0ed;stroke:#ae4436;stroke-width:1.2}</style>
+ <rect width="1200" height="584" fill="#fafcfd"/>
+ <text x="26" y="39" class="title">Time semantics: do not use data you did not know yet</text>
+ <rect x="25" y="64" width="1150" height="234" rx="12" class="panel"/>
+ <text x="43" y="91" class="head">A. Event time is not availability time</text>
+ <line x1="105" y1="166" x2="1090" y2="166" class="axis"/>
+ <line x1="105" y1="157" x2="105" y2="175" class="tick"/><line x1="300" y1="157" x2="300" y2="175" class="tick"/><line x1="495" y1="157" x2="495" y2="175" class="tick"/><line x1="690" y1="157" x2="690" y2="175" class="tick"/><line x1="885" y1="157" x2="885" y2="175" class="tick"/><line x1="1080" y1="157" x2="1080" y2="175" class="tick"/>
+ <text x="105" y="193" class="small" text-anchor="middle">10:00</text><text x="300" y="193" class="small" text-anchor="middle">10:01</text><text x="495" y="193" class="small" text-anchor="middle">10:02</text><text x="690" y="193" class="small" text-anchor="middle">10:03</text><text x="885" y="193" class="small" text-anchor="middle">10:04</text><text x="1080" y="193" class="small" text-anchor="middle">10:05</text>
+ <circle cx="105" cy="166" r="7" class="point"/><circle cx="690" cy="166" r="7" class="point"/><circle cx="885" cy="166" r="7" class="point"/><circle cx="1080" cy="166" r="7" class="point"/>
+ <line x1="300" y1="111" x2="300" y2="155" class="decision"/>
+ <text x="105" y="128" class="body" text-anchor="middle">Event occurs</text><text x="300" y="109" class="body" text-anchor="middle">Decision</text><text x="690" y="128" class="body" text-anchor="middle">Gateway knows</text><text x="885" y="128" class="body" text-anchor="middle">Durable ingest</text><text x="1080" y="128" class="body" text-anchor="middle">Feature ready</text>
+ <rect x="43" y="213" width="521" height="65" rx="9" class="red"/>
+ <text x="58" y="237" class="body">Event-time-only join wrongly includes the unavailable sample.</text><text x="58" y="259" class="small">Historic prediction at 10:01 must exclude it.</text>
+ <rect x="581" y="213" width="576" height="65" rx="9" class="green"/>
+ <text x="596" y="237" class="body">Require event time AND relevant availability time ≤ decision time.</text><text x="596" y="259" class="small">Enterprise serving may need materialization as well as durable ingestion.</text>
+ <rect x="25" y="314" width="1150" height="247" rx="12" class="panel"/>
+ <text x="43" y="342" class="head">B. Watermark is limited by the slow active partition (L = 30 s)</text>
+ <rect x="43" y="365" width="534" height="166" rx="9" class="amber"/>
+ <text x="58" y="391" class="head">Stage 1 — partition B is behind</text>
+ <text x="59" y="423" class="body">max A = 100 s    |    max B = 12 s</text>
+ <text x="59" y="451" class="body">W = min(100, 12) − 30 = −18 s</text>
+ <text x="59" y="483" class="body">Window [0,60) remains open.</text>
+ <text x="59" y="510" class="small">Do not advance to 70 just because A progressed.</text>
+ <rect x="599" y="365" width="558" height="166" rx="9" class="green"/>
+ <text x="614" y="391" class="head">Stage 2 — both partitions progressed</text>
+ <text x="615" y="423" class="body">max A = 100 s    |    max B = 100 s</text>
+ <text x="615" y="451" class="body">W = min(100, 100) − 30 = 70 s</text>
+ <text x="615" y="483" class="body">Window [0,60) closes; an arriving event at 20 s is late.</text>
+ <text x="615" y="510" class="small">Reconcile separately; actual engine boundary rules differ.</text>
+</svg>

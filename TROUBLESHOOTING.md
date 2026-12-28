@@ -45,3 +45,7 @@ For hardware-specific problems, check the deployed device's manufacturer documen
 ## Robotics and industrial automation
 
 [Volume 09 troubleshooting](projects/robotics/README.md#7-troubleshooting-and-practice), [ROS 2 reference](projects/robotics/ros2-and-deployment.md), [industrial operations](projects/robotics/industrial-safety-and-operations.md): verify frames/timestamp/units/covariance, map and footprint revision, independent route feasibility, sensor/clock/network failures and no-route status. Never bypass protective functions, issue hardware commands or infer field safety from these labs; follow approved qualified site/OEM procedures.
+
+## Data engineering and data products
+
+[Volume 10 incident playbook](projects/data_engineering/operations.md#practical-incident-playbook): check scoped grain, producer identity, event vs availability, one-to-many join, per-asset completeness, source position, watermark/idle partitions, schema version, tombstones, checkpoint compatibility, resource skew and verified restore. Keep invalid/raw data access restricted, stop bad publication, retain approved fresh version or abstain. No real plant access or protective-control changes from labs.

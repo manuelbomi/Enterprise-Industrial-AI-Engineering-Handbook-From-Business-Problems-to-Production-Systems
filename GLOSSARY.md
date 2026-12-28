@@ -112,3 +112,23 @@ Add links to in-depth chapter sections when the corresponding content becomes ma
 - **PL / SIL:** functional-safety performance/integrity concepts under applicable standards, not model accuracy. SIL can also mean software-in-loop depending on context.
 
 [Volume 09 mathematics](projects/robotics/robotics-math.md).
+
+## Data architecture terms (Volume 10)
+
+- **Data contract:** versioned structural and semantic interface, quality expectations, identity, owner and authorized use.
+- **Grain:** business entity or event represented by one row.
+- **Event time / availability time:** occurrence versus when a consumer could legitimately know and use the record.
+- **Bitemporal history:** effective business time plus transaction/known time; necessary for historic corrections.
+- **SCD2:** dimensional version intervals preserving effective historical classifications.
+- **CDC:** change data capture from authorized source snapshot/log or change feed.
+- **Tombstone:** retained delete/version marker to prevent stale resurrection.
+- **Watermark:** time frontier used for late-data/window decisions, not proof of complete source arrivals.
+- **Idempotency:** safe retry has the same logical business effect.
+- **Checkpoint:** compatible progress/state needed for recovery; not sufficient alone for end-to-end guarantees.
+- **Medallion:** raw bronze, validated canonical silver, enriched gold; logical design, not automatic certification.
+- **Table snapshot:** versioned metadata and data files representing table state; not an independent backup.
+- **Feature parity:** equivalent as-of definitions and expected values in offline and online consumers.
+- **RPO/RTO:** acceptable data-loss exposure and recovery time objective, validated separately.
+- **CAS:** compare-and-set version/pointer update guarded by current generation.
+- **Lineage:** traceable job/run, source dataset, transformation and output version provenance.
+- **Predicate pruning:** remove irrelevant files/row groups based on metadata/statistics; not proof of actual I/O.

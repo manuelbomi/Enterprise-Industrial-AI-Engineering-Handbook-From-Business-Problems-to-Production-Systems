@@ -33,6 +33,10 @@ Read statuses literally: **executed** means someone ran the example; **documente
 | SLAM/localization, route planning and control | [Volume 09 mathematics](projects/robotics/robotics-math.md) | Executed known-pose grid/scan match, pose graph/false loops, particle localizer, footprint/A* and Dijkstra, P/PID/MPC, geometric tracking | Real SLAM/Nav2, vehicle dynamics, representative target runtime |
 | Fleet orchestration, simulation and safety | [Volume 09 safety/operations](projects/robotics/industrial-safety-and-operations.md) | Executed assignment/reservations, abstract fault-latching mission and actual passive MuJoCo; standards-informed design guidance | Real fleet, qualified risk/safety architecture, FAT/SAT, authorization and commissioning |
 | ROS 2, Gazebo, MoveIt 2, Isaac Sim | [Volume 09 ROS/deployment](projects/robotics/ros2-and-deployment.md) | Actual offline rosbags Jazzy CDR/bag read/write and fault audit; read-only rclpy and EKF YAML syntax/reference only | Real ROS middleware, Nav2, SLAM Toolbox, physics/contact, driver and runtime integration |
+| Data contracts, JSON Schema/Avro, medallion, SQL and temporal features | [Volume 10](projects/data_engineering/README.md) | Executed scoped version adapters, real Parquet/DuckDB gold and 28 independent oracle matches, SCD2, bitemporal corrections/labels | Representative source data, versioned registry, warehouse IAM and actual feature store |
+| CDC, streaming, edge, Kafka/MQTT/OPC UA | [Volume 10 architecture](projects/data_engineering/systems-design.md) | Executed SQLite replay/rollback, tombstones, watermark+offset and bounded spool; Kafka, Debezium, MQTT and OPC UA reference only | Real secured connectors, partitions/transactions/rebalance, device/gateway acceptance |
+| Spark, Scala, Flink, Delta Lake, Iceberg | [Volume 10 recipes](projects/data_engineering/framework-recipes.md) | Actual local Spark batch/stream restarts, Scala shell, Flink bounded windows, Delta MERGE and Iceberg SQL catalog snapshots | Multi-node failure, multiwriter catalog/remote object store, actual external connectors |
+| Governance, publication, monitoring and DR | [Volume 10 operations](projects/data_engineering/operations.md) | Executed per-asset outage SLO, mock roles and CAS rollback, actual SQLite backup/restore/replay; managed Databricks/Snowflake/AWS/Azure and Feast reference only | Production identities/policies, governance/catalog lineage, actual paid/cloud/site integration and RPO/RTO |
 | Business ROI, build/buy/partner, mentorship | `docs/decision-playbook.md`, Volume 13 | Reference | Worked financial models and communication scripts |
 | Seven vertical capstones | `ROADMAP.md` | Planned | Complete integrated applications |
 
@@ -49,3 +53,5 @@ See [Volume 07 validation](reports/volume-07-validation.md) for actual local exe
 See [Volume 08 validation](reports/volume-08-validation.md) for actual retrieval and model results, tool permissions, local MCP/API and explicit remaining gaps.
 
 See [Volume 09 validation](reports/volume-09-validation.md) for actual offline robotics and simulator results, fault tests and unexecuted ROS/safety integration boundaries.
+
+See [Volume 10 validation](reports/volume-10-validation.md) for measured local data-engineering results, release and recovery invariants, explicit unexecuted integration boundaries.

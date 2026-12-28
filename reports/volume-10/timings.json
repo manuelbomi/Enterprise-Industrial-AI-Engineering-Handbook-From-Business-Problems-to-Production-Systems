@@ -1,0 +1,16 @@
+{
+  "contracts_lab": 0.279,
+  "schema_evolution": 0.121,
+  "medallion": 1.442,
+  "temporal_features": 0.054,
+  "cdc": 0.059,
+  "streaming": 0.156,
+  "edge_spool": 0.168,
+  "layout_benchmark": 0.957,
+  "quality": 0.272,
+  "publication": 0.176,
+  "recovery": 0.081,
+  "lakehouse": 3.974,
+  "spark_lab": 23.792,
+  "flink_lab": 14.47
+}

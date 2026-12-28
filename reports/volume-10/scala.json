@@ -1,0 +1,6 @@
+{
+  "engine": "Spark shell from PySpark 4.0.1 distribution",
+  "result": "SCALA_LAB_SUCCESS A=100.0 B=999.0",
+  "source": "projects/data_engineering/recipes/scala_batch.scala",
+  "scope": "local[2] REPL loaded script; no external data or cluster"
+}

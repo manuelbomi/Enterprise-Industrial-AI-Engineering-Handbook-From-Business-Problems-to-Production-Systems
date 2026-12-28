@@ -1,0 +1,50 @@
+{
+  "snapshot_bytes": 28672,
+  "checkpoint_offsets": {
+    "A": 3,
+    "B": 1
+  },
+  "source_records_after_snapshot": 3,
+  "rows_before_replay": [
+    [
+      "A",
+      "po-1",
+      3,
+      1,
+      null
+    ],
+    [
+      "B",
+      "po-1",
+      1,
+      0,
+      99
+    ]
+  ],
+  "rows_after_replay": [
+    [
+      "A",
+      "po-1",
+      3,
+      1,
+      null
+    ],
+    [
+      "A",
+      "po-2",
+      1,
+      0,
+      8
+    ],
+    [
+      "B",
+      "po-1",
+      2,
+      0,
+      100
+    ]
+  ],
+  "matches_active": true,
+  "corrupt_snapshot_rejected": true,
+  "observed_restore_replay_seconds": 0.0006920270000136952
+}

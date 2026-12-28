@@ -2,6 +2,8 @@
 
 Reliable predictions start with reliable data products.
 
+**Expanded volume:** [Complete engineering guide, 15 executed labs, architecture, mathematical foundations, deployment and industrial operations](../../projects/data_engineering/README.md). [Observed validation](../../reports/volume-10-validation.md).
+
 ## What you will learn
 
 Python, SQL, Scala, Spark, Kafka, Flink, Delta Lake, Databricks, Snowflake, AWS, Azure, medallion, data contracts.
