@@ -1,0 +1,3 @@
+# Optional, isolated headless passive physics exercise; no ROS or GPU needed.
+mujoco==4.2.0
+rosbags==0.11.11

@@ -1,0 +1,45 @@
+{
+  "synthetic": true,
+  "footprint_radius_m": 0.2,
+  "resolution_m": 0.25,
+  "grid_shape": [
+    40,
+    56
+  ],
+  "start": [
+    3,
+    4
+  ],
+  "goal": [
+    36,
+    52
+  ],
+  "dijkstra": {
+    "grid_cells": 82,
+    "distance_m": 20.25,
+    "objective": 23.717547206526007,
+    "expanded_nodes": 1071
+  },
+  "astar": {
+    "grid_cells": 82,
+    "distance_m": 20.25,
+    "objective": 23.717547206526007,
+    "expanded_nodes": 1022
+  },
+  "initial_audit": true,
+  "initial_minimum_geometric_clearance_m": 0.625,
+  "new_obstacle_cell": [
+    19,
+    29
+  ],
+  "old_route_valid_after_change": false,
+  "replan": {
+    "grid_cells": 82,
+    "distance_m": 20.25,
+    "objective": 24.472363823498384,
+    "expanded_nodes": 1048
+  },
+  "replan_audit": true,
+  "replan_minimum_geometric_clearance_m": 0.625,
+  "full_closure_no_route": true
+}

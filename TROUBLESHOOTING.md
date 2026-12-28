@@ -41,3 +41,7 @@ For hardware-specific problems, check the deployed device's manufacturer documen
 ## Language and knowledge systems
 
 [Volume 08](projects/generative_ai/README.md#7-deployment-troubleshooting-and-practice) and [incident runbook](projects/generative_ai/systems-design.md#6-exercises-and-common-incident-runbook): verify source/version/scope before ranking, revalidate citations, expire stale actions, isolate permission failures, avoid cross-tenant cache, compare baseline/reranker on same holdout, reject blank images independently of model confidence.
+
+## Robotics and industrial automation
+
+[Volume 09 troubleshooting](projects/robotics/README.md#7-troubleshooting-and-practice), [ROS 2 reference](projects/robotics/ros2-and-deployment.md), [industrial operations](projects/robotics/industrial-safety-and-operations.md): verify frames/timestamp/units/covariance, map and footprint revision, independent route feasibility, sensor/clock/network failures and no-route status. Never bypass protective functions, issue hardware commands or infer field safety from these labs; follow approved qualified site/OEM procedures.

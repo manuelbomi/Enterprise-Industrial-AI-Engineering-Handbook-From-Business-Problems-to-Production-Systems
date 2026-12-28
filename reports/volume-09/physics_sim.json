@@ -1,0 +1,50 @@
+{
+  "synthetic": true,
+  "engine": "4.2.0",
+  "trials": [
+    {
+      "engine": "4.2.0",
+      "integrator": "Euler",
+      "dt_s": 0.01,
+      "steps": 800,
+      "measured_period_s": 1.4199497483360657,
+      "small_angle_period_s": 1.4187870257491815,
+      "relative_period_error": 0.0008195187620004098,
+      "max_relative_energy_error": 0.022622594791891177,
+      "actuators": 0
+    },
+    {
+      "engine": "4.2.0",
+      "integrator": "RK4",
+      "dt_s": 0.01,
+      "steps": 800,
+      "measured_period_s": 1.4200650231082403,
+      "small_angle_period_s": 1.4187870257491815,
+      "relative_period_error": 0.0009007675823536873,
+      "max_relative_energy_error": 8.340993212342016e-08,
+      "actuators": 0
+    },
+    {
+      "engine": "4.2.0",
+      "integrator": "Euler",
+      "dt_s": 0.002,
+      "steps": 4000,
+      "measured_period_s": 1.4200603805541996,
+      "small_angle_period_s": 1.4187870257491815,
+      "relative_period_error": 0.0008974953829632923,
+      "max_relative_energy_error": 0.0044442147169001705,
+      "actuators": 0
+    },
+    {
+      "engine": "4.2.0",
+      "integrator": "RK4",
+      "dt_s": 0.002,
+      "steps": 4000,
+      "measured_period_s": 1.4200649882161893,
+      "small_angle_period_s": 1.4187870257491815,
+      "relative_period_error": 0.0009007429894793567,
+      "max_relative_energy_error": 2.683129221752821e-11,
+      "actuators": 0
+    }
+  ]
+}

@@ -2,6 +2,12 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
+## 2026-12-28 UTC — Volume 09 industrial robotics and autonomy
+- Added rigid frames, mobile/arm kinematics, wheel/IMU EKF, LiDAR/radar/camera tracking, known-pose mapping/scan matching and pose graph with corrupted loop, particle localization, footprint-aware A*/Dijkstra and independent route audits.
+- Executed controller and fleet comparisons, abstract fault-latched warehouse mission, actual headless passive MuJoCo and ROS2 Jazzy CDR/SQLite offline rosbag contract checks.
+- Added 37 new tests (123 total passing), observed results and three original SVGs. ROS 2 runtime/Nav2/Gazebo/MoveIt/Isaac are clearly unexecuted references, not production integrations.
+- Added first-principles robotics math, standards-informed independent safety/OT governance, requirements-to-evidence, operations, fault/incident and business ROI playbooks; no safety claims, real hardware or GitHub Actions.
+
 ## 2026-12-28 UTC — Volume 08 enterprise language, knowledge and bounded agents
 - Added permission-aware synthetic versioned corpus, chunking, BM25/LSA/RRF/reranking, citation verification and graph retrieval.
 - Executed real scratch Hugging Face BERT/SentenceTransformer/FAISS, full SFT and PEFT LoRA, ViT closed-answer visual QA and quantized matrix comparison; retained weak held-out results.

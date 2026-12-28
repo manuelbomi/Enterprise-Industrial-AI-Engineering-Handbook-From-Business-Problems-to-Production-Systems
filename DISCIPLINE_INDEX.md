@@ -13,7 +13,7 @@ Use this map alongside the [business problem index](BUSINESS_PROBLEM_INDEX.md). 
 | Forecasting | Croston, SBA, TSB, exponential smoothing, DeepAR, N-HiTS, TFT, Darts | [Read](chapters/06-forecasting/README.md) |
 | Optimization | MILP, linear programming, CP-SAT, Gurobi, OR-Tools, SciPy | [Read](chapters/07-optimization/README.md) |
 | Generative AI | Hugging Face, LLMs, RAG, BM25, dense embeddings, FAISS, graph retrieval, LoRA/QLoRA, LangGraph, agents, MCP, vision-language models | [Read](chapters/08-generative-ai/README.md) |
-| Robotics | ROS 2, sensor fusion, EKF, SLAM, Nav2, LiDAR, IMU | [Read](chapters/09-robotics/README.md) |
+| Robotics | ROS 2, SE(2)/SE(3), IK, EKF/particles, LiDAR/IMU/radar/camera, SLAM, A*/Nav2, PID/MPC, MuJoCo, fleet and safety architecture | [Read](chapters/09-robotics/README.md) |
 | Data engineering | Python, SQL, Scala concepts, Spark, Kafka, Flink, Delta Lake | [Read](chapters/10-data-platform/README.md) |
 | Cloud | AWS, Azure, Databricks, Snowflake | [Read](chapters/10-data-platform/README.md) |
 | Inference | ONNX, ONNX Runtime, TensorRT, OpenVINO, LiteRT | [Read](chapters/11-deployment/README.md) |
@@ -104,3 +104,5 @@ These are learning targets, not claims that all topics have executable implement
 **Optimization deep dive:** [Volume 07](projects/optimization/README.md) includes LP, MILP, CP-SAT, SciPy/HiGHS, PuLP, Pyomo, OR-Tools routing, optional locally exercised Gurobi, stochastic and robust MILP, CVaR, SimPy, queueing, offline MPC, independent solution checks and business-case deployment guidance.
 
 **Language and knowledge deep dive:** [Volume 08](projects/generative_ai/README.md) covers retrieval, source verification, actual HF/SentenceTransformer/PEFT/FAISS, visual QA, quantization, LangGraph, stdio MCP, API and tool boundaries.
+
+**Robotics deep dive:** [Volume 09](projects/robotics/README.md) includes executed numerical/synthetic autonomy, passive MuJoCo and actual offline ROS bag examples, robotics math, reference frameworks and independently qualified safety/operations guidance.

@@ -1,0 +1,205 @@
+{
+  "synthetic": true,
+  "dt_s": 0.1,
+  "horizon_steps": 10,
+  "seeds": [
+    319,
+    819
+  ],
+  "speed_control_summary": {
+    "nominal": {
+      "p": {
+        "mean_speed_rmse_m_s": 0.23720501810634725,
+        "constraint_violations": 0,
+        "solver_failures": 0
+      },
+      "pid": {
+        "mean_speed_rmse_m_s": 0.23763065436858838,
+        "constraint_violations": 0,
+        "solver_failures": 0
+      },
+      "mpc": {
+        "mean_speed_rmse_m_s": 0.11999704170781658,
+        "constraint_violations": 0,
+        "solver_failures": 0
+      }
+    },
+    "load_shift": {
+      "p": {
+        "mean_speed_rmse_m_s": 0.28398423607433215,
+        "constraint_violations": 0,
+        "solver_failures": 0
+      },
+      "pid": {
+        "mean_speed_rmse_m_s": 0.2892217082897303,
+        "constraint_violations": 0,
+        "solver_failures": 0
+      },
+      "mpc": {
+        "mean_speed_rmse_m_s": 0.15916232606586878,
+        "constraint_violations": 0,
+        "solver_failures": 0
+      }
+    }
+  },
+  "speed_runs": [
+    {
+      "seed": 319,
+      "scenario": "nominal",
+      "method": "p",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.23808859890303707,
+      "max_speed_m_s": 1.0592420497587227,
+      "input_max": 1.2281293714229093,
+      "max_input_change": 0.2500000000000001,
+      "input_constraint_violations": 0
+    },
+    {
+      "seed": 319,
+      "scenario": "nominal",
+      "method": "pid",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.23831034650583863,
+      "max_speed_m_s": 1.08793048032181,
+      "input_max": 1.2834965540843695,
+      "max_input_change": 0.25,
+      "input_constraint_violations": 0
+    },
+    {
+      "seed": 319,
+      "scenario": "nominal",
+      "method": "mpc",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.12039060987227891,
+      "max_speed_m_s": 1.0712133266289596,
+      "input_max": 1.349219673058641,
+      "max_input_change": 0.25000000000000044,
+      "input_constraint_violations": 0
+    },
+    {
+      "seed": 819,
+      "scenario": "nominal",
+      "method": "p",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.23632143730965746,
+      "max_speed_m_s": 1.0598995980465917,
+      "input_max": 1.213057301566389,
+      "max_input_change": 0.25,
+      "input_constraint_violations": 0
+    },
+    {
+      "seed": 819,
+      "scenario": "nominal",
+      "method": "pid",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.23695096223133813,
+      "max_speed_m_s": 1.0848733864933473,
+      "input_max": 1.260814246025418,
+      "max_input_change": 0.25,
+      "input_constraint_violations": 0
+    },
+    {
+      "seed": 819,
+      "scenario": "nominal",
+      "method": "mpc",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.11960347354335425,
+      "max_speed_m_s": 1.0744463635984882,
+      "input_max": 1.3408040543538242,
+      "max_input_change": 0.2500000000000003,
+      "input_constraint_violations": 0
+    },
+    {
+      "seed": 319,
+      "scenario": "load_shift",
+      "method": "p",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.2855571431689575,
+      "max_speed_m_s": 1.0458957194238558,
+      "input_max": 1.3176328163326523,
+      "max_input_change": 0.25,
+      "input_constraint_violations": 0
+    },
+    {
+      "seed": 319,
+      "scenario": "load_shift",
+      "method": "pid",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.29025180505992226,
+      "max_speed_m_s": 1.1367129161579566,
+      "input_max": 1.4,
+      "max_input_change": 0.2500000000000001,
+      "input_constraint_violations": 0
+    },
+    {
+      "seed": 319,
+      "scenario": "load_shift",
+      "method": "mpc",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.1600026192511605,
+      "max_speed_m_s": 1.0588310959642484,
+      "input_max": 1.4,
+      "max_input_change": 0.25000000000000094,
+      "input_constraint_violations": 0
+    },
+    {
+      "seed": 819,
+      "scenario": "load_shift",
+      "method": "p",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.28241132897970683,
+      "max_speed_m_s": 1.0461358501856615,
+      "input_max": 1.303336736547919,
+      "max_input_change": 0.25,
+      "input_constraint_violations": 0
+    },
+    {
+      "seed": 819,
+      "scenario": "load_shift",
+      "method": "pid",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.28819161151953837,
+      "max_speed_m_s": 1.1351248309743172,
+      "input_max": 1.4,
+      "max_input_change": 0.25,
+      "input_constraint_violations": 0
+    },
+    {
+      "seed": 819,
+      "scenario": "load_shift",
+      "method": "mpc",
+      "steps": 105,
+      "solver_failures": 0,
+      "speed_rmse_m_s": 0.15832203288057708,
+      "max_speed_m_s": 1.065257470447766,
+      "input_max": 1.4,
+      "max_input_change": 0.25000000000000017,
+      "input_constraint_violations": 0
+    }
+  ],
+  "empty_plane_tracking": [
+    {
+      "method": "heading",
+      "steps": 115,
+      "cross_track_rmse_m": 0.0937922848815618,
+      "goal_error_m": 0.008978480817180884
+    },
+    {
+      "method": "pure_pursuit",
+      "steps": 114,
+      "cross_track_rmse_m": 0.10696454880070727,
+      "goal_error_m": 0.023613895222526986
+    }
+  ]
+}

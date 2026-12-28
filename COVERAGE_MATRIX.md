@@ -24,11 +24,15 @@ Read statuses literally: **executed** means someone ran the example; **documente
 | YOLO, RT-DETR, MMDetection | [Vision framework recipes](projects/industrial_vision/framework-recipes.md) | Synthetic YOLO/COCO data export executed; framework training reference | Actual loader, training, mAP, export/inference integration |
 | PatchCore, EfficientAD, Anomalib | [Vision anomaly concepts](projects/industrial_vision/anomaly.py), [recipes](projects/industrial_vision/framework-recipes.md) | Small normal patch-memory and teacher/student analogues executed, not full architectures | Actual Anomalib models, real normal/defect benchmark, hardware |
 | DeepAR, N-HiTS, TFT, Darts, StatsForecast, Prophet | [Actual optional framework benchmark](projects/forecasting/library_benchmarks.py) | Six commands executed CPU, same-row baseline, small neural budgets, TFT unknown-target invariant | Larger panel, inner tuning, probabilistic hierarchy and real deployment |
-| NVIDIA TAO, ROS 2, TensorRT, DeepStream | `examples/optional-recipes.md` | Reference guidance | Hardware/SDK integration tests |
+| NVIDIA TAO, TensorRT, DeepStream | `examples/optional-recipes.md` | Reference guidance | Hardware/SDK integration tests |
 | ONNX, ORT, OpenVINO, Triton, LiteRT, KServe | Chapter 11 and optional recipes | High-level reference | Verified serving endpoints and deployment contracts |
 | BM25, LSA, dense embeddings, FAISS, RRF/rerank, RAG and graph retrieval | [Volume 08](projects/generative_ai/README.md) | Executed separated-family retrieval and deterministic source/ACL verification, graph traversal and contrastive BERT | Real approved documents, pretrained/cross-encoder retrieval, open-ended generation, remote vector store |
 | Transformers, LoRA, VLM, quantization | [Volume 08 model engineering](projects/generative_ai/model-training-and-serving.md) | Executed scratch Llama full SFT/PEFT LoRA and merge, ViT closed-answer visual QA, 4/8-bit toy matrix | Pretrained weights, real image/text QA, QLoRA/distillation, hardware serving |
 | Agentic workflows, MCP and FastAPI | [Volume 08 systems design](projects/generative_ai/systems-design.md) | Actual deterministic LangGraph, local MCP, strict model-tool gateway, mock human approval and idempotency, scoped cache tests | Live model orchestration, production identity, remote MCP, persistent transactional enforcement and concurrent testing |
+| Mobile and manipulator kinematics, wheel/IMU and LiDAR/camera/radar fusion | [Volume 09](projects/robotics/README.md) | Executed transforms, FK/IK, paired EKF tests, simulated nonlinear tracking and assignment | Actual devices, calibration, ego motion, multifault validation |
+| SLAM/localization, route planning and control | [Volume 09 mathematics](projects/robotics/robotics-math.md) | Executed known-pose grid/scan match, pose graph/false loops, particle localizer, footprint/A* and Dijkstra, P/PID/MPC, geometric tracking | Real SLAM/Nav2, vehicle dynamics, representative target runtime |
+| Fleet orchestration, simulation and safety | [Volume 09 safety/operations](projects/robotics/industrial-safety-and-operations.md) | Executed assignment/reservations, abstract fault-latching mission and actual passive MuJoCo; standards-informed design guidance | Real fleet, qualified risk/safety architecture, FAT/SAT, authorization and commissioning |
+| ROS 2, Gazebo, MoveIt 2, Isaac Sim | [Volume 09 ROS/deployment](projects/robotics/ros2-and-deployment.md) | Actual offline rosbags Jazzy CDR/bag read/write and fault audit; read-only rclpy and EKF YAML syntax/reference only | Real ROS middleware, Nav2, SLAM Toolbox, physics/contact, driver and runtime integration |
 | Business ROI, build/buy/partner, mentorship | `docs/decision-playbook.md`, Volume 13 | Reference | Worked financial models and communication scripts |
 | Seven vertical capstones | `ROADMAP.md` | Planned | Complete integrated applications |
 
@@ -43,3 +47,5 @@ See [Volume 06 validation](reports/volume-06-validation.md) for local results, u
 See [Volume 07 validation](reports/volume-07-validation.md) for actual local execution, exact vs heuristic status, risk/queue metrics and limitations.
 
 See [Volume 08 validation](reports/volume-08-validation.md) for actual retrieval and model results, tool permissions, local MCP/API and explicit remaining gaps.
+
+See [Volume 09 validation](reports/volume-09-validation.md) for actual offline robotics and simulator results, fault tests and unexecuted ROS/safety integration boundaries.

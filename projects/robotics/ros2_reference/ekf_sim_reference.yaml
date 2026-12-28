@@ -1,0 +1,25 @@
+# UNEXECUTED reference for an ISOLATED synthetic ROS graph, never real hardware.
+# Illustrates state-mask positions and frame ownership, not tuned parameters.
+# Application estimator, NOT a protective function or safety-rated configuration.
+ekf_filter_node:
+  ros__parameters:
+    use_sim_time: true
+    two_d_mode: true
+    frequency: 20.0  # fictional simulator evaluation frequency; not a safety budget
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_link
+    world_frame: odom
+    publish_tf: true  # isolated lab only; one odom -> base_link publisher
+    odom0: /lab/wheel/odometry
+    # State order x,y,z,roll,pitch,yaw,vx,vy,vz,vroll,vpitch,vyaw,ax,ay,az.
+    # Fuse wheel forward velocity rather than also treating integrated wheel
+    # pose as independent of the same velocities.
+    odom0_config: [false, false, false, false, false, false,
+                   true, false, false, false, false, false,
+                   false, false, false]
+    imu0: /lab/imu
+    # Illustrate yaw-rate observation; actual covariance/frame verified separately.
+    imu0_config: [false, false, false, false, false, false,
+                  false, false, false, false, false, true,
+                  false, false, false]

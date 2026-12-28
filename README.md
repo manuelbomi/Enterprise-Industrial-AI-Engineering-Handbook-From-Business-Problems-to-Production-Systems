@@ -86,6 +86,7 @@ Explore the [16 disciplines and technology categories](DISCIPLINE_INDEX.md), fro
 - [Volume 06: forecasting and probabilistic analytics](projects/forecasting/README.md) — ETS/SARIMA/Croston/SBA/TSB, XGBoost, actual DeepAR/N-HiTS/TFT and forecasting libraries, uncertainty paths and inventory decisions.
 - [Volume 07: operations research and optimization](projects/optimization/README.md) — LP/MILP, CP-SAT, supplier/workforce/maintenance, transport/routing, forecast-driven stochastic/robust/CVaR stock allocation, SimPy, queueing, MPC and deployment playbook.
 - [Volume 08: LLMs, RAG, vision-language and bounded agents](projects/generative_ai/README.md) — permission-aware retrieval, actual Hugging Face/PEFT/FAISS, LangGraph, local MCP, quantization, secure design and measured evidence.
+- [Volume 09: robotics, autonomous systems and industrial automation](projects/robotics/README.md) — frames, kinematics, sensor fusion, mapping/SLAM back end, planning, control, fleet simulation, actual MuJoCo and offline ROS bag, safety and operations.
 - [Volumes 03–05 measured evidence](reports/volume-03-05-validation.md) — actual CPU results and explicit untested integrations.
 - [Local verification and observed comparison report](reports/volume-01-02-validation.md) — reproducible commands, real synthetic-run metrics and outstanding limitations.
 

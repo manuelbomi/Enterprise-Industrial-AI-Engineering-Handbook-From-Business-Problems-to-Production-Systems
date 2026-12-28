@@ -1,0 +1,1467 @@
+{
+  "synthetic": true,
+  "recoverable_mission": {
+    "synthetic": true,
+    "closure": false,
+    "reached_goal": true,
+    "goal": [
+      36,
+      52
+    ],
+    "last_cell": [
+      36,
+      52
+    ],
+    "abstract_steps": 81,
+    "denied_or_no_step_ticks": 10,
+    "replans": 1,
+    "blocked_injected_fault_ticks": 4,
+    "trace": [
+      {
+        "tick": 1,
+        "cell": [
+          3,
+          4
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": false,
+        "advanced": false,
+        "state": "reset_acknowledged",
+        "reasons": [
+          "new_cycle_required"
+        ]
+      },
+      {
+        "tick": 2,
+        "cell": [
+          4,
+          4
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 3,
+        "cell": [
+          4,
+          5
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 4,
+        "cell": [
+          5,
+          5
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 5,
+        "cell": [
+          5,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 6,
+        "cell": [
+          6,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 7,
+        "cell": [
+          7,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 8,
+        "cell": [
+          8,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 9,
+        "cell": [
+          9,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 10,
+        "cell": [
+          10,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 11,
+        "cell": [
+          11,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 12,
+        "cell": [
+          11,
+          6
+        ],
+        "map_revision": 2,
+        "route_revision": 1,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "protective_field_occupied",
+          "route_invalid_or_stale"
+        ]
+      },
+      {
+        "tick": 13,
+        "cell": [
+          11,
+          6
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "manual_reset_required"
+        ]
+      },
+      {
+        "tick": 14,
+        "cell": [
+          11,
+          6
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "manual_reset_required"
+        ]
+      },
+      {
+        "tick": 15,
+        "cell": [
+          11,
+          6
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": false,
+        "advanced": false,
+        "state": "reset_acknowledged",
+        "reasons": [
+          "new_cycle_required"
+        ]
+      },
+      {
+        "tick": 16,
+        "cell": [
+          11,
+          7
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 17,
+        "cell": [
+          12,
+          7
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 18,
+        "cell": [
+          12,
+          8
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 19,
+        "cell": [
+          13,
+          8
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 20,
+        "cell": [
+          13,
+          9
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 21,
+        "cell": [
+          14,
+          9
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 22,
+        "cell": [
+          15,
+          9
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 23,
+        "cell": [
+          16,
+          9
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 24,
+        "cell": [
+          17,
+          9
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 25,
+        "cell": [
+          18,
+          9
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 26,
+        "cell": [
+          19,
+          9
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 27,
+        "cell": [
+          19,
+          10
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 28,
+        "cell": [
+          19,
+          11
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 29,
+        "cell": [
+          19,
+          12
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 30,
+        "cell": [
+          19,
+          12
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "communications_lost"
+        ]
+      },
+      {
+        "tick": 31,
+        "cell": [
+          19,
+          12
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "communications_lost"
+        ]
+      },
+      {
+        "tick": 32,
+        "cell": [
+          19,
+          12
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "communications_lost"
+        ]
+      },
+      {
+        "tick": 33,
+        "cell": [
+          19,
+          12
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "manual_reset_required"
+        ]
+      },
+      {
+        "tick": 34,
+        "cell": [
+          19,
+          12
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": false,
+        "advanced": false,
+        "state": "reset_acknowledged",
+        "reasons": [
+          "new_cycle_required"
+        ]
+      },
+      {
+        "tick": 35,
+        "cell": [
+          19,
+          13
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 36,
+        "cell": [
+          19,
+          14
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 37,
+        "cell": [
+          19,
+          15
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 38,
+        "cell": [
+          19,
+          16
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 39,
+        "cell": [
+          19,
+          17
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 40,
+        "cell": [
+          19,
+          18
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 41,
+        "cell": [
+          19,
+          19
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 42,
+        "cell": [
+          19,
+          20
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 43,
+        "cell": [
+          19,
+          21
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 44,
+        "cell": [
+          19,
+          22
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 45,
+        "cell": [
+          19,
+          23
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 46,
+        "cell": [
+          19,
+          24
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 47,
+        "cell": [
+          19,
+          25
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 48,
+        "cell": [
+          19,
+          26
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 49,
+        "cell": [
+          19,
+          27
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 50,
+        "cell": [
+          19,
+          28
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 51,
+        "cell": [
+          19,
+          29
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 52,
+        "cell": [
+          19,
+          30
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 53,
+        "cell": [
+          19,
+          31
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 54,
+        "cell": [
+          19,
+          32
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 55,
+        "cell": [
+          19,
+          33
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 56,
+        "cell": [
+          19,
+          34
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 57,
+        "cell": [
+          19,
+          35
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 58,
+        "cell": [
+          19,
+          36
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 59,
+        "cell": [
+          19,
+          37
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 60,
+        "cell": [
+          19,
+          38
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 61,
+        "cell": [
+          19,
+          39
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 62,
+        "cell": [
+          19,
+          40
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 63,
+        "cell": [
+          19,
+          41
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 64,
+        "cell": [
+          19,
+          42
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 65,
+        "cell": [
+          19,
+          43
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 66,
+        "cell": [
+          19,
+          44
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 67,
+        "cell": [
+          20,
+          44
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 68,
+        "cell": [
+          21,
+          44
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 69,
+        "cell": [
+          22,
+          44
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 70,
+        "cell": [
+          23,
+          44
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 71,
+        "cell": [
+          24,
+          44
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 72,
+        "cell": [
+          24,
+          45
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 73,
+        "cell": [
+          25,
+          45
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 74,
+        "cell": [
+          26,
+          45
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 75,
+        "cell": [
+          26,
+          46
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 76,
+        "cell": [
+          27,
+          46
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 77,
+        "cell": [
+          27,
+          47
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 78,
+        "cell": [
+          28,
+          47
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 79,
+        "cell": [
+          29,
+          47
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 80,
+        "cell": [
+          29,
+          48
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 81,
+        "cell": [
+          30,
+          48
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 82,
+        "cell": [
+          31,
+          48
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 83,
+        "cell": [
+          32,
+          48
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 84,
+        "cell": [
+          32,
+          49
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 85,
+        "cell": [
+          33,
+          49
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 86,
+        "cell": [
+          33,
+          50
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 87,
+        "cell": [
+          34,
+          50
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 88,
+        "cell": [
+          34,
+          51
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 89,
+        "cell": [
+          35,
+          51
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 90,
+        "cell": [
+          35,
+          52
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 91,
+        "cell": [
+          36,
+          52
+        ],
+        "map_revision": 2,
+        "route_revision": 2,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      }
+    ]
+  },
+  "closed_aisle_mission": {
+    "synthetic": true,
+    "closure": true,
+    "reached_goal": false,
+    "goal": [
+      36,
+      52
+    ],
+    "last_cell": [
+      11,
+      6
+    ],
+    "abstract_steps": 10,
+    "denied_or_no_step_ticks": 6,
+    "replans": 1,
+    "blocked_injected_fault_ticks": 1,
+    "trace": [
+      {
+        "tick": 1,
+        "cell": [
+          3,
+          4
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": false,
+        "advanced": false,
+        "state": "reset_acknowledged",
+        "reasons": [
+          "new_cycle_required"
+        ]
+      },
+      {
+        "tick": 2,
+        "cell": [
+          4,
+          4
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 3,
+        "cell": [
+          4,
+          5
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 4,
+        "cell": [
+          5,
+          5
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 5,
+        "cell": [
+          5,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 6,
+        "cell": [
+          6,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 7,
+        "cell": [
+          7,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 8,
+        "cell": [
+          8,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 9,
+        "cell": [
+          9,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 10,
+        "cell": [
+          10,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 11,
+        "cell": [
+          11,
+          6
+        ],
+        "map_revision": 1,
+        "route_revision": 1,
+        "permit": true,
+        "advanced": true,
+        "state": "simulated_step_permitted",
+        "reasons": []
+      },
+      {
+        "tick": 12,
+        "cell": [
+          11,
+          6
+        ],
+        "map_revision": 2,
+        "route_revision": 1,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "protective_field_occupied",
+          "route_invalid_or_stale"
+        ]
+      },
+      {
+        "tick": 13,
+        "cell": [
+          11,
+          6
+        ],
+        "map_revision": 2,
+        "route_revision": 1,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "route_invalid_or_stale"
+        ]
+      },
+      {
+        "tick": 14,
+        "cell": [
+          11,
+          6
+        ],
+        "map_revision": 2,
+        "route_revision": 1,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "route_invalid_or_stale"
+        ]
+      },
+      {
+        "tick": 15,
+        "cell": [
+          11,
+          6
+        ],
+        "map_revision": 2,
+        "route_revision": 1,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "route_invalid_or_stale"
+        ]
+      },
+      {
+        "tick": 16,
+        "cell": [
+          11,
+          6
+        ],
+        "map_revision": 2,
+        "route_revision": 1,
+        "permit": false,
+        "advanced": false,
+        "state": "inhibited",
+        "reasons": [
+          "route_invalid_or_stale"
+        ]
+      }
+    ]
+  },
+  "boundary": "abstract grid progression, not physical actuation, timing or verified safety"
+}
