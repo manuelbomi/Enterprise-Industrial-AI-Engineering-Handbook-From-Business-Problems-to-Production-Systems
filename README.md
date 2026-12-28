@@ -88,6 +88,7 @@ Explore the [16 disciplines and technology categories](DISCIPLINE_INDEX.md), fro
 - [Volume 08: LLMs, RAG, vision-language and bounded agents](projects/generative_ai/README.md) — permission-aware retrieval, actual Hugging Face/PEFT/FAISS, LangGraph, local MCP, quantization, secure design and measured evidence.
 - [Volume 09: robotics, autonomous systems and industrial automation](projects/robotics/README.md) — frames, kinematics, sensor fusion, mapping/SLAM back end, planning, control, fleet simulation, actual MuJoCo and offline ROS bag, safety and operations.
 - [Volume 10: enterprise data engineering](projects/data_engineering/README.md) — contracts, dual-clock features, CDC, edge spool, actual DuckDB/Parquet, Delta/Iceberg, Spark and Scala, Flink, data quality, governance, release and recovery.
+- [Volume 11: cloud, edge and GPU deployment](projects/deployment/README.md) — portable ONNX/ORT/OpenVINO, LiteRT quantization, latency and batching, camera ingestion, signed advisory serving, GPU/edge/cloud recipes and acceptance.
 - [Volumes 03–05 measured evidence](reports/volume-03-05-validation.md) — actual CPU results and explicit untested integrations.
 - [Local verification and observed comparison report](reports/volume-01-02-validation.md) — reproducible commands, real synthetic-run metrics and outstanding limitations.
 

@@ -67,3 +67,10 @@ When adding an architecture, include: input contracts, quality/authorization gat
 - [Event time, availability and watermark boundary](projects/data_engineering/temporal-semantics.svg)
 - [Measured synthetic data-quality, leakage and file-layout diagnostics](projects/data_engineering/diagnostics.svg)
 - [Deployment and operations](projects/data_engineering/systems-design.md), [assurance](projects/data_engineering/operations.md)
+
+## Volume 11 deployment
+
+- [End-to-end edge/cloud architecture](projects/deployment/architecture.svg): read-only OT sources, contract, approved release, human review and independent protective controls.
+- [Latency path](projects/deployment/latency-path.svg): illustrative stage budgets, queue and fail disposition.
+- [Actual quantization comparison](projects/deployment/quantization-results.svg): decision flips and model bytes, not field performance.
+- [Systems design](projects/deployment/systems-design.md) and [operations](projects/deployment/operations.md).

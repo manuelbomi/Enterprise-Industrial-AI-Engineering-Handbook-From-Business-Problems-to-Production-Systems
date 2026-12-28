@@ -1,0 +1,294 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "threads": 2,
+    "torch": "2.16.0+cpu",
+    "onnx": "1.24.0",
+    "onnxruntime": "1.32.0",
+    "openvino": "2026.5.1",
+    "numpy": "2.2.6"
+  },
+  "export": {
+    "opset": 17,
+    "nodes": 8,
+    "features": [
+      "pressure_bar",
+      "temperature_c",
+      "vibration_mm_s",
+      "utilization_fraction"
+    ],
+    "bytes": 10939
+  },
+  "reference": {
+    "n": 800,
+    "prevalence": 0.21625,
+    "threshold": 0.02,
+    "precision": 0.26,
+    "recall": 0.976878612716763,
+    "pr_auc_average_precision": 0.6253571294846917,
+    "roc_auc": 0.8132219671617299,
+    "brier": 0.12720975432076434,
+    "log_loss": 0.41203162511738234,
+    "ece_10_bins": 0.05913057850309996,
+    "false_negative": 4,
+    "false_positive": 481,
+    "illustrative_cost": 5210
+  },
+  "logistic_baseline": {
+    "n": 800,
+    "prevalence": 0.21625,
+    "threshold": 0.04,
+    "precision": 0.2835570469798658,
+    "recall": 0.976878612716763,
+    "pr_auc_average_precision": 0.6407157998145135,
+    "roc_auc": 0.8447326935309899,
+    "brier": 0.11893475703516902,
+    "log_loss": 0.3750555808160576,
+    "ece_10_bins": 0.018529379189130838,
+    "false_negative": 4,
+    "false_positive": 427,
+    "illustrative_cost": 4670
+  },
+  "runtimes": {
+    "onnx_fp32": {
+      "artifact_bytes": 10939,
+      "init_ms": 1.079019,
+      "max_absolute_error": 1.1920928955078125e-07,
+      "mean_absolute_error": 2.250031627681892e-08,
+      "decision_flips": 0,
+      "metrics": {
+        "n": 800,
+        "prevalence": 0.21625,
+        "threshold": 0.02,
+        "precision": 0.26,
+        "recall": 0.976878612716763,
+        "pr_auc_average_precision": 0.6253571294846917,
+        "roc_auc": 0.8132219671617299,
+        "brier": 0.127209754463303,
+        "log_loss": 0.41203161861865484,
+        "ece_10_bins": 0.05913058102130889,
+        "false_negative": 4,
+        "false_positive": 481,
+        "illustrative_cost": 5210
+      },
+      "latency": [
+        {
+          "batch": 1,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.022713,
+          "p95_ms": 0.028271599999999997,
+          "p99_ms": 0.048571710000000094,
+          "rows_per_second": 42022.03299233854
+        },
+        {
+          "batch": 8,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.0235705,
+          "p95_ms": 0.03056349999999999,
+          "p99_ms": 0.0964270300000005,
+          "rows_per_second": 297392.57343830797
+        },
+        {
+          "batch": 32,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.029314,
+          "p95_ms": 0.03121004999999998,
+          "p99_ms": 0.1318966600000003,
+          "rows_per_second": 1005496.9260073665
+        },
+        {
+          "batch": 64,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.0324835,
+          "p95_ms": 0.07498484999999999,
+          "p99_ms": 0.12077604000000079,
+          "rows_per_second": 1647566.0558143894
+        }
+      ]
+    },
+    "openvino_fp32": {
+      "artifact_bytes": 10939,
+      "init_ms": 370.047548,
+      "max_absolute_error": 4.172325134277344e-07,
+      "mean_absolute_error": 4.594999936102795e-08,
+      "decision_flips": 0,
+      "metrics": {
+        "n": 800,
+        "prevalence": 0.21625,
+        "threshold": 0.02,
+        "precision": 0.26,
+        "recall": 0.976878612716763,
+        "pr_auc_average_precision": 0.6253571294846917,
+        "roc_auc": 0.8132219671617299,
+        "brier": 0.12720975596468637,
+        "log_loss": 0.4120316232579657,
+        "ece_10_bins": 0.05913059413331213,
+        "false_negative": 4,
+        "false_positive": 481,
+        "illustrative_cost": 5210
+      },
+      "latency": [
+        {
+          "batch": 1,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.0703065,
+          "p95_ms": 0.12274444999999995,
+          "p99_ms": 0.2457870900000007,
+          "rows_per_second": 12227.041986317206
+        },
+        {
+          "batch": 8,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.07332050000000001,
+          "p95_ms": 0.43480949999999985,
+          "p99_ms": 0.7476814700000013,
+          "rows_per_second": 64761.21366723892
+        },
+        {
+          "batch": 32,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.076705,
+          "p95_ms": 0.18066389999999996,
+          "p99_ms": 0.387575530000001,
+          "rows_per_second": 321397.7588532528
+        },
+        {
+          "batch": 64,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.0799585,
+          "p95_ms": 0.21237194999999992,
+          "p99_ms": 0.4025936900000002,
+          "rows_per_second": 619150.8384946972
+        }
+      ]
+    },
+    "ort_dynamic_int8": {
+      "artifact_bytes": 8120,
+      "init_ms": 5.344057,
+      "max_absolute_error": 0.028164207935333252,
+      "mean_absolute_error": 0.0029031396843492985,
+      "decision_flips": 2,
+      "metrics": {
+        "n": 800,
+        "prevalence": 0.21625,
+        "threshold": 0.02,
+        "precision": 0.26,
+        "recall": 0.976878612716763,
+        "pr_auc_average_precision": 0.6254206085602783,
+        "roc_auc": 0.8130560241907975,
+        "brier": 0.12739628394190697,
+        "log_loss": 0.41215742116761944,
+        "ece_10_bins": 0.057399585172534004,
+        "false_negative": 4,
+        "false_positive": 481,
+        "illustrative_cost": 5210
+      },
+      "latency": [
+        {
+          "batch": 1,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.0258045,
+          "p95_ms": 0.052091049999999986,
+          "p99_ms": 0.17759645000000004,
+          "rows_per_second": 31254.414686074408
+        },
+        {
+          "batch": 8,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.027308,
+          "p95_ms": 0.10103345,
+          "p99_ms": 0.18329912000000004,
+          "rows_per_second": 215036.6529975034
+        },
+        {
+          "batch": 32,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.031822,
+          "p95_ms": 0.10417904999999993,
+          "p99_ms": 0.15138960000000068,
+          "rows_per_second": 760466.9362046664
+        },
+        {
+          "batch": 64,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.0379645,
+          "p95_ms": 0.12929364999999995,
+          "p99_ms": 0.41508492000000474,
+          "rows_per_second": 971529.4803789755
+        }
+      ]
+    },
+    "ort_static_qdq": {
+      "artifact_bytes": 8774,
+      "init_ms": 2.430275,
+      "max_absolute_error": 0.05012476444244385,
+      "mean_absolute_error": 0.0038927679415792227,
+      "decision_flips": 16,
+      "metrics": {
+        "n": 800,
+        "prevalence": 0.21625,
+        "threshold": 0.02,
+        "precision": 0.26572327044025157,
+        "recall": 0.976878612716763,
+        "pr_auc_average_precision": 0.62178357852774,
+        "roc_auc": 0.8136875293857344,
+        "brier": 0.12756863743878433,
+        "log_loss": 0.4120501882194077,
+        "ece_10_bins": 0.05230964742193464,
+        "false_negative": 4,
+        "false_positive": 467,
+        "illustrative_cost": 5070
+      },
+      "latency": [
+        {
+          "batch": 1,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.024924500000000002,
+          "p95_ms": 0.033452349999999985,
+          "p99_ms": 0.14301743000000153,
+          "rows_per_second": 31930.78427753727
+        },
+        {
+          "batch": 8,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.026182999999999998,
+          "p95_ms": 0.07150574999999999,
+          "p99_ms": 0.17414118000000048,
+          "rows_per_second": 242662.0512344522
+        },
+        {
+          "batch": 32,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.029623,
+          "p95_ms": 0.05623529999999993,
+          "p99_ms": 0.09366635000000073,
+          "rows_per_second": 926289.9021085253
+        },
+        {
+          "batch": 64,
+          "calls": 100,
+          "warmup": 15,
+          "p50_ms": 0.034609,
+          "p95_ms": 0.06176394999999997,
+          "p99_ms": 0.12622767000000557,
+          "rows_per_second": 1309541.4211020733
+        }
+      ]
+    }
+  }
+}

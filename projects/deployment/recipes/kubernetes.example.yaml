@@ -1,0 +1,83 @@
+# REFERENCE ONLY: non-existent image digest is intentional.
+# A serving image must supply real /live, /ready, and /infer endpoints, verify
+# signed artifacts and use production identity. This is NOT a deployable image.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: risk-advisory-example
+  namespace: ai-lab
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: risk-advisory-example
+  template:
+    metadata:
+      labels:
+        app: risk-advisory-example
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+      - name: advisory
+        image: "example.invalid/approved-advisory@sha256:0000000000000000000000000000000000000000000000000000000000000000"
+        ports:
+        - containerPort: 8080
+        securityContext:
+          allowPrivilegeEscalation: false
+          readOnlyRootFilesystem: true
+          capabilities:
+            drop: ["ALL"]
+        resources:
+          requests: {cpu: "1", memory: "512Mi"}
+          limits: {cpu: "2", memory: "1Gi"}
+        startupProbe:
+          httpGet: {path: /ready, port: 8080}
+          periodSeconds: 2
+          failureThreshold: 60
+        readinessProbe:
+          httpGet: {path: /ready, port: 8080}
+          periodSeconds: 3
+        livenessProbe:
+          httpGet: {path: /live, port: 8080}
+          periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: risk-advisory-example
+  namespace: ai-lab
+spec:
+  type: ClusterIP
+  selector:
+    app: risk-advisory-example
+  ports:
+  - port: 8080
+    targetPort: 8080
+---
+# CNI must enforce policies. Explicit ingress from designated gateway only.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: advisory-isolation-example
+  namespace: ai-lab
+spec:
+  podSelector:
+    matchLabels:
+      app: risk-advisory-example
+  policyTypes: ["Ingress","Egress"]
+  ingress:
+  - from:
+    - namespaceSelector:
+        matchLabels:
+          kubernetes.io/metadata.name: ai-lab
+      podSelector:
+        matchLabels:
+          role: approved-inference-gateway
+    ports:
+    - protocol: TCP
+      port: 8080
+  egress: []

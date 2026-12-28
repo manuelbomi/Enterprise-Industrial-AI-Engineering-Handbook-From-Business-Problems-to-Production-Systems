@@ -1,0 +1,12 @@
+{
+  "readiness": 200,
+  "advisory": {
+    "status": "advisory",
+    "model_version": 1,
+    "failure_probability": 0.06094008684158325,
+    "review_recommended": true
+  },
+  "unauthenticated": 401,
+  "wrong_asset": 403,
+  "stale": 422
+}

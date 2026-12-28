@@ -16,8 +16,8 @@ Use this map alongside the [business problem index](BUSINESS_PROBLEM_INDEX.md). 
 | Robotics | ROS 2, SE(2)/SE(3), IK, EKF/particles, LiDAR/IMU/radar/camera, SLAM, A*/Nav2, PID/MPC, MuJoCo, fleet and safety architecture | [Read](chapters/09-robotics/README.md) |
 | Data engineering | Python, SQL, Scala, Spark, Kafka, Flink, Delta/Iceberg, Arrow/Parquet, Avro, CDC, feature contracts and data quality | [Read](projects/data_engineering/README.md) |
 | Cloud | AWS, Azure, Databricks, Snowflake | [Read](chapters/10-data-platform/README.md) |
-| Inference | ONNX, ONNX Runtime, TensorRT, OpenVINO, LiteRT | [Read](chapters/11-deployment/README.md) |
-| Model serving | DeepStream, Triton, KServe, FastAPI, Docker | [Read](chapters/11-deployment/README.md) |
+| Inference | ONNX, ONNX Runtime, TensorRT, OpenVINO, LiteRT | [Read](projects/deployment/README.md) |
+| Model serving | DeepStream, Triton, KServe, FastAPI, Docker | [Read](projects/deployment/README.md) |
 | MLOps | MLflow, model registry, CI/CD, drift monitoring, retraining, rollback | [Read](chapters/12-mlops/README.md) |
 | Business leadership | ROI, revenue, margin, build/buy/partner, Agile, mentorship | [Read](chapters/13-business-leadership/README.md) |
 
@@ -108,3 +108,5 @@ These are learning targets, not claims that all topics have executable implement
 **Robotics deep dive:** [Volume 09](projects/robotics/README.md) includes executed numerical/synthetic autonomy, passive MuJoCo and actual offline ROS bag examples, robotics math, reference frameworks and independently qualified safety/operations guidance.
 
 **Data engineering deep dive:** [Volume 10](projects/data_engineering/README.md) includes actual local Arrow/DuckDB/Delta/Iceberg, Spark/Scala and Flink, simulated durable edge/stream/CDC, point-in-time features and governed publication/recovery with scoped quality and OT boundaries.
+
+**Deployment deep dive:** [Volume 11](projects/deployment/README.md) explains inference vs training, hardware/runtime selection, same-row FP32/INT8 comparisons, latency and goodput, GPU transfer timing, camera ingestion, scoped advisory serving, signed releases, cloud/edge and industrial acceptance.

@@ -132,3 +132,12 @@ Add links to in-depth chapter sections when the corresponding content becomes ma
 - **CAS:** compare-and-set version/pointer update guarded by current generation.
 - **Lineage:** traceable job/run, source dataset, transformation and output version provenance.
 - **Predicate pruning:** remove irrelevant files/row groups based on metadata/statistics; not proof of actual I/O.
+
+- **ONNX / execution provider:** portable graph representation / software backend actually executing graph operators.
+- **Quantization:** lower precision numeric representation; scale/zero point and calibration determine approximation and clipping.
+- **QDQ:** explicit quantize/dequantize graph boundaries, not a guarantee of fused integer execution.
+- **Dynamic batching:** scheduler accumulates compatible requests subject to size, wait, deadline and scope constraints.
+- **Goodput:** correctly completed eligible work within the defined SLO, unlike raw throughput.
+- **Golden case:** approved known input and expected output for artifact/contract smoke test, not full validation.
+- **Device-resident timing:** measurement excluding host/device transfer; distinct from end-to-end latency.
+- **Readiness / liveness:** whether an instance can serve valid traffic / whether it is running and responsive. Neither is a safety qualification.

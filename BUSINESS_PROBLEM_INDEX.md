@@ -85,3 +85,7 @@ See [timeline, model selection and implementation](projects/forecasting/README.m
 ## Volume 10 enterprise data problems
 
 Use the [decision-first data engineering index](projects/data_engineering/README.md#1-start-with-a-business-decision) for equipment telemetry, scrap, supplier history, inventory, warranty, OEE, data isolation and reliability. [Operational assurance and incident playbook](projects/data_engineering/operations.md) distinguishes data correctness from business predictions and certified control.
+
+## Volume 11 deployment decisions
+
+[Business problem to runtime/architecture table](projects/deployment/README.md#1-start-with-a-business-problem): maintenance risk, edge quality, scheduled inventory/warranty, technician knowledge, robot perception and serving cost. See [capacity and cloud/hybrid selection](projects/deployment/systems-design.md), [economic worksheet and incident playbook](projects/deployment/operations.md) and [observed runtime benchmarks](reports/volume-11-validation.md). Select simplest reliable architecture, not GPU or LLM by default.

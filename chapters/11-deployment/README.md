@@ -2,6 +2,8 @@
 
 Training and serving are different jobs.
 
+**Expanded Volume 11:** [Open the complete deployment guide](../../projects/deployment/README.md) with executable CPU labs, mathematical foundations, frameworks, diagrams, industrial selection, architecture, deployment fault handling, ROI and evidence.
+
 ## What you will learn
 
 ONNX, ONNX Runtime, TensorRT, OpenVINO, DeepStream, Triton, LiteRT, KServe, FastAPI, Docker.
@@ -16,7 +18,7 @@ Edge inspection, offline equipment monitoring, centralized APIs and nightly batc
 
 ## Try it
 
-`See examples/optional-recipes.md`
+[Portable runtime and serving labs](../../projects/deployment/README.md#4-run-from-repository-root) · [Optional recipes](../../examples/optional-recipes.md) · [Measured validation](../../reports/volume-11-validation.md)
 
 ## Architecture
 

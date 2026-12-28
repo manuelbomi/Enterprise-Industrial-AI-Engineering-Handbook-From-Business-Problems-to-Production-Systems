@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 425" role="img" aria-labelledby="t d">
+<title id="t">Illustrative request latency path, not measured</title>
+<desc id="d">Stacked stages add to 57 milliseconds; compute is only 12 milliseconds. A queue can reduce throughput or deadline success; reject and expire explicitly.</desc>
+<rect width="1200" height="425" rx="14" fill="#f8fafc"/>
+<g font-family="Arial,sans-serif" fill="#172d43">
+<text x="32" y="43" font-size="26" font-weight="bold">A fast kernel does not guarantee a fast decision</text>
+<text x="32" y="73" font-size="16" fill="#475569">Illustrative 57 ms end-to-end budget • assumed numbers, not measured performance</text>
+<g stroke="white" stroke-width="2">
+<rect x="35" y="102" width="152" height="72" fill="#476b90"/><rect x="187" y="102" width="76" height="72" fill="#6594bd"/><rect x="263" y="102" width="133" height="72" fill="#b77925"/><rect x="396" y="102" width="57" height="72" fill="#8c72ad"/><rect x="453" y="102" width="228" height="72" fill="#26846c"/><rect x="681" y="102" width="38" height="72" fill="#6c7d91"/><rect x="719" y="102" width="114" height="72" fill="#436d99"/><rect x="833" y="102" width="285" height="72" fill="#39536f"/>
+</g>
+<g fill="white" text-anchor="middle" font-size="17" font-weight="bold"><text x="111" y="135">8</text><text x="225" y="135">4</text><text x="329" y="135">7</text><text x="425" y="135">3</text><text x="567" y="135">12</text><text x="700" y="135">2</text><text x="776" y="135">6</text><text x="975" y="135">15</text><text x="567" y="155" font-size="13">Compute</text></g>
+<g font-size="15"><text x="35" y="200">Capture 8</text><text x="187" y="219">Decode 4</text><text x="263" y="200">Queue 7</text><text x="396" y="219">Copy 3</text><text x="453" y="200">Inference 12</text><text x="644" y="219">Postprocess 2</text><text x="719" y="200">Network 6</text><text x="833" y="219">Human/system handoff 15 ms</text></g>
+<rect x="35" y="249" width="360" height="137" rx="10" fill="#eaf2fb" stroke="#a7bed5"/><rect x="420" y="249" width="360" height="137" rx="10" fill="#ebf6ed" stroke="#a3c9ae"/><rect x="805" y="249" width="360" height="137" rx="10" fill="#fff0ea" stroke="#ddab96"/>
+<g font-size="18" font-weight="bold"><text x="50" y="278">Measure</text><text x="435" y="278">Batch selectively</text><text x="820" y="278">Reject explicitly</text></g>
+<g font-size="15" fill="#334155"><text x="50" y="307">Warm and cold path, P95/P99,</text><text x="50" y="330">throughput, drops and workload.</text><text x="50" y="353">Synchronize GPU at timing boundary.</text><text x="435" y="307">Separate scope and model version.</text><text x="435" y="330">Bound queue, wait and batch size.</text><text x="435" y="353">Test deadline goodput under bursts.</text><text x="820" y="307">Expired ≠ healthy, missing ≠ pass.</text><text x="820" y="330">Alert, abstain, manual path.</text><text x="820" y="353">Independent protective system.</text></g>
+</g></svg>
