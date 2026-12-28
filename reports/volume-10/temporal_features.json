@@ -1,0 +1,32 @@
+{
+  "decision_offsets_seconds": [
+    200,
+    350,
+    420,
+    500
+  ],
+  "correct_feature": [
+    15.0,
+    20.0,
+    43.333333333333336,
+    55.0
+  ],
+  "leaky_latest_feature": [
+    55.0,
+    55.0,
+    55.0,
+    55.0
+  ],
+  "parity_matches": 4,
+  "labels_with_incomplete_outcomes": [
+    0,
+    null,
+    null,
+    null
+  ],
+  "purged_train_test": [
+    5,
+    4,
+    1
+  ]
+}

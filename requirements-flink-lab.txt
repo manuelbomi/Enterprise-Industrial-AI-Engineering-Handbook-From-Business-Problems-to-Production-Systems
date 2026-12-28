@@ -1,0 +1,3 @@
+# Separate environment (Flink/Beam Arrow and Py4J versions differ from Spark).
+# Python 3.12, Java 21 as tested for the bounded streaming SQL example.
+apache-flink==2.1.0

@@ -1,0 +1,35 @@
+# Illustrative, repository-owned contract metadata. Not an industry-standard schema format.
+data_product: industrial.telemetry
+owner: plant-data-product-owner
+steward: reliability-engineering
+classification: restricted-industrial
+version: 2
+schemas:
+  1: telemetry-v1.json
+  2: telemetry-v2.json
+identity:
+  key: [tenant, site, asset, event_id]
+  producer_scope_from: authenticated_gateway_registry
+time:
+  event_time: UTC_epoch_seconds
+  available_at: trusted_gateway_receive_time_UTC_epoch_seconds
+  feature_cutoff: event_time_and_available_at_not_after_decision
+units:
+  pressure_bar: bar
+  temperature_c: degrees_Celsius
+  vibration_rms_mm_s: millimeters_per_second
+example_slos:
+  valid_payload_fraction: 0.995
+  arrival_latency_p95_seconds: 200
+  latest_sample_age_seconds_max: 240
+  missing_sample_fraction_max: 0.01
+  # Example thresholds, not approved limits for real equipment.
+evolution:
+  policy: explicitly_versioned_reader_adapters
+  null_vibration: missing_not_zero
+  incompatible_change: new_version_and_migration_review
+retention:
+  bronze: restricted_replay_source_according_to_site_policy
+  silver: approved_canonical_history
+  gold: versioned_consumer_product
+failure_behavior: quarantine_invalid_inhibit_unapproved_publication

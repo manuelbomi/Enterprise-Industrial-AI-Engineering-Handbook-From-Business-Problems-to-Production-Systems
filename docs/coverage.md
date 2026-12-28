@@ -13,6 +13,7 @@ The original conversation is represented by the six problem families, 13 chapter
 | OpenCV, TorchVision and U-Net | Local synthetic calibration, classification, shape/mask and box comparison |
 | RAG, LLM/VLM, embeddings, agents, MCP | Local synthetic retrieval, exact citation gate, actual scratch HF/PEFT/SentenceTransformer/FAISS, LangGraph/stdin-out MCP and FastAPI; [evidence](../reports/volume-08-validation.md) |
 | Robotics, sensor fusion, mapping/SLAM, planning, fleet and fault logic | Local synthetic numerical demos, real passive MuJoCo and offline ROS2 Jazzy CDR bag; [evidence](../reports/volume-09-validation.md); independent qualified site safety still required |
+| Enterprise data engineering | Executed contracts/Avro, SQL/Parquet/DuckDB, bitemporal features, transactional local CDC/stream/edge, actual Delta/Iceberg, Spark/Scala and Flink, quality, publication and restore; [evidence](../reports/volume-10-validation.md). Broker, managed/cloud and actual OT integration reference only |
 | Specialist vision, robotics runtime, cloud and serving frameworks | Optional recipes; synthetic YOLO/COCO export executed, full specialist runtimes not integration-tested |
 | Enterprise leadership, governance and ROI | Reference guidance |
 

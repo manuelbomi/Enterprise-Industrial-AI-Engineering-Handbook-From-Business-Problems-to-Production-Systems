@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:handbook:industrial-telemetry:1",
+  "title": "Industrial telemetry, version 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "event_id", "tenant", "site", "asset", "event_time", "pressure_bar", "temperature_c"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "event_id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,80}$"},
+    "tenant": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,80}$"},
+    "site": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,80}$"},
+    "asset": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,80}$"},
+    "event_time": {"type": "integer", "minimum": 0, "description": "UTC epoch seconds"},
+    "pressure_bar": {"type": "number", "minimum": 0, "maximum": 350},
+    "temperature_c": {"type": "number", "minimum": -40, "maximum": 150}
+  }
+}

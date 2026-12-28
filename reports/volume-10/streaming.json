@@ -1,0 +1,63 @@
+{
+  "events": 10,
+  "dispositions": [
+    "accepted",
+    "accepted",
+    "accepted",
+    "accepted",
+    "accepted",
+    "accepted",
+    "late-for-reconciliation",
+    "duplicate",
+    "accepted",
+    "accepted"
+  ],
+  "replays": [
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset"
+  ],
+  "finalized_windows": [
+    [
+      "division-a",
+      "plant-1",
+      "pump-01",
+      1767225600,
+      3,
+      110.0
+    ],
+    [
+      "division-a",
+      "plant-1",
+      "pump-01",
+      1767225660,
+      1,
+      130.0
+    ],
+    [
+      "division-b",
+      "plant-1",
+      "pump-01",
+      1767225600,
+      1,
+      200.0
+    ],
+    [
+      "division-b",
+      "plant-1",
+      "pump-01",
+      1767225660,
+      1,
+      210.0
+    ]
+  ],
+  "watermark_offset_seconds": 150,
+  "open_windows": 2
+}

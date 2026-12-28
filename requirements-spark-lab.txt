@@ -1,0 +1,3 @@
+# Python 3.12, Java 21 as tested, local[2], no cluster or connector downloads.
+pyspark==4.0.1
+jsonschema==4.26.0

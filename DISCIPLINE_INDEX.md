@@ -14,7 +14,7 @@ Use this map alongside the [business problem index](BUSINESS_PROBLEM_INDEX.md). 
 | Optimization | MILP, linear programming, CP-SAT, Gurobi, OR-Tools, SciPy | [Read](chapters/07-optimization/README.md) |
 | Generative AI | Hugging Face, LLMs, RAG, BM25, dense embeddings, FAISS, graph retrieval, LoRA/QLoRA, LangGraph, agents, MCP, vision-language models | [Read](chapters/08-generative-ai/README.md) |
 | Robotics | ROS 2, SE(2)/SE(3), IK, EKF/particles, LiDAR/IMU/radar/camera, SLAM, A*/Nav2, PID/MPC, MuJoCo, fleet and safety architecture | [Read](chapters/09-robotics/README.md) |
-| Data engineering | Python, SQL, Scala concepts, Spark, Kafka, Flink, Delta Lake | [Read](chapters/10-data-platform/README.md) |
+| Data engineering | Python, SQL, Scala, Spark, Kafka, Flink, Delta/Iceberg, Arrow/Parquet, Avro, CDC, feature contracts and data quality | [Read](projects/data_engineering/README.md) |
 | Cloud | AWS, Azure, Databricks, Snowflake | [Read](chapters/10-data-platform/README.md) |
 | Inference | ONNX, ONNX Runtime, TensorRT, OpenVINO, LiteRT | [Read](chapters/11-deployment/README.md) |
 | Model serving | DeepStream, Triton, KServe, FastAPI, Docker | [Read](chapters/11-deployment/README.md) |
@@ -106,3 +106,5 @@ These are learning targets, not claims that all topics have executable implement
 **Language and knowledge deep dive:** [Volume 08](projects/generative_ai/README.md) covers retrieval, source verification, actual HF/SentenceTransformer/PEFT/FAISS, visual QA, quantization, LangGraph, stdio MCP, API and tool boundaries.
 
 **Robotics deep dive:** [Volume 09](projects/robotics/README.md) includes executed numerical/synthetic autonomy, passive MuJoCo and actual offline ROS bag examples, robotics math, reference frameworks and independently qualified safety/operations guidance.
+
+**Data engineering deep dive:** [Volume 10](projects/data_engineering/README.md) includes actual local Arrow/DuckDB/Delta/Iceberg, Spark/Scala and Flink, simulated durable edge/stream/CDC, point-in-time features and governed publication/recovery with scoped quality and OT boundaries.

@@ -1,0 +1,17 @@
+{
+  "v1_writer_v2_reader": {
+    "event_id": "e1",
+    "pressure_bar": 120.0,
+    "vibration_mm_s": null
+  },
+  "v2_writer_v1_reader": {
+    "event_id": "e2",
+    "pressure_bar": 130.0
+  },
+  "incompatible_reader_rejected": true,
+  "sample_avro_bytes": [
+    11,
+    20
+  ],
+  "semantic_compatibility": "unit changes need a separate governed test even when wire types match"
+}

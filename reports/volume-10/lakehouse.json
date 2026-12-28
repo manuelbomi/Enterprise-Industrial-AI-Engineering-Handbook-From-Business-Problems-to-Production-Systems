@@ -1,0 +1,106 @@
+{
+  "delta": {
+    "initial_version": 0,
+    "before_evolution": 2,
+    "latest_version": 3,
+    "first_merge_inserted": 1,
+    "first_merge_updated": 1,
+    "retry_inserted": 0,
+    "retry_updated": 0,
+    "same_version_conflict_blocked": true,
+    "stale_updated": 0,
+    "historical": [
+      {
+        "tenant": "A",
+        "asset": "part-1",
+        "version": 1,
+        "stock": 10,
+        "deleted": false
+      },
+      {
+        "tenant": "B",
+        "asset": "part-1",
+        "version": 1,
+        "stock": 99,
+        "deleted": false
+      }
+    ],
+    "current": [
+      {
+        "tenant": "A",
+        "asset": "part-1",
+        "version": 3,
+        "stock": null,
+        "deleted": true,
+        "supplier": null
+      },
+      {
+        "tenant": "A",
+        "asset": "part-2",
+        "version": 1,
+        "stock": 5,
+        "deleted": false,
+        "supplier": null
+      },
+      {
+        "tenant": "A",
+        "asset": "part-3",
+        "version": 1,
+        "stock": 8,
+        "deleted": false,
+        "supplier": "S-01"
+      },
+      {
+        "tenant": "B",
+        "asset": "part-1",
+        "version": 1,
+        "stock": 99,
+        "deleted": false,
+        "supplier": null
+      }
+    ]
+  },
+  "iceberg": {
+    "snapshots": 2,
+    "initial_snapshot": 8728920799745437199,
+    "latest_snapshot": 9187886074956766601,
+    "schema_field_ids": {
+      "tenant": 1,
+      "part": 2,
+      "quantity": 3,
+      "supplier": 4
+    },
+    "historical": [
+      {
+        "tenant": "A",
+        "part": "p1",
+        "quantity": 10
+      },
+      {
+        "tenant": "B",
+        "part": "p1",
+        "quantity": 99
+      }
+    ],
+    "current": [
+      {
+        "tenant": "A",
+        "part": "p1",
+        "quantity": 10,
+        "supplier": null
+      },
+      {
+        "tenant": "A",
+        "part": "p2",
+        "quantity": 5,
+        "supplier": "S-01"
+      },
+      {
+        "tenant": "B",
+        "part": "p1",
+        "quantity": 99,
+        "supplier": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "seed": 172,
+  "days": 24,
+  "rows": 120000,
+  "target_day": 12,
+  "hot_asset_fraction": 0.800125,
+  "results": {
+    "unpartitioned": {
+      "files_total": 1,
+      "candidate_files": 1,
+      "candidate_file_bytes": 1759549,
+      "candidate_row_groups": 24,
+      "all_compressed_file_bytes": 1759549,
+      "count": 5000,
+      "mean_pressure": 129.9611745120863,
+      "warm_median_seconds": 0.004724185999975816,
+      "run_seconds": [
+        0.011950583999919218,
+        0.004547224000020833,
+        0.004758578999940255,
+        0.005045924000000923,
+        0.0046897930000113774
+      ]
+    },
+    "partitioned": {
+      "files_total": 24,
+      "candidate_files": 1,
+      "candidate_file_bytes": 80092,
+      "candidate_row_groups": 1,
+      "all_compressed_file_bytes": 1922660,
+      "count": 5000,
+      "mean_pressure": 129.96117451208607,
+      "warm_median_seconds": 0.0021323885000015252,
+      "run_seconds": [
+        0.0025644659999670694,
+        0.0019835210000564985,
+        0.0022867320000159452,
+        0.0022070969999958834,
+        0.002057680000007167
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "enqueue_results": [
+    true,
+    true,
+    true,
+    false
+  ],
+  "full_queue_rejected": 1,
+  "tamper_denied": true,
+  "restart_ack_results": [
+    "duplicate-ack",
+    "committed",
+    "committed"
+  ],
+  "unique_sink_records": 3,
+  "pending_after_ack": 0,
+  "first_durable_accept_offsets_seconds": [
+    100,
+    200,
+    200
+  ]
+}

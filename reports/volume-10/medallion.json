@@ -1,0 +1,48 @@
+{
+  "bronze_deliveries": 487,
+  "silver_rows": 480,
+  "dispositions": {
+    "accepted": 480,
+    "duplicate": 1,
+    "conflicting-identity": 1,
+    "scope-violation": 1,
+    "schema-violation": 1,
+    "clock-violation": 1,
+    "unsupported-version": 1,
+    "untrusted-gateway": 1
+  },
+  "gold_decisions": 28,
+  "oracle_matches": 28,
+  "event_time_only_wrong_counts": 27,
+  "missing_decisions": 4,
+  "query_seconds": 0.030018618999974933,
+  "file_bytes": {
+    "gold.parquet": 4364,
+    "silver.parquet": 29322,
+    "bronze.jsonl": 128572
+  },
+  "operations": {
+    "shift_facts": 16,
+    "historical_dimensions": 8,
+    "gold_rows": 12,
+    "units_conserved": true,
+    "example": {
+      "tenant": "division-a",
+      "site": "plant-1",
+      "line": "line-1",
+      "shift_day": 0,
+      "planned": 960.0,
+      "runtime": 840.0,
+      "total": 720.0,
+      "good": 690.0,
+      "ideal_minutes": 660.0,
+      "good_ideal_minutes": 632.5,
+      "availability": 0.875,
+      "performance": 0.7857142857142857,
+      "quality": 0.9583333333333334,
+      "time_weighted_oee": 0.6588541666666666,
+      "scrap_fraction": 0.04166666666666663,
+      "three_shift_good": 690.0
+    }
+  }
+}

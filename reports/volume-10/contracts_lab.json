@@ -1,0 +1,20 @@
+{
+  "seed": 41,
+  "deliveries": 487,
+  "accepted": 480,
+  "dispositions": {
+    "accepted": 480,
+    "clock-violation": 1,
+    "conflicting-identity": 1,
+    "duplicate": 1,
+    "schema-violation": 1,
+    "scope-violation": 1,
+    "unsupported-version": 1,
+    "untrusted-gateway": 1
+  },
+  "old_version_null_vibration": 240,
+  "tenant_counts": {
+    "division-b": 240,
+    "division-a": 240
+  }
+}

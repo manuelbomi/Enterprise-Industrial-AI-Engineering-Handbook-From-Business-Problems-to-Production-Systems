@@ -1,0 +1,62 @@
+{
+  "source_records": 7,
+  "initial": [
+    "applied",
+    "applied"
+  ],
+  "after_restart": [
+    "applied",
+    "applied",
+    "stale-version",
+    "applied",
+    "applied"
+  ],
+  "full_replay": [
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset",
+    "replayed-offset"
+  ],
+  "persisted_rows": [
+    [
+      "A",
+      "po-1",
+      3,
+      1,
+      null
+    ],
+    [
+      "A",
+      "po-2",
+      1,
+      0,
+      8
+    ],
+    [
+      "B",
+      "po-1",
+      2,
+      0,
+      100
+    ]
+  ],
+  "live_A": [
+    [
+      "po-2",
+      8
+    ]
+  ],
+  "live_B": [
+    [
+      "po-1",
+      100
+    ]
+  ],
+  "next_offsets": {
+    "A": 5,
+    "B": 2
+  }
+}

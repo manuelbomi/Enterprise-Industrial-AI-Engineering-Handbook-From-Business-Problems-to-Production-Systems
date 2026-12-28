@@ -60,3 +60,10 @@ When adding an architecture, include: input contracts, quality/authorization gat
 - [Measured localization, tracking, control and passive dynamics diagnostics](projects/robotics/diagnostics.svg)
 - [Synthetic map, blocked route/replan and pose graph](projects/robotics/navigation-example.svg)
 - [ROS 2 and deployment](projects/robotics/ros2-and-deployment.md); [industrial safety and operations](projects/robotics/industrial-safety-and-operations.md)
+
+## Volume 10 — industrial data products
+
+- [Approved read-only OT sources → contracts → versioned gold → governed training, serving and decision](projects/data_engineering/architecture.svg)
+- [Event time, availability and watermark boundary](projects/data_engineering/temporal-semantics.svg)
+- [Measured synthetic data-quality, leakage and file-layout diagnostics](projects/data_engineering/diagnostics.svg)
+- [Deployment and operations](projects/data_engineering/systems-design.md), [assurance](projects/data_engineering/operations.md)

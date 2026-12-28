@@ -2,6 +2,12 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
+## 2026-12-28 UTC — Volume 10 enterprise data engineering
+- Added 14 independently executed Python labs and an actual local Scala Spark script: JSON Schema/Avro, dual-clock features, Parquet/DuckDB and SCD2/operations SQL, CDC, event-time stream with transactional offset and state, edge spool, Parquet layout, Delta Lake/Iceberg, Spark batch/stream restarts and Flink event-time SQL, data quality, publication and backup/replay.
+- Added 41 new tests (164 total passing), raw measured evidence, architecture/temporal and benchmark SVGs, contracts, independent oracle and failure-injection tests.
+- Added business problem selection, data math, deployment, governance, standards-aware read-only OT boundary, security and operational incident playbooks. Kafka, Debezium, MQTT/OPC UA, managed cloud, actual feature-store deployment remain explicitly reference recipes, not field integration.
+- Preserved existing content, no active GitHub Actions.
+
 ## 2026-12-28 UTC — Volume 09 industrial robotics and autonomy
 - Added rigid frames, mobile/arm kinematics, wheel/IMU EKF, LiDAR/radar/camera tracking, known-pose mapping/scan matching and pose graph with corrupted loop, particle localization, footprint-aware A*/Dijkstra and independent route audits.
 - Executed controller and fleet comparisons, abstract fault-latched warehouse mission, actual headless passive MuJoCo and ROS2 Jazzy CDR/SQLite offline rosbag contract checks.

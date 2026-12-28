@@ -20,6 +20,8 @@ You do **not** need to know a model name before arriving here. Start by asking: 
 | High AI inference costs | Quantization, distillation, TensorRT, model routing |
 | Unreliable AI deployments | MLflow, monitoring, CI/CD, canary deployments |
 | Difficulty justifying AI investments | ROI, NPV, TCO, sensitivity analysis |
+| Decisions based on late, duplicate or inconsistent data | Data contracts, CDC, bitemporal joins, Kafka/Flink/Spark, reconciliation |
+| Unreliable or stale plant data products | Edge spool, per-asset SLO, Delta/Iceberg, lineage, versioned publication and recovery |
 
 These are candidate technologies, not a requirement to use all of them. Start with the simplest validated baseline, compare alternatives, and choose according to the decision, data, physical constraints, cost and measurable outcomes. CI/CD here refers to production-system engineering; this handbook itself uses local validation without active GitHub Actions workflows. Some topics remain planned; consult the [coverage matrix](COVERAGE_MATRIX.md) before assuming executable coverage.
 
@@ -79,3 +81,7 @@ See [timeline, model selection and implementation](projects/forecasting/README.m
 ## Volume 07 expanded decision optimization
 
 [Production mix/lot capacity](projects/optimization/production.py), [job-shop scheduling](projects/optimization/scheduling.py), [transportation](projects/optimization/transportation.py), [van routing](projects/optimization/routing.py), [supplier selection](projects/optimization/sourcing.py), [workforce](projects/optimization/workforce.py), [optional maintenance prioritization](projects/optimization/interventions.py), [stochastic/robust stock planning](projects/optimization/inventory.py), [inspection queue simulation](projects/optimization/queueing.py), [offline energy MPC](projects/optimization/mpc.py). Read the [selection guide](projects/optimization/README.md) and [decision-product system design](projects/optimization/systems-design.md) to choose the right method and understand cost/constraints. All are synthetic and independently validated only within the stated educational fixtures.
+
+## Volume 10 enterprise data problems
+
+Use the [decision-first data engineering index](projects/data_engineering/README.md#1-start-with-a-business-decision) for equipment telemetry, scrap, supplier history, inventory, warranty, OEE, data isolation and reliability. [Operational assurance and incident playbook](projects/data_engineering/operations.md) distinguishes data correctness from business predictions and certified control.
