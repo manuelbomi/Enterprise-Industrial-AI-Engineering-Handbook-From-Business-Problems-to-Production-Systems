@@ -1,0 +1,17 @@
+# Local ONNX Runtime backend, synthetic model only.
+name: "hydraulic_risk"
+backend: "onnxruntime"
+max_batch_size: 64
+input [{ name: "telemetry" data_type: TYPE_FP32 dims: [4] }]
+output [{ name: "failure_probability" data_type: TYPE_FP32 dims: [1] }]
+instance_group [{ kind: KIND_CPU count: 1 }]
+dynamic_batching {
+  preferred_batch_size: [8, 32]
+  max_queue_delay_microseconds: 1000
+  default_queue_policy {
+    max_queue_size: 64
+    default_timeout_microseconds: 10000
+    timeout_action: REJECT
+  }
+}
+version_policy { specific { versions: [1] } }

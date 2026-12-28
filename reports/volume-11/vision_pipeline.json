@@ -1,0 +1,9 @@
+{
+  "frames": 100,
+  "cv2": "5.1.0",
+  "precision": 1.0,
+  "recall": 1.0,
+  "decode_p95_ms": 0.29864339999999995,
+  "score_p95_ms": 0.5517844,
+  "note": "Easy artificial defect; no real-camera accuracy claim."
+}

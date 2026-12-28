@@ -1,0 +1,15 @@
+# Optional Python 3.12 CPU deployment labs (separate venv).
+# Install approved PyTorch CPU wheel separately; see README.
+numpy
+scikit-learn
+onnx==1.24.0
+onnxruntime==1.32.0
+openvino==2026.5.1
+ai-edge-litert==2.5.0
+opencv-python-headless==5.1.0.95
+cryptography==50.0.0
+tritonclient[http]==2.76.0
+fastapi
+httpx
+uvicorn
+pytest

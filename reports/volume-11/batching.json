@@ -1,0 +1,19 @@
+{
+  "assumed_service_ms": "1 + 0.35 * batch_size",
+  "results": {
+    "1": {
+      "count": 100,
+      "completed": 37,
+      "overload": 16,
+      "expired": 47,
+      "completed_p95_ms": 11.700000000000014
+    },
+    "8": {
+      "count": 100,
+      "completed": 100,
+      "overload": 0,
+      "expired": 0,
+      "completed_p95_ms": 6.100000000000001
+    }
+  }
+}

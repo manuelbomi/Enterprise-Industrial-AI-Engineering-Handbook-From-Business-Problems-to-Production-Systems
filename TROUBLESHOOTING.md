@@ -49,3 +49,7 @@ For hardware-specific problems, check the deployed device's manufacturer documen
 ## Data engineering and data products
 
 [Volume 10 incident playbook](projects/data_engineering/operations.md#practical-incident-playbook): check scoped grain, producer identity, event vs availability, one-to-many join, per-asset completeness, source position, watermark/idle partitions, schema version, tombstones, checkpoint compatibility, resource skew and verified restore. Keep invalid/raw data access restricted, stop bad publication, retain approved fresh version or abstain. No real plant access or protective-control changes from labs.
+
+## Inference deployment troubleshooting
+
+[Volume 11 runbook](projects/deployment/operations.md#3-runbook--symptom-to-decision): CPU vs GPU, ONNX compatibility, raw INT8 resolution, CUDA OOM, camera dropout, cold starts, signed artifact rejection and offline expiry. Use matched target data; never weaken security or safety checks to recover inference.

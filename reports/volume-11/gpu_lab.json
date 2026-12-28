@@ -1,0 +1,20 @@
+{
+  "device": "cpu",
+  "hardware": "local CPU",
+  "torch": "2.16.0+cpu",
+  "batch": 32,
+  "width": 256,
+  "dtype": "float32",
+  "minimum_tensor_bytes": 327680,
+  "repeats": 100,
+  "timings": {
+    "resident": {
+      "p50_ms": 0.0194405,
+      "p95_ms": 0.047745099999999985
+    },
+    "host_to_device_and_back": {
+      "p50_ms": 0.020403499999999998,
+      "p95_ms": 0.06463074999999993
+    }
+  }
+}

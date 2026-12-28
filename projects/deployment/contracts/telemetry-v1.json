@@ -1,0 +1,20 @@
+{
+  "model_name": "hydraulic-risk-demo",
+  "feature_schema_id": "synthetic-hydraulic-v1",
+  "fixture_only": true,
+  "input": {
+    "name": "telemetry",
+    "dtype": "FP32",
+    "shape": ["batch", 4],
+    "max_batch": 64,
+    "features": [
+      {"name": "pressure_bar", "unit": "bar", "min": 0, "max": 350},
+      {"name": "temperature_c", "unit": "Celsius", "min": -40, "max": 150},
+      {"name": "vibration_mm_s", "unit": "mm/s", "min": 0, "max": 100},
+      {"name": "utilization_fraction", "unit": "fraction", "min": 0, "max": 1}
+    ]
+  },
+  "output": {"name": "failure_probability", "dtype": "FP32", "shape": ["batch", 1]},
+  "decision": "advisory only; abstain on missing, stale, expired or unauthorized input",
+  "physical_safety": "independent protective controls; fixture bounds are NOT equipment safety limits"
+}

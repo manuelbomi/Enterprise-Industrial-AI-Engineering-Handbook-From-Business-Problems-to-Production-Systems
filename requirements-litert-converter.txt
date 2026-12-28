@@ -1,0 +1,2 @@
+# Separate interpreter from LiteRT runtime; TensorFlow native dependencies.
+tensorflow-cpu==2.22.1

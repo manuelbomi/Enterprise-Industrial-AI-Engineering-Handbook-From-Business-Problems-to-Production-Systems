@@ -2,6 +2,12 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
+## 2026-12-28 UTC — Volume 11 cloud, edge and GPU deployment
+- Added actual Torch ONNX export, ONNX Runtime FP32 and dynamic/static INT8, OpenVINO CPU, TensorFlow conversion and LiteRT CPU float/raw and normalized INT8, matched same-row holdout/decision parity and local timings. Retained better logistic baseline and failed raw INT8 result.
+- Added CPU/GPU timing harness, synthetic camera ingestion, bounded queue simulation, signed artifact and generation-guarded activation, local scoped FastAPI advisory endpoint, Triton client construction and optional vendor/container/cluster/cloud recipes.
+- Added 34 passing targeted tests, three SVGs, measured results, mathematical foundations, security/OT separation, ROI and incident playbook. Full cross-volume rerun interrupted by blocked unexpected external analytics request; Volume 10 baseline previously passed 164. No GPU/server/container/cloud deployment or industrial safety certification.
+- Preserved earlier volumes and no active GitHub Actions.
+
 ## 2026-12-28 UTC — Volume 10 enterprise data engineering
 - Added 14 independently executed Python labs and an actual local Scala Spark script: JSON Schema/Avro, dual-clock features, Parquet/DuckDB and SCD2/operations SQL, CDC, event-time stream with transactional offset and state, edge spool, Parquet layout, Delta Lake/Iceberg, Spark batch/stream restarts and Flink event-time SQL, data quality, publication and backup/replay.
 - Added 41 new tests (164 total passing), raw measured evidence, architecture/temporal and benchmark SVGs, contracts, independent oracle and failure-injection tests.

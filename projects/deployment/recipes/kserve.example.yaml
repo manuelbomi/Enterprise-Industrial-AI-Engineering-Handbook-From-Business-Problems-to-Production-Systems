@@ -1,0 +1,23 @@
+# REFERENCE ONLY. Replace placeholder with approved immutable image and URI.
+# Confirm the installed KServe CRD, storage auth and supported runtime.
+# Do not apply against any live cluster from this handbook.
+apiVersion: serving.kserve.io/v1beta1
+kind: InferenceService
+metadata:
+  name: hydraulic-risk-example
+  namespace: ai-lab
+spec:
+  predictor:
+    serviceAccountName: approved-read-only-model-reader
+    model:
+      modelFormat:
+        name: onnx
+      protocolVersion: v2
+      storageUri: "s3://EXAMPLE-PRIVATE-APPROVED-MODEL-STORE/hydraulic-risk/version-1"
+      resources:
+        requests:
+          cpu: "1"
+          memory: "1Gi"
+        limits:
+          cpu: "2"
+          memory: "2Gi"
