@@ -1,0 +1,107 @@
+{
+  "synthetic": true,
+  "inputs": [
+    {
+      "id": "pump-A",
+      "probability": 0.8,
+      "loss_usd": 25000,
+      "prevention_effect": 0.6,
+      "cost_usd": 3000,
+      "crew_hours": 4,
+      "assumed_net_usd": 9000.0
+    },
+    {
+      "id": "pump-B",
+      "probability": 0.5,
+      "loss_usd": 60000,
+      "prevention_effect": 0.5,
+      "cost_usd": 4500,
+      "crew_hours": 6,
+      "assumed_net_usd": 10500.0
+    },
+    {
+      "id": "pump-C",
+      "probability": 0.3,
+      "loss_usd": 35000,
+      "prevention_effect": 0.75,
+      "cost_usd": 2000,
+      "crew_hours": 3,
+      "assumed_net_usd": 5875.0
+    },
+    {
+      "id": "pump-D",
+      "probability": 0.65,
+      "loss_usd": 12000,
+      "prevention_effect": 0.5,
+      "cost_usd": 1500,
+      "crew_hours": 3,
+      "assumed_net_usd": 2400.0
+    },
+    {
+      "id": "pump-E",
+      "probability": 0.18,
+      "loss_usd": 90000,
+      "prevention_effect": 0.4,
+      "cost_usd": 4000,
+      "crew_hours": 5,
+      "assumed_net_usd": 2480.0
+    }
+  ],
+  "probability_first": {
+    "selected": [
+      "pump-A",
+      "pump-C",
+      "pump-D"
+    ],
+    "spend_usd": 6500.0,
+    "crew_hours": 10.0,
+    "expected_net_usd": 17275.0
+  },
+  "optimized": {
+    "selected": [
+      "pump-A",
+      "pump-B"
+    ],
+    "spend_usd": 7500.0,
+    "crew_hours": 10.0,
+    "expected_net_usd": 19500.0,
+    "solver": {
+      "status": "optimal",
+      "objective_min": -19500.0,
+      "mip_gap": 0.0,
+      "solve_seconds": 0.012776553000094282
+    }
+  },
+  "fixed_plan_sensitivity": [
+    {
+      "effect_factor": 0.5,
+      "selected": [
+        "pump-A",
+        "pump-B"
+      ],
+      "spend_usd": 7500.0,
+      "crew_hours": 10.0,
+      "expected_net_usd": 6000.0
+    },
+    {
+      "effect_factor": 0.75,
+      "selected": [
+        "pump-A",
+        "pump-B"
+      ],
+      "spend_usd": 7500.0,
+      "crew_hours": 10.0,
+      "expected_net_usd": 12750.0
+    },
+    {
+      "effect_factor": 1.0,
+      "selected": [
+        "pump-A",
+        "pump-B"
+      ],
+      "spend_usd": 7500.0,
+      "crew_hours": 10.0,
+      "expected_net_usd": 19500.0
+    }
+  ]
+}

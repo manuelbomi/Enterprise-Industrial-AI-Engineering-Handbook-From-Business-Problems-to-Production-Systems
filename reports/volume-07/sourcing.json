@@ -1,0 +1,96 @@
+{
+  "synthetic": true,
+  "demand": 120,
+  "budget_usd": 2520,
+  "assumed_late_penalty_usd": 18,
+  "cost_only": {
+    "allocation": {
+      "low_cost": 53,
+      "regional": 67,
+      "backup": 0
+    },
+    "procurement_usd": 2321.0,
+    "expected_late_units": 24.72,
+    "expected_defective_units": 1.557,
+    "risk_adjusted_cost_usd": 2765.96,
+    "solver": {
+      "status": "optimal",
+      "objective_min": 2321.0,
+      "mip_gap": 0.0,
+      "solve_seconds": 0.01283969700000398
+    }
+  },
+  "risk_aware": {
+    "allocation": {
+      "low_cost": 48,
+      "regional": 72,
+      "backup": 0
+    },
+    "procurement_usd": 2336.0,
+    "expected_late_units": 23.52,
+    "expected_defective_units": 1.5119999999999998,
+    "risk_adjusted_cost_usd": 2759.36,
+    "solver": {
+      "status": "optimal",
+      "objective_min": 2759.36,
+      "mip_gap": 0.0,
+      "solve_seconds": 0.01026026100009858
+    }
+  },
+  "sensitivity": [
+    {
+      "risk_weight": 0.5,
+      "allocation": {
+        "low_cost": 53,
+        "regional": 67,
+        "backup": 0
+      },
+      "procurement_usd": 2321.0,
+      "expected_late_units": 24.72,
+      "expected_defective_units": 1.557,
+      "risk_adjusted_cost_usd": 2765.96,
+      "solver": {
+        "status": "optimal",
+        "objective_min": 2543.4799999999996,
+        "mip_gap": 0.0,
+        "solve_seconds": 0.008647569000004296
+      }
+    },
+    {
+      "risk_weight": 1.5,
+      "allocation": {
+        "low_cost": 24,
+        "regional": 72,
+        "backup": 24
+      },
+      "procurement_usd": 2520.0,
+      "expected_late_units": 16.56,
+      "expected_defective_units": 1.1999999999999997,
+      "risk_adjusted_cost_usd": 2818.08,
+      "solver": {
+        "status": "optimal",
+        "objective_min": 2967.12,
+        "mip_gap": 0.0,
+        "solve_seconds": 0.010786896000013257
+      }
+    },
+    {
+      "risk_weight": 3.0,
+      "allocation": {
+        "low_cost": 24,
+        "regional": 72,
+        "backup": 24
+      },
+      "procurement_usd": 2520.0,
+      "expected_late_units": 16.56,
+      "expected_defective_units": 1.1999999999999997,
+      "risk_adjusted_cost_usd": 2818.08,
+      "solver": {
+        "status": "optimal",
+        "objective_min": 3414.2400000000002,
+        "mip_gap": 0.0,
+        "solve_seconds": 0.008867537000014636
+      }
+    }
+  ]
+}

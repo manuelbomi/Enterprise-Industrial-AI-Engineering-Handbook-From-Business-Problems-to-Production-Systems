@@ -2,6 +2,12 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
+## 2026-12-28 UTC — Volume 07 operations research and optimization
+- Added first-principles LP/MILP, production lot economics and multi-objective constraints, shared independent model audit and enumeration, local SciPy/PuLP/Pyomo/opt-in Gurobi equivalence.
+- Tested CP-SAT schedules, OR-Tools vehicle routing with tiny exact oracle, transportation LP, sourcing, workforce and optional maintenance risk economics.
+- Integrated Volume 06 forecast samples into constrained stochastic/finite-scenario robust/CVaR inventory; measured fresh/actual holdouts. Added analytical queueing and paired SimPy simulation, offline energy buffer MPC.
+- Added two comprehensive guides, diagrams, reproducible evidence and 17 new tests (64 total passing). No GitHub Actions. Enterprise scale, multi-period/variable lead/real data and field validation remain open.
+
 ## 2026-12-28 UTC — Volume 06 forecasting and probabilistic analytics
 - Added five synthetic demand regimes, as-of contracts, rolling statistical and global XGBoost backtests, bottom-up points, probabilistic hurdle/block-bootstrap paths and inventory policy comparison.
 - Executed StatsForecast, Prophet, Darts, NeuralForecast N-HiTS, GluonTS DeepAR and PyTorch Forecasting TFT on CPU with same-row naïve comparisons; retained unfavorable neural outcomes.

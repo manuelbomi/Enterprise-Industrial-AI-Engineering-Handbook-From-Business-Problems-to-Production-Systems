@@ -1,0 +1,8 @@
+# Install root requirements.txt first. CPU-only optional Volume 07 libraries.
+# Tested on Python 3.12. Use a separate venv from neural forecasting.
+ortools==9.15.6755
+pulp==4.4.0
+pyomo==6.11.0
+highspy==1.16.1
+simpy==4.1.2
+# Optional gurobipy==14.0.0 (separate explicit install; authorized local license only).

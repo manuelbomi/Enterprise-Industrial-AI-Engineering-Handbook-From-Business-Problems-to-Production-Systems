@@ -69,3 +69,7 @@ Examples are generic, synthetic and not claims about any particular manufacturer
 ## Volume 06 expanded demand and planning examples
 
 See [timeline, model selection and implementation](projects/forecasting/README.md) for intermittent aftermarket parts, seasonal equipment, warranty count demand, energy contracting, capacity staffing, inventory risk, lifecycle obsolescence and portfolio reconciliation. Use forecast paths to evaluate inventory scenarios; use [Volume 07](chapters/07-optimization/README.md) when hard budget, capacity, lot-size or service constraints govern decisions.
+
+## Volume 07 expanded decision optimization
+
+[Production mix/lot capacity](projects/optimization/production.py), [job-shop scheduling](projects/optimization/scheduling.py), [transportation](projects/optimization/transportation.py), [van routing](projects/optimization/routing.py), [supplier selection](projects/optimization/sourcing.py), [workforce](projects/optimization/workforce.py), [optional maintenance prioritization](projects/optimization/interventions.py), [stochastic/robust stock planning](projects/optimization/inventory.py), [inspection queue simulation](projects/optimization/queueing.py), [offline energy MPC](projects/optimization/mpc.py). Read the [selection guide](projects/optimization/README.md) and [decision-product system design](projects/optimization/systems-design.md) to choose the right method and understand cost/constraints. All are synthetic and independently validated only within the stated educational fixtures.

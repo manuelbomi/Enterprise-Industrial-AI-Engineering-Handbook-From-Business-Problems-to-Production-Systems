@@ -84,6 +84,7 @@ Explore the [16 disciplines and technology categories](DISCIPLINE_INDEX.md), fro
 - [Volume 04: deep learning and sequences](projects/sequence_models/README.md) — PyTorch and Keras comparisons against ML, healthy-only AE and anomaly thresholds.
 - [Volume 05: industrial computer vision](projects/industrial_vision/README.md) — calibrated geometry, U-Net, TorchVision, healthy-only anomaly concepts and data adapters.
 - [Volume 06: forecasting and probabilistic analytics](projects/forecasting/README.md) — ETS/SARIMA/Croston/SBA/TSB, XGBoost, actual DeepAR/N-HiTS/TFT and forecasting libraries, uncertainty paths and inventory decisions.
+- [Volume 07: operations research and optimization](projects/optimization/README.md) — LP/MILP, CP-SAT, supplier/workforce/maintenance, transport/routing, forecast-driven stochastic/robust/CVaR stock allocation, SimPy, queueing, MPC and deployment playbook.
 - [Volumes 03–05 measured evidence](reports/volume-03-05-validation.md) — actual CPU results and explicit untested integrations.
 - [Local verification and observed comparison report](reports/volume-01-02-validation.md) — reproducible commands, real synthetic-run metrics and outstanding limitations.
 

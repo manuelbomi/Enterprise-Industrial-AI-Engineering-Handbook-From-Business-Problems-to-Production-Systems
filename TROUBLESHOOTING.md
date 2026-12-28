@@ -33,3 +33,7 @@ For hardware-specific problems, check the deployed device's manufacturer documen
 ## Forecasting
 
 [Volume 06 troubleshooting](projects/forecasting/README.md#9-troubleshooting-and-worked-practice): future-target leakage, zero denominators, SARIMA nonconvergence, column/plan availability, quantile crossing, reconciliation, stockout censoring, and service/cost disagreement. Use version-separated CPU environments; do not silently substitute a different framework.
+
+## Optimization
+
+[Volume 07 failure/recovery and exercises](projects/optimization/systems-design.md#5-failure-modes-and-how-to-recover): infeasible/unbounded models, deadline and gap, bad capacity/units, integer rounding and row audits, schedule overlaps, scenario error, queue variability, stale inputs and idempotent ERP review. Never remove a hard constraint, silently substitute a solver or issue a physical action to make an optimization run appear successful.

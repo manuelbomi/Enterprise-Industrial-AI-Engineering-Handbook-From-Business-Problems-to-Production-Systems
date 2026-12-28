@@ -17,7 +17,10 @@ Read statuses literally: **executed** means someone ran the example; **documente
 | OpenCV, TorchVision, U-Net | [Volume 05](projects/industrial_vision/README.md) | Synthetic camera calibration, classical CV, MobileNet, masks and box matching executed | Real parts, optics calibration, pretrained and runtime models |
 | Croston/SBA/TSB, SES, Holt-Winters, SARIMA, global XGBoost | [Volume 06](projects/forecasting/README.md) | Executed rolling validation and test, segment choice, fallback accounting, bottom-up points | Real ERP, cold-start and demand censoring |
 | Forecast uncertainty and inventory | [Volume 06 paths and policy](projects/forecasting/README.md#6-uncertainty-and-lead-time-demand) | Executed joint-path quantiles, CRPS, coverage, pinball, validation-selected policy and conservation tests | Calibration, variable lead, multi-echelon, capital/capacity constraints |
-| MILP | `labs/optimization.py` | Existing unit checks | Inventory optimization and CP-SAT |
+| LP/MILP, SciPy/HiGHS, PuLP, Pyomo, optional local Gurobi | [Volume 07 production](projects/optimization/README.md#3-product-mix-lp-milp-duals-and-multi-objective-optimization) | Executed LP relaxation, exact integer, enumeration, solver equivalence and epsilon constraints | Representative-scale solver, IIS workflow, real capacity/cost data |
+| CP-SAT, transport/routing, sourcing, workforce, interventions | [Volume 07](projects/optimization/README.md) | Executed hard-constraint checks, baseline and solver/heuristic comparisons | Flexible/job changes, real logistics, labor and supplier constraints, causal validation |
+| Stochastic / finite-scenario robust / CVaR inventory | [Volume 07 inventory](projects/optimization/inventory.py) | Executed common first-stage plans, Volume 06 paths, fresh scenario/actual holdouts, cost and feasibility audits | Correlated scenarios, sequential constrained purchases, variable lead and multi-echelon, representative ERP |
+| Queueing, SimPy and MPC | [Volume 07](projects/optimization/README.md) | Analytical M/M/c, 16 paired replications, offline energy buffer toy receding horizon | Real distributions, control plant/safety integration and field validation |
 | YOLO, RT-DETR, MMDetection | [Vision framework recipes](projects/industrial_vision/framework-recipes.md) | Synthetic YOLO/COCO data export executed; framework training reference | Actual loader, training, mAP, export/inference integration |
 | PatchCore, EfficientAD, Anomalib | [Vision anomaly concepts](projects/industrial_vision/anomaly.py), [recipes](projects/industrial_vision/framework-recipes.md) | Small normal patch-memory and teacher/student analogues executed, not full architectures | Actual Anomalib models, real normal/defect benchmark, hardware |
 | DeepAR, N-HiTS, TFT, Darts, StatsForecast, Prophet | [Actual optional framework benchmark](projects/forecasting/library_benchmarks.py) | Six commands executed CPU, same-row baseline, small neural budgets, TFT unknown-target invariant | Larger panel, inner tuning, probabilistic hierarchy and real deployment |
@@ -34,3 +37,5 @@ See [Volumes 01–02 validation](reports/volume-01-02-validation.md) for actual 
 See [Volumes 03–05 validation](reports/volume-03-05-validation.md) for executed comparisons and limitations.
 
 See [Volume 06 validation](reports/volume-06-validation.md) for local results, uncertainty and inventory limitations.
+
+See [Volume 07 validation](reports/volume-07-validation.md) for actual local execution, exact vs heuristic status, risk/queue metrics and limitations.

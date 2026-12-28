@@ -8,7 +8,7 @@ The original conversation is represented by the six problem families, 13 chapter
 | Statistics, FFT, hydraulic physics | Local synthetic execution; advanced statistical examples in [Volume 01B](../chapters/01-statistics/advanced-labs.md) |
 | Croston, SBA, TSB, ETS/SARIMA, global XGB and uncertainty | Rolling execution and inventory simulation; [Volume 06 evidence](../reports/volume-06-validation.md) |
 | DeepAR, N-HiTS, TFT, Darts, Prophet, StatsForecast | Actual CPU experiments on synthetic panel; no real ERP/production integration |
-| MILP, expected value | Local execution and unit checks |
+| LP/MILP, CP-SAT, sourcing, transport/routing, workforce, maintenance, stochastic/robust/CVaR, SimPy and toy MPC | Actual local experiments and independent audits; [Volume 07 evidence](../reports/volume-07-validation.md). No real ERP/MES or controls |
 | LSTM, GRU, 1D CNN, TCN, dense/sequence AE | Local synthetic model comparisons, separate PyTorch/Keras; [evidence](../reports/volume-03-05-validation.md) |
 | OpenCV, TorchVision and U-Net | Local synthetic calibration, classification, shape/mask and box comparison |
 | Specialist vision, robotics, cloud and serving frameworks | Optional recipes; synthetic YOLO/COCO export executed, full specialist runtimes not integration-tested |

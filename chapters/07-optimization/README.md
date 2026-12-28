@@ -2,6 +2,10 @@
 
 Predict what may happen; optimize what to do.
 
+## Full learning volume
+
+Read [Volume 07: Operations research and mathematical optimization](../../projects/optimization/README.md) for first-principles math, runnable production/schedule/transport/workforce/supplier/maintenance/inventory/queueing/MPC examples, actual SciPy/HiGHS, PuLP, Pyomo, OR-Tools, SimPy and optional local Gurobi, figures and measured comparisons. Continue with [enterprise system design and worked exercises](../../projects/optimization/systems-design.md) and [execution evidence](../../reports/volume-07-validation.md).
+
 ## What you will learn
 
 MILP, LP, CP-SAT, Gurobi, OR-Tools, SciPy HiGHS, stochastic optimization, simulation, MPC.
