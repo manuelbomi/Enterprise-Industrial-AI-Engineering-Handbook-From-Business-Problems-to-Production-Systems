@@ -10,7 +10,7 @@ This is an independent, industry-neutral learning repository. All datasets are s
 
 **[OPEN THE FULL EXPANDED HANDBOOK — VOLUMES 01–15, FULL CODE AND VALIDATION](EXPANDED_VOLUMES.md)**
 
-**Important:** The `chapters/` directory contains the original short introductions, not the whole work. Most full expansions are located in `projects/`. The index above provides direct links to all expanded guides, examples, math, diagrams and evidence. Volume 12 remains incomplete; Volumes 13–15 are still introductory/planned.
+**Important:** The `chapters/` directory contains the original short introductions, not the whole work. Most full expansions are located in `projects/`. The index above provides direct links to all expanded guides, examples, math, diagrams and evidence. Volumes 01–12 contain expanded learning labs; Volumes 13–15 are still introductory/planned. Optional framework recipes are distinguished from executed examples.
 
 ## Start here
 

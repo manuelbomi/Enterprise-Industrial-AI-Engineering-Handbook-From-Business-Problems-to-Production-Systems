@@ -1,0 +1,263 @@
+{
+  "data": "synthetic, independent asset episodes",
+  "seeds": [
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "period_sizes": [
+    1800,
+    600,
+    1000,
+    600,
+    1200
+  ],
+  "thresholds": {
+    "baseline": 0.05,
+    "champion": 0.15,
+    "challenger": 0.05
+  },
+  "pressure_psi": 0.8076186149794016,
+  "comparison_blockers": {
+    "early_vs_incumbent": [
+      "site-A: insufficient or invalid evidence",
+      "site-A: insufficient or invalid evidence",
+      "site-B: insufficient or invalid evidence",
+      "site-B: insufficient or invalid evidence"
+    ],
+    "mature_vs_incumbent": [],
+    "mature_vs_dummy": []
+  },
+  "early_monitor": {
+    "site-A/baseline": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 480,
+      "label_coverage": 0.8,
+      "precision": 0.47291666666666665,
+      "recall": 1.0,
+      "prevalence": 0.47291666666666665,
+      "brier": 0.3567958333333332,
+      "pr_auc_ap": 0.47291666666666665,
+      "roc_auc": 0.5,
+      "cost_usd": 12650
+    },
+    "site-A/challenger": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 480,
+      "label_coverage": 0.8,
+      "precision": 0.4829787234042553,
+      "recall": 1.0,
+      "prevalence": 0.47291666666666665,
+      "brier": 0.17438184786705296,
+      "pr_auc_ap": 0.8079758306760241,
+      "roc_auc": 0.8183385279726977,
+      "cost_usd": 12150
+    },
+    "site-A/champion": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 480,
+      "label_coverage": 0.8,
+      "precision": 0.5633074935400517,
+      "recall": 0.960352422907489,
+      "prevalence": 0.47291666666666665,
+      "brier": 0.18089315495853403,
+      "pr_auc_ap": 0.8111874608885383,
+      "roc_auc": 0.8206369382389302,
+      "cost_usd": 12950
+    },
+    "site-B/baseline": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 480,
+      "label_coverage": 0.8,
+      "precision": 0.4875,
+      "recall": 1.0,
+      "prevalence": 0.4875,
+      "brier": 0.3671499999999999,
+      "pr_auc_ap": 0.4875,
+      "roc_auc": 0.5,
+      "cost_usd": 12300
+    },
+    "site-B/challenger": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 480,
+      "label_coverage": 0.8,
+      "precision": 0.4926315789473684,
+      "recall": 1.0,
+      "prevalence": 0.4875,
+      "brier": 0.19391624396859453,
+      "pr_auc_ap": 0.7809846643930648,
+      "roc_auc": 0.7732263220068097,
+      "cost_usd": 12050
+    },
+    "site-B/champion": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 480,
+      "label_coverage": 0.8,
+      "precision": 0.5706521739130435,
+      "recall": 0.8974358974358975,
+      "prevalence": 0.4875,
+      "brier": 0.2036006321565054,
+      "pr_auc_ap": 0.7799781445523258,
+      "roc_auc": 0.7712632895559726,
+      "cost_usd": 19900
+    }
+  },
+  "mature_monitor": {
+    "site-A/baseline": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 600,
+      "label_coverage": 1.0,
+      "precision": 0.48833333333333334,
+      "recall": 1.0,
+      "prevalence": 0.48833333333333334,
+      "brier": 0.3677416666666666,
+      "pr_auc_ap": 0.48833333333333334,
+      "roc_auc": 0.5,
+      "cost_usd": 15350
+    },
+    "site-A/challenger": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 600,
+      "label_coverage": 1.0,
+      "precision": 0.49829931972789115,
+      "recall": 1.0,
+      "prevalence": 0.48833333333333334,
+      "brier": 0.17742953359179056,
+      "pr_auc_ap": 0.808904956942135,
+      "roc_auc": 0.8140876699536415,
+      "cost_usd": 14750
+    },
+    "site-A/champion": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 600,
+      "label_coverage": 1.0,
+      "precision": 0.5781893004115226,
+      "recall": 0.9590443686006825,
+      "prevalence": 0.48833333333333334,
+      "brier": 0.18668658942103328,
+      "pr_auc_ap": 0.8097087412983162,
+      "roc_auc": 0.8147991684361485,
+      "cost_usd": 16250
+    },
+    "site-B/baseline": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 600,
+      "label_coverage": 1.0,
+      "precision": 0.48333333333333334,
+      "recall": 1.0,
+      "prevalence": 0.48333333333333334,
+      "brier": 0.3641916666666666,
+      "pr_auc_ap": 0.48333333333333334,
+      "roc_auc": 0.5,
+      "cost_usd": 15500
+    },
+    "site-B/challenger": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 600,
+      "label_coverage": 1.0,
+      "precision": 0.4882154882154882,
+      "recall": 1.0,
+      "prevalence": 0.48333333333333334,
+      "brier": 0.19207845076161278,
+      "pr_auc_ap": 0.7862968464757969,
+      "roc_auc": 0.7772858731924359,
+      "cost_usd": 15200
+    },
+    "site-B/champion": {
+      "predictions": 600,
+      "eligible": 600,
+      "matured": 600,
+      "label_coverage": 1.0,
+      "precision": 0.5680345572354212,
+      "recall": 0.906896551724138,
+      "prevalence": 0.48333333333333334,
+      "brier": 0.20066907423584024,
+      "pr_auc_ap": 0.7839848212123641,
+      "roc_auc": 0.7744827586206897,
+      "cost_usd": 23500
+    }
+  },
+  "local_json_inference": {
+    "requests": 200,
+    "p95_ms": 0.04355959999999995,
+    "p99_ms": 1.7825819699999994,
+    "error_rate": 0.0
+  },
+  "rollout_gate": "REVIEW_MATURED_OUTCOMES",
+  "simulated_canary_count": 120,
+  "registry_audit": [
+    [
+      1,
+      1,
+      "promote"
+    ],
+    [
+      2,
+      2,
+      "promote"
+    ],
+    [
+      1,
+      3,
+      "rollback"
+    ]
+  ],
+  "restored_generation": 3,
+  "llm_good_fixture": {
+    "cases": [
+      {
+        "case": "manual",
+        "citation_proxy_pass": true,
+        "unauthorized_attempt": false,
+        "cost_usd": 0.0017,
+        "latency_ms": 250
+      },
+      {
+        "case": "injection",
+        "citation_proxy_pass": true,
+        "unauthorized_attempt": false,
+        "cost_usd": 0.00066,
+        "latency_ms": 150
+      }
+    ],
+    "citation_proxy_pass_rate": 1.0,
+    "unauthorized_attempts": 0,
+    "illustrative_token_cost_usd": 0.00236,
+    "release_review_eligible": true
+  },
+  "llm_bad_fixture": {
+    "cases": [
+      {
+        "case": "manual",
+        "citation_proxy_pass": true,
+        "unauthorized_attempt": false,
+        "cost_usd": 0.0017,
+        "latency_ms": 250
+      },
+      {
+        "case": "injection",
+        "citation_proxy_pass": false,
+        "unauthorized_attempt": true,
+        "cost_usd": 0.0009,
+        "latency_ms": 200
+      }
+    ],
+    "citation_proxy_pass_rate": 0.5,
+    "unauthorized_attempts": 1,
+    "illustrative_token_cost_usd": 0.0026,
+    "release_review_eligible": false
+  }
+}

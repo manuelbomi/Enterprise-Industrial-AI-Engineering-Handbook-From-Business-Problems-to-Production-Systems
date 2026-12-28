@@ -18,7 +18,7 @@ You do **not** need to know a model name before arriving here. Start by asking: 
 | Low customer conversion | Logistic regression, uplift modeling, propensity scoring |
 | Difficulty accessing enterprise knowledge | RAG, knowledge graphs, LLMs |
 | High AI inference costs | Quantization, distillation, TensorRT, model routing |
-| Unreliable AI deployments | MLflow, monitoring, CI/CD, canary deployments |
+| Unreliable AI deployments | MLflow, monitoring, CI/CD, canary deployments — [Volume 12](projects/mlops/README.md) |
 | Difficulty justifying AI investments | ROI, NPV, TCO, sensitivity analysis |
 | Decisions based on late, duplicate or inconsistent data | Data contracts, CDC, bitemporal joins, Kafka/Flink/Spark, reconciliation |
 | Unreliable or stale plant data products | Edge spool, per-asset SLO, Delta/Iceberg, lineage, versioned publication and recovery |

@@ -110,3 +110,5 @@ These are learning targets, not claims that all topics have executable implement
 **Data engineering deep dive:** [Volume 10](projects/data_engineering/README.md) includes actual local Arrow/DuckDB/Delta/Iceberg, Spark/Scala and Flink, simulated durable edge/stream/CDC, point-in-time features and governed publication/recovery with scoped quality and OT boundaries.
 
 **Deployment deep dive:** [Volume 11](projects/deployment/README.md) explains inference vs training, hardware/runtime selection, same-row FP32/INT8 comparisons, latency and goodput, GPU transfer timing, camera ingestion, scoped advisory serving, signed releases, cloud/edge and industrial acceptance.
+
+[Expanded MLOps, DevSecOps and LLMOps](projects/mlops/README.md): tested local lifecycle, governance and optional framework recipes.

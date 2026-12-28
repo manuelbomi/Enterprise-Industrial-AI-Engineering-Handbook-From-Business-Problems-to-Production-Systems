@@ -141,3 +141,5 @@ Add links to in-depth chapter sections when the corresponding content becomes ma
 - **Golden case:** approved known input and expected output for artifact/contract smoke test, not full validation.
 - **Device-resident timing:** measurement excluding host/device transfer; distinct from end-to-end latency.
 - **Readiness / liveness:** whether an instance can serve valid traffic / whether it is running and responsive. Neither is a safety qualification.
+
+**Label maturity:** outcome horizon and actual label availability have both elapsed. **Generation:** monotonic release-pointer revision preventing stale approvals. **Error-budget burn:** observed error ratio divided by allowed error ratio. **LLMOps:** versioning and operating model, prompt, retrieval, tools and evaluation together. See [Volume 12](projects/mlops/README.md).

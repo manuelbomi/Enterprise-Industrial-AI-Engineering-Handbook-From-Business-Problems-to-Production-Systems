@@ -15,7 +15,7 @@
 | 09 | **[Robotics and autonomous systems](projects/robotics/README.md)** | [Local evidence](reports/volume-09-validation.md) | Expanded |
 | 10 | **[Enterprise data engineering](projects/data_engineering/README.md)** | [Local evidence](reports/volume-10-validation.md) | Expanded |
 | 11 | **[Cloud, edge and GPU deployment](projects/deployment/README.md)** | [Local evidence](reports/volume-11-validation.md) | Expanded |
-| 12 | **[Production MLOps and DevSecOps](projects/mlops/README.md)** | Not yet independently validated | Foundation only — incomplete |
+| 12 | **[Production MLOps and DevSecOps](projects/mlops/README.md)** | [Local evidence](reports/volume-12-validation.md) | Expanded (optional vendor recipes unexecuted) |
 | 13 | **[Principal engineering and leadership](chapters/13-business-leadership/README.md)** | Not yet independently validated | Introductory |
 | 14 | **[Seven industrial capstones](ROADMAP.md#seven-capstones-definition-and-boundary)** | Not yet independently validated | Planned |
 | 15 | **[Architecture and troubleshooting](TROUBLESHOOTING.md)** | Not yet independently validated | Planned |
@@ -30,6 +30,6 @@
 
 ## What is still incomplete
 
-Volume 12 currently contains only an offline MLOps foundation lab and overview, **not** the full MLflow/monitoring/deployment/governance implementation previously described. Volumes 13–15 have not had the same expansion. Some optional frameworks in prior volumes are recipes rather than executed implementations. See [coverage](COVERAGE_MATRIX.md).
+Volumes 01–12 include expanded local learning labs and measured evidence. Volume 12 includes executed delayed-label, signed registry, rollback/recovery and LLMOps fixture labs; MLflow, observability and cluster integrations remain optional reference recipes. Volumes 13–15 have not had the same expansion. Some optional frameworks are recipes rather than executed implementations. See [coverage](COVERAGE_MATRIX.md).
 
 **Cost policy:** This educational repository has no active GitHub Actions workflows. CI/CD is discussed as an engineering topic but runs are not enabled here. [Inactive teaching example](docs/ci-examples/README.md).

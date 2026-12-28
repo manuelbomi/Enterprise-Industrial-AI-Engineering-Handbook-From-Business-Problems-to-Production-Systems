@@ -74,3 +74,5 @@ When adding an architecture, include: input contracts, quality/authorization gat
 - [Latency path](projects/deployment/latency-path.svg): illustrative stage budgets, queue and fail disposition.
 - [Actual quantization comparison](projects/deployment/quantization-results.svg): decision flips and model bytes, not field performance.
 - [Systems design](projects/deployment/systems-design.md) and [operations](projects/deployment/operations.md).
+
+- [Volume 12 lifecycle architecture](projects/mlops/architecture.svg) and [progressive release/fallback](projects/mlops/release.svg): data, trust, serving and human decision planes.

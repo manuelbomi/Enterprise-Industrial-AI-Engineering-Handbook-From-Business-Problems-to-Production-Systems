@@ -50,3 +50,5 @@ This handbook uses local validation only; no active GitHub Actions. See [observe
 [Volume 10 observed data engineering](reports/volume-10-validation.md): dual event/availability cutoff oracle, contract disposition and lineage, replay/tombstones, real local Parquet predicate/pruning comparisons, Spark/Flink, Delta/Iceberg, edge ACK and backup/restore. Candidate compressed metadata bytes are not actual I/O or billed bytes; distinguish local recovery drill from site RPO/RTO.
 
 [Volume 11 locally observed deployment](reports/volume-11-validation.md): matched CPU PyTorch/ONNX/ORT/OpenVINO/LiteRT holdout, raw vs normalized INT8, bytes, parity and decision flips, warm batch timings, actual CPU matrix/camera lab, hypothetical queue simulation and signed ASGI checks. No GPU or field performance claim.
+
+[Volume 12 locally observed lifecycle](reports/volume-12-validation.md): synthetic matched holdout, lagged label completeness, cost, local JSON inference timing, signed release recovery and fixture-based LLM checks. Not a field ROI/SLO or LLM benchmark.

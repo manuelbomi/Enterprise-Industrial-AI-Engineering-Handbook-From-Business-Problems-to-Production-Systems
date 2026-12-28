@@ -2,6 +2,11 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
+## 2026-12-28 UTC — Volume 12 MLOps, DevSecOps and LLMOps
+- Added commented CPU-first labs for fixed-bin drift, delayed outcomes, paired baseline/champion/challenger comparison, independent release signing/approval, persistent generation/rollback/revocation/backup, stable cohorts, operational guards and deterministic LLMOps evaluation.
+- Added local measured evidence, mathematical foundations, two SVG diagrams, business economics, systems design, standards-informed governance, troubleshooting and optional unexecuted framework recipes.
+- Updated chapter and expanded-volume navigation; kept the original foundation and inactive GitHub Actions policy.
+
 ## 2026-12-28 UTC — Volume 11 cloud, edge and GPU deployment
 - Added actual Torch ONNX export, ONNX Runtime FP32 and dynamic/static INT8, OpenVINO CPU, TensorFlow conversion and LiteRT CPU float/raw and normalized INT8, matched same-row holdout/decision parity and local timings. Retained better logistic baseline and failed raw INT8 result.
 - Added CPU/GPU timing harness, synthetic camera ingestion, bounded queue simulation, signed artifact and generation-guarded activation, local scoped FastAPI advisory endpoint, Triton client construction and optional vendor/container/cluster/cloud recipes.
