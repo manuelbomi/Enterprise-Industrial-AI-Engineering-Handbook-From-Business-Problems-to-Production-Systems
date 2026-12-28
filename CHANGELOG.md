@@ -2,6 +2,12 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
+## 2026-12-28 UTC — Volume 06 forecasting and probabilistic analytics
+- Added five synthetic demand regimes, as-of contracts, rolling statistical and global XGBoost backtests, bottom-up points, probabilistic hurdle/block-bootstrap paths and inventory policy comparison.
+- Executed StatsForecast, Prophet, Darts, NeuralForecast N-HiTS, GluonTS DeepAR and PyTorch Forecasting TFT on CPU with same-row naïve comparisons; retained unfavorable neural outcomes.
+- Added commented code, forecast architecture and regenerable diagnostics, separate optional dependencies, business examples, exercises, deployment and measured JSON evidence.
+- 47 local passing tests; no GitHub Actions. Real ERP, field calibration, variable lead times and constrained optimization remain open.
+
 ## 2026-12-27 — Volumes 03–05 engineering learning labs
 - Added causal signal processing, order tracking, wavelets, hydraulic physics, Kalman and event-time window simulation.
 - Added purged fleet model benchmark in PyTorch and TensorFlow/Keras plus healthy-only anomaly comparisons.

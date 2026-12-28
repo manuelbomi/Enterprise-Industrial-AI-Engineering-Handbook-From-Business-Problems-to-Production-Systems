@@ -48,3 +48,16 @@ Add links to in-depth chapter sections when the corresponding content becomes ma
 - **Dice / IoU:** mask overlap metrics; IoU is intersection divided by union.
 - **NMS:** non-max suppression for overlapping detection candidates.
 - **RLE:** run-length encoding, compact representation of a binary mask.
+
+## Forecasting additions
+
+- **Origin / vintage:** issue time and preserved as-of forecast or covariate version.
+- **ADI / CV²:** periods per positive demand and squared variation in positive sizes; descriptive segmentation.
+- **WAPE / MASE:** weighted absolute percentage error and mean absolute scaled error; undefined on zero denominators.
+- **Pinball / CRPS:** proper scoring rules for quantile/distribution forecasts.
+- **Joint demand trajectory:** one possible sequence of actual demand; useful when summing across lead time.
+- **Fill rate:** fraction of demanded units served (not fraction of cycles without stockout).
+- **Inventory position:** on-hand plus pipeline minus backlog if present.
+- **Censoring:** observed sales constrained by stock availability, not true latent demand.
+
+[Worked examples](projects/forecasting/README.md).

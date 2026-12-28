@@ -1,0 +1,855 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "panel_rows": 1440,
+  "sku_count": 15,
+  "horizon": 6,
+  "validation_origins": [
+    48,
+    54,
+    60,
+    66
+  ],
+  "test_origins": [
+    72,
+    78,
+    84,
+    90
+  ],
+  "pretest_profiles": {
+    "declining-01": {
+      "zero_fraction": 0.75,
+      "ADI": 4.0,
+      "CV2": 0.07730935740067252
+    },
+    "declining-02": {
+      "zero_fraction": 0.7916666666666666,
+      "ADI": 4.8,
+      "CV2": 0.09185186679713901
+    },
+    "declining-03": {
+      "zero_fraction": 0.8472222222222222,
+      "ADI": 6.545454545454546,
+      "CV2": 0.12859662383471904
+    },
+    "dense-01": {
+      "zero_fraction": 0.0,
+      "ADI": 1.0,
+      "CV2": 0.04394636693969603
+    },
+    "dense-02": {
+      "zero_fraction": 0.0,
+      "ADI": 1.0,
+      "CV2": 0.07793257677516985
+    },
+    "dense-03": {
+      "zero_fraction": 0.0,
+      "ADI": 1.0,
+      "CV2": 0.044417178162338006
+    },
+    "intermittent-01": {
+      "zero_fraction": 0.7222222222222222,
+      "ADI": 3.6,
+      "CV2": 0.12071730572969822
+    },
+    "intermittent-02": {
+      "zero_fraction": 0.7222222222222222,
+      "ADI": 3.6,
+      "CV2": 0.1674969316294852
+    },
+    "intermittent-03": {
+      "zero_fraction": 0.625,
+      "ADI": 2.6666666666666665,
+      "CV2": 0.13580879761637774
+    },
+    "lumpy-01": {
+      "zero_fraction": 0.5833333333333334,
+      "ADI": 2.4,
+      "CV2": 0.4199060493548587
+    },
+    "lumpy-02": {
+      "zero_fraction": 0.6527777777777778,
+      "ADI": 2.88,
+      "CV2": 0.6689258104797581
+    },
+    "lumpy-03": {
+      "zero_fraction": 0.75,
+      "ADI": 4.0,
+      "CV2": 0.5425278854682157
+    },
+    "seasonal-01": {
+      "zero_fraction": 0.0,
+      "ADI": 1.0,
+      "CV2": 0.1318338348460458
+    },
+    "seasonal-02": {
+      "zero_fraction": 0.0,
+      "ADI": 1.0,
+      "CV2": 0.11350509468408822
+    },
+    "seasonal-03": {
+      "zero_fraction": 0.0,
+      "ADI": 1.0,
+      "CV2": 0.1295838027179208
+    }
+  },
+  "validation_by_segment": {
+    "declining": {
+      "Croston": {
+        "n": 72,
+        "MAE": 1.9269173849787995,
+        "RMSE": 2.401977661835193,
+        "WAPE": 2.7747610343694715,
+        "bias_units": 0.8443289661417617,
+        "MASE": 0.7361958835011604,
+        "MASE_defined_n": 72,
+        "actual_units": 50.0,
+        "fallback_rows": 0
+      },
+      "SBA": {
+        "n": 72,
+        "MAE": 1.8036700909253638,
+        "RMSE": 2.346858357441576,
+        "WAPE": 2.5972849309325237,
+        "bias_units": 0.6904516250831412,
+        "MASE": 0.6899130200433338,
+        "MASE_defined_n": 72,
+        "actual_units": 50.0,
+        "fallback_rows": 0
+      },
+      "TSB": {
+        "n": 72,
+        "MAE": 1.3133641154632523,
+        "RMSE": 2.285646384768984,
+        "WAPE": 1.891244326267083,
+        "bias_units": 0.07984295904486843,
+        "MASE": 0.5038655703030096,
+        "MASE_defined_n": 72,
+        "actual_units": 50.0,
+        "fallback_rows": 0
+      },
+      "mean": {
+        "n": 72,
+        "MAE": 2.037366722783389,
+        "RMSE": 2.469433128857576,
+        "WAPE": 2.93380808080808,
+        "bias_units": 0.9814008136924804,
+        "MASE": 0.770115799862205,
+        "MASE_defined_n": 72,
+        "actual_units": 50.0,
+        "fallback_rows": 0
+      },
+      "naive": {
+        "n": 72,
+        "MAE": 1.0833333333333333,
+        "RMSE": 2.823512391016236,
+        "WAPE": 1.56,
+        "bias_units": -0.1111111111111111,
+        "MASE": 0.37841194879518086,
+        "MASE_defined_n": 72,
+        "actual_units": 50.0,
+        "fallback_rows": 0
+      },
+      "seasonal_naive": {
+        "n": 72,
+        "MAE": 1.2638888888888888,
+        "RMSE": 2.960386611388602,
+        "WAPE": 1.82,
+        "bias_units": 0.2916666666666667,
+        "MASE": 0.47205289629633185,
+        "MASE_defined_n": 72,
+        "actual_units": 50.0,
+        "fallback_rows": 0
+      }
+    },
+    "dense": {
+      "Holt_Winters": {
+        "n": 72,
+        "MAE": 5.3256238394388555,
+        "RMSE": 6.317385293441169,
+        "WAPE": 0.15066597895465525,
+        "bias_units": -1.0464316556617705,
+        "MASE": 0.86926972305615,
+        "MASE_defined_n": 72,
+        "actual_units": 2545.0,
+        "fallback_rows": 0
+      },
+      "SARIMA": {
+        "n": 72,
+        "MAE": 7.382628954043465,
+        "RMSE": 8.664390317356185,
+        "WAPE": 0.2088602297411118,
+        "bias_units": -5.901931090287672,
+        "MASE": 1.1970912840066292,
+        "MASE_defined_n": 72,
+        "actual_units": 2545.0,
+        "fallback_rows": 0
+      },
+      "SES": {
+        "n": 72,
+        "MAE": 5.122234580859684,
+        "RMSE": 6.349609582894958,
+        "WAPE": 0.14491194099092228,
+        "bias_units": -1.870104192368239,
+        "MASE": 0.8300512029957563,
+        "MASE_defined_n": 72,
+        "actual_units": 2545.0,
+        "fallback_rows": 0
+      },
+      "damped_Holt": {
+        "n": 72,
+        "MAE": 4.70926903722806,
+        "RMSE": 5.917004901792695,
+        "WAPE": 0.13322882934397653,
+        "bias_units": -1.0189596117061277,
+        "MASE": 0.7646301447328849,
+        "MASE_defined_n": 72,
+        "actual_units": 2545.0,
+        "fallback_rows": 0
+      },
+      "mean": {
+        "n": 72,
+        "MAE": 7.791273849607183,
+        "RMSE": 9.087022586960659,
+        "WAPE": 0.22042110694370026,
+        "bias_units": -6.95930485409652,
+        "MASE": 1.2618039201317064,
+        "MASE_defined_n": 72,
+        "actual_units": 2545.0,
+        "fallback_rows": 0
+      },
+      "naive": {
+        "n": 72,
+        "MAE": 7.430555555555555,
+        "RMSE": 9.138593375836836,
+        "WAPE": 0.21021611001964635,
+        "bias_units": 1.8194444444444444,
+        "MASE": 1.1706060332730022,
+        "MASE_defined_n": 72,
+        "actual_units": 2545.0,
+        "fallback_rows": 0
+      },
+      "seasonal_naive": {
+        "n": 72,
+        "MAE": 7.111111111111111,
+        "RMSE": 8.816020770292129,
+        "WAPE": 0.2011787819253438,
+        "bias_units": -2.861111111111111,
+        "MASE": 1.1619473057727465,
+        "MASE_defined_n": 72,
+        "actual_units": 2545.0,
+        "fallback_rows": 0
+      }
+    },
+    "intermittent": {
+      "Croston": {
+        "n": 72,
+        "MAE": 2.3930436491731006,
+        "RMSE": 2.931209969473653,
+        "WAPE": 1.4122880552496988,
+        "bias_units": 0.1106933504094138,
+        "MASE": 1.009254743504239,
+        "MASE_defined_n": 72,
+        "actual_units": 122.0,
+        "fallback_rows": 0
+      },
+      "SBA": {
+        "n": 72,
+        "MAE": 2.31762817314468,
+        "RMSE": 2.9261245394220663,
+        "WAPE": 1.367780561200139,
+        "bias_units": -0.06982042907597208,
+        "MASE": 0.9785561468930217,
+        "MASE_defined_n": 72,
+        "actual_units": 122.0,
+        "fallback_rows": 0
+      },
+      "TSB": {
+        "n": 72,
+        "MAE": 2.408284200434014,
+        "RMSE": 3.163329962770506,
+        "WAPE": 1.421282478944664,
+        "bias_units": -0.22404355174399887,
+        "MASE": 1.015823833120648,
+        "MASE_defined_n": 72,
+        "actual_units": 122.0,
+        "fallback_rows": 0
+      },
+      "mean": {
+        "n": 72,
+        "MAE": 2.3278526000748223,
+        "RMSE": 2.936690517453742,
+        "WAPE": 1.3738146492244854,
+        "bias_units": -0.0762766554433221,
+        "MASE": 0.9825624437203564,
+        "MASE_defined_n": 72,
+        "actual_units": 122.0,
+        "fallback_rows": 0
+      },
+      "naive": {
+        "n": 72,
+        "MAE": 2.4166666666666665,
+        "RMSE": 4.055175020198813,
+        "WAPE": 1.4262295081967213,
+        "bias_units": -0.6944444444444444,
+        "MASE": 1.0394230202425139,
+        "MASE_defined_n": 72,
+        "actual_units": 122.0,
+        "fallback_rows": 0
+      },
+      "seasonal_naive": {
+        "n": 72,
+        "MAE": 2.611111111111111,
+        "RMSE": 4.068851871911234,
+        "WAPE": 1.540983606557377,
+        "bias_units": 0.08333333333333333,
+        "MASE": 1.1080650712285471,
+        "MASE_defined_n": 72,
+        "actual_units": 122.0,
+        "fallback_rows": 0
+      }
+    },
+    "lumpy": {
+      "Croston": {
+        "n": 72,
+        "MAE": 3.796137527910994,
+        "RMSE": 5.127760659632672,
+        "WAPE": 1.4385363263662714,
+        "bias_units": 0.1267416068672926,
+        "MASE": 0.949600986168859,
+        "MASE_defined_n": 72,
+        "actual_units": 190.0,
+        "fallback_rows": 0
+      },
+      "SBA": {
+        "n": 72,
+        "MAE": 3.6748571084532275,
+        "RMSE": 5.113221537803582,
+        "WAPE": 1.3925774305717493,
+        "bias_units": -0.14982144270832565,
+        "MASE": 0.91824000447987,
+        "MASE_defined_n": 72,
+        "actual_units": 190.0,
+        "fallback_rows": 0
+      },
+      "TSB": {
+        "n": 72,
+        "MAE": 3.705866807681384,
+        "RMSE": 5.11151667193553,
+        "WAPE": 1.4043284744897877,
+        "bias_units": -0.04170736468800272,
+        "MASE": 0.9170221881856465,
+        "MASE_defined_n": 72,
+        "actual_units": 190.0,
+        "fallback_rows": 0
+      },
+      "mean": {
+        "n": 72,
+        "MAE": 3.5823220632248414,
+        "RMSE": 4.984120829171081,
+        "WAPE": 1.3575115186957294,
+        "bias_units": 0.05819304152637485,
+        "MASE": 0.8888447967520753,
+        "MASE_defined_n": 72,
+        "actual_units": 190.0,
+        "fallback_rows": 0
+      },
+      "naive": {
+        "n": 72,
+        "MAE": 3.1944444444444446,
+        "RMSE": 5.6740148435164,
+        "WAPE": 1.2105263157894737,
+        "bias_units": -1.3055555555555556,
+        "MASE": 0.7905323402622866,
+        "MASE_defined_n": 72,
+        "actual_units": 190.0,
+        "fallback_rows": 0
+      },
+      "seasonal_naive": {
+        "n": 72,
+        "MAE": 3.611111111111111,
+        "RMSE": 5.958187643906492,
+        "WAPE": 1.368421052631579,
+        "bias_units": -0.2222222222222222,
+        "MASE": 0.8946480180869931,
+        "MASE_defined_n": 72,
+        "actual_units": 190.0,
+        "fallback_rows": 0
+      }
+    },
+    "seasonal": {
+      "Holt_Winters": {
+        "n": 72,
+        "MAE": 5.500354046847639,
+        "RMSE": 6.859467886583985,
+        "WAPE": 0.13822879280035952,
+        "bias_units": -0.7381832649324837,
+        "MASE": 0.7372880613289069,
+        "MASE_defined_n": 72,
+        "actual_units": 2865.0,
+        "fallback_rows": 0
+      },
+      "SARIMA": {
+        "n": 72,
+        "MAE": 8.377334273078056,
+        "RMSE": 10.205381838030629,
+        "WAPE": 0.2105298665485585,
+        "bias_units": -2.5950500233265466,
+        "MASE": 1.106499605813709,
+        "MASE_defined_n": 72,
+        "actual_units": 2865.0,
+        "fallback_rows": 0
+      },
+      "SES": {
+        "n": 72,
+        "MAE": 14.888065450990815,
+        "RMSE": 17.006529393106042,
+        "WAPE": 0.3741503359411304,
+        "bias_units": 0.4137396978696902,
+        "MASE": 1.9729116531621516,
+        "MASE_defined_n": 72,
+        "actual_units": 2865.0,
+        "fallback_rows": 0
+      },
+      "damped_Holt": {
+        "n": 72,
+        "MAE": 14.914317140161927,
+        "RMSE": 17.033547816532884,
+        "WAPE": 0.3748100642553783,
+        "bias_units": 0.40362361770411503,
+        "MASE": 1.9765081368278419,
+        "MASE_defined_n": 72,
+        "actual_units": 2865.0,
+        "fallback_rows": 0
+      },
+      "mean": {
+        "n": 72,
+        "MAE": 12.26922699214366,
+        "RMSE": 14.085051790762089,
+        "WAPE": 0.30833659456696105,
+        "bias_units": -4.186879208754209,
+        "MASE": 1.617830295057161,
+        "MASE_defined_n": 72,
+        "actual_units": 2865.0,
+        "fallback_rows": 0
+      },
+      "naive": {
+        "n": 72,
+        "MAE": 14.541666666666666,
+        "RMSE": 16.62870677139052,
+        "WAPE": 0.36544502617801045,
+        "bias_units": 0.7083333333333334,
+        "MASE": 1.9180912351156851,
+        "MASE_defined_n": 72,
+        "actual_units": 2865.0,
+        "fallback_rows": 0
+      },
+      "seasonal_naive": {
+        "n": 72,
+        "MAE": 7.5,
+        "RMSE": 9.234596784796713,
+        "WAPE": 0.18848167539267016,
+        "bias_units": -1.4444444444444444,
+        "MASE": 1.0051644295786992,
+        "MASE_defined_n": 72,
+        "actual_units": 2865.0,
+        "fallback_rows": 0
+      }
+    }
+  },
+  "selected_methods": {
+    "declining": "naive",
+    "dense": "damped_Holt",
+    "intermittent": "SBA",
+    "lumpy": "naive",
+    "seasonal": "Holt_Winters"
+  },
+  "test_by_segment": {
+    "declining": {
+      "Croston": {
+        "n": 72,
+        "MAE": 1.7019996465381506,
+        "RMSE": 2.255998593375316,
+        "WAPE": 2.0089176155860136,
+        "bias_units": 0.36401399962838277,
+        "MASE": 0.7625273177174849,
+        "MASE_defined_n": 72,
+        "actual_units": 61.0,
+        "fallback_rows": 0
+      },
+      "SBA": {
+        "n": 72,
+        "MAE": 1.6165219041065582,
+        "RMSE": 2.236487134566145,
+        "WAPE": 1.908025854027413,
+        "bias_units": 0.24289037744332231,
+        "MASE": 0.7247797199164036,
+        "MASE_defined_n": 72,
+        "actual_units": 61.0,
+        "fallback_rows": 0
+      },
+      "TSB": {
+        "n": 72,
+        "MAE": 1.3798362385325977,
+        "RMSE": 2.2768495368571102,
+        "WAPE": 1.6286591667925743,
+        "bias_units": -0.020912437701055282,
+        "MASE": 0.6086552880731342,
+        "MASE_defined_n": 72,
+        "actual_units": 61.0,
+        "fallback_rows": 0
+      },
+      "mean": {
+        "n": 72,
+        "MAE": 1.853602801519468,
+        "RMSE": 2.320593476528525,
+        "WAPE": 2.187859044416421,
+        "bias_units": 0.5731150793650793,
+        "MASE": 0.8225317969983634,
+        "MASE_defined_n": 72,
+        "actual_units": 61.0,
+        "fallback_rows": 0
+      },
+      "naive": {
+        "n": 72,
+        "MAE": 1.0138888888888888,
+        "RMSE": 2.5193694096384958,
+        "WAPE": 1.1967213114754098,
+        "bias_units": -0.4305555555555556,
+        "MASE": 0.43983529032395563,
+        "MASE_defined_n": 72,
+        "actual_units": 61.0,
+        "fallback_rows": 0
+      },
+      "seasonal_naive": {
+        "n": 72,
+        "MAE": 1.5972222222222223,
+        "RMSE": 3.2892923926650917,
+        "WAPE": 1.8852459016393444,
+        "bias_units": 0.09722222222222222,
+        "MASE": 0.7236107413292842,
+        "MASE_defined_n": 72,
+        "actual_units": 61.0,
+        "fallback_rows": 0
+      }
+    },
+    "dense": {
+      "Holt_Winters": {
+        "n": 72,
+        "MAE": 6.1536852892331195,
+        "RMSE": 7.533508169251614,
+        "WAPE": 0.1533098065137663,
+        "bias_units": -0.1426977436047766,
+        "MASE": 0.9207363373316684,
+        "MASE_defined_n": 72,
+        "actual_units": 2890.0,
+        "fallback_rows": 0
+      },
+      "SARIMA": {
+        "n": 72,
+        "MAE": 8.68496483932912,
+        "RMSE": 10.385864830826064,
+        "WAPE": 0.21637282644695388,
+        "bias_units": -7.038973403283451,
+        "MASE": 1.3168923865214213,
+        "MASE_defined_n": 72,
+        "actual_units": 2890.0,
+        "fallback_rows": 0
+      },
+      "SES": {
+        "n": 72,
+        "MAE": 6.208139728581166,
+        "RMSE": 7.595047359098412,
+        "WAPE": 0.15466645690582836,
+        "bias_units": -1.7108260491320881,
+        "MASE": 0.9298975562361123,
+        "MASE_defined_n": 72,
+        "actual_units": 2890.0,
+        "fallback_rows": 0
+      },
+      "damped_Holt": {
+        "n": 72,
+        "MAE": 5.9494335614901,
+        "RMSE": 7.508043642113127,
+        "WAPE": 0.14822118215477065,
+        "bias_units": -0.18805940865756643,
+        "MASE": 0.8917463102483509,
+        "MASE_defined_n": 72,
+        "actual_units": 2890.0,
+        "fallback_rows": 0
+      },
+      "mean": {
+        "n": 72,
+        "MAE": 9.817152523402523,
+        "RMSE": 11.490401507112225,
+        "WAPE": 0.24457957843770994,
+        "bias_units": -9.09718660968661,
+        "MASE": 1.4962353552647778,
+        "MASE_defined_n": 72,
+        "actual_units": 2890.0,
+        "fallback_rows": 0
+      },
+      "naive": {
+        "n": 72,
+        "MAE": 7.694444444444445,
+        "RMSE": 9.711104754638143,
+        "WAPE": 0.1916955017301038,
+        "bias_units": -1.1388888888888888,
+        "MASE": 1.1668293906770748,
+        "MASE_defined_n": 72,
+        "actual_units": 2890.0,
+        "fallback_rows": 0
+      },
+      "seasonal_naive": {
+        "n": 72,
+        "MAE": 7.875,
+        "RMSE": 9.881942004372307,
+        "WAPE": 0.1961937716262976,
+        "bias_units": -2.263888888888889,
+        "MASE": 1.1803301080853381,
+        "MASE_defined_n": 72,
+        "actual_units": 2890.0,
+        "fallback_rows": 0
+      }
+    },
+    "intermittent": {
+      "Croston": {
+        "n": 72,
+        "MAE": 2.0849491454585394,
+        "RMSE": 2.4212742818220345,
+        "WAPE": 1.5011633847301482,
+        "bias_units": 0.198965224429973,
+        "MASE": 0.8723192080427149,
+        "MASE_defined_n": 72,
+        "actual_units": 100.0,
+        "fallback_rows": 0
+      },
+      "SBA": {
+        "n": 72,
+        "MAE": 2.015343119801574,
+        "RMSE": 2.405323877918053,
+        "WAPE": 1.4510470462571334,
+        "bias_units": 0.04017981309808702,
+        "MASE": 0.8437874000764407,
+        "MASE_defined_n": 72,
+        "actual_units": 100.0,
+        "fallback_rows": 0
+      },
+      "TSB": {
+        "n": 72,
+        "MAE": 2.1368468415657067,
+        "RMSE": 2.617289525885389,
+        "WAPE": 1.5385297259273087,
+        "bias_units": 0.03549179201276514,
+        "MASE": 0.8957770185524383,
+        "MASE_defined_n": 72,
+        "actual_units": 100.0,
+        "fallback_rows": 0
+      },
+      "mean": {
+        "n": 72,
+        "MAE": 2.0516915954415955,
+        "RMSE": 2.3765391583847695,
+        "WAPE": 1.4772179487179489,
+        "bias_units": 0.19579772079772084,
+        "MASE": 0.8592367392379479,
+        "MASE_defined_n": 72,
+        "actual_units": 100.0,
+        "fallback_rows": 0
+      },
+      "naive": {
+        "n": 72,
+        "MAE": 2.1666666666666665,
+        "RMSE": 3.4034296427770228,
+        "WAPE": 1.56,
+        "bias_units": -0.5555555555555556,
+        "MASE": 0.8956619233212548,
+        "MASE_defined_n": 72,
+        "actual_units": 100.0,
+        "fallback_rows": 0
+      },
+      "seasonal_naive": {
+        "n": 72,
+        "MAE": 2.3472222222222223,
+        "RMSE": 3.568768850893976,
+        "WAPE": 1.69,
+        "bias_units": -0.09722222222222222,
+        "MASE": 0.9679547428029878,
+        "MASE_defined_n": 72,
+        "actual_units": 100.0,
+        "fallback_rows": 0
+      }
+    },
+    "lumpy": {
+      "Croston": {
+        "n": 72,
+        "MAE": 3.4937238096925194,
+        "RMSE": 4.779643058855176,
+        "WAPE": 1.9499853821539643,
+        "bias_units": 1.0407737411887437,
+        "MASE": 0.8853227773606429,
+        "MASE_defined_n": 72,
+        "actual_units": 129.0,
+        "fallback_rows": 0
+      },
+      "SBA": {
+        "n": 72,
+        "MAE": 3.317962539834378,
+        "RMSE": 4.695885851533056,
+        "WAPE": 1.8518860687447694,
+        "bias_units": 0.7575297004032027,
+        "MASE": 0.8415208756228088,
+        "MASE_defined_n": 72,
+        "actual_units": 129.0,
+        "fallback_rows": 0
+      },
+      "TSB": {
+        "n": 72,
+        "MAE": 3.175762344167711,
+        "RMSE": 4.6605883933402215,
+        "WAPE": 1.7725185176750016,
+        "bias_units": 0.35648387168308954,
+        "MASE": 0.80467017138669,
+        "MASE_defined_n": 72,
+        "actual_units": 129.0,
+        "fallback_rows": 0
+      },
+      "mean": {
+        "n": 72,
+        "MAE": 3.3637693325193325,
+        "RMSE": 4.5943315069095325,
+        "WAPE": 1.8774526507084646,
+        "bias_units": 0.8065425315425314,
+        "MASE": 0.8616938575567931,
+        "MASE_defined_n": 72,
+        "actual_units": 129.0,
+        "fallback_rows": 0
+      },
+      "naive": {
+        "n": 72,
+        "MAE": 3.7916666666666665,
+        "RMSE": 6.219369385681763,
+        "WAPE": 2.116279069767442,
+        "bias_units": 0.9583333333333334,
+        "MASE": 0.9844373502588941,
+        "MASE_defined_n": 72,
+        "actual_units": 129.0,
+        "fallback_rows": 0
+      },
+      "seasonal_naive": {
+        "n": 72,
+        "MAE": 3.0694444444444446,
+        "RMSE": 6.226065281450949,
+        "WAPE": 1.7131782945736433,
+        "bias_units": 0.4583333333333333,
+        "MASE": 0.7736197278507035,
+        "MASE_defined_n": 72,
+        "actual_units": 129.0,
+        "fallback_rows": 0
+      }
+    },
+    "seasonal": {
+      "Holt_Winters": {
+        "n": 72,
+        "MAE": 6.333415925273292,
+        "RMSE": 8.323115350371717,
+        "WAPE": 0.14462605347912372,
+        "bias_units": -1.2932161505575452,
+        "MASE": 0.8218444226247938,
+        "MASE_defined_n": 72,
+        "actual_units": 3153.0,
+        "fallback_rows": 0
+      },
+      "SARIMA": {
+        "n": 72,
+        "MAE": 8.665722563025593,
+        "RMSE": 10.98068118418594,
+        "WAPE": 0.19788519649154543,
+        "bias_units": -3.5377512244986256,
+        "MASE": 1.1154879765612542,
+        "MASE_defined_n": 72,
+        "actual_units": 3153.0,
+        "fallback_rows": 0
+      },
+      "SES": {
+        "n": 72,
+        "MAE": 13.602109181384321,
+        "RMSE": 16.581365769142224,
+        "WAPE": 0.31060953411343833,
+        "bias_units": -2.456707850100012,
+        "MASE": 1.7821775855219926,
+        "MASE_defined_n": 72,
+        "actual_units": 3153.0,
+        "fallback_rows": 0
+      },
+      "damped_Holt": {
+        "n": 72,
+        "MAE": 13.62042162259348,
+        "RMSE": 16.593396708166303,
+        "WAPE": 0.3110277059393373,
+        "bias_units": -2.43861655312252,
+        "MASE": 1.7845788354080696,
+        "MASE_defined_n": 72,
+        "actual_units": 3153.0,
+        "fallback_rows": 0
+      },
+      "mean": {
+        "n": 72,
+        "MAE": 12.31616978700312,
+        "RMSE": 15.198350823358119,
+        "WAPE": 0.281244600274096,
+        "bias_units": -6.5575854700854705,
+        "MASE": 1.600265097102525,
+        "MASE_defined_n": 72,
+        "actual_units": 3153.0,
+        "fallback_rows": 0
+      },
+      "naive": {
+        "n": 72,
+        "MAE": 13.597222222222221,
+        "RMSE": 16.70370883633,
+        "WAPE": 0.3104979384712972,
+        "bias_units": -3.7916666666666665,
+        "MASE": 1.771462567959698,
+        "MASE_defined_n": 72,
+        "actual_units": 3153.0,
+        "fallback_rows": 0
+      },
+      "seasonal_naive": {
+        "n": 72,
+        "MAE": 8.708333333333334,
+        "RMSE": 10.885132572050333,
+        "WAPE": 0.1988582302568982,
+        "bias_units": -2.236111111111111,
+        "MASE": 1.113893797377527,
+        "MASE_defined_n": 72,
+        "actual_units": 3153.0,
+        "fallback_rows": 0
+      }
+    }
+  },
+  "selected_test": {
+    "n": 360,
+    "MAE": 3.8207496324241044,
+    "RMSE": 5.940678904013062,
+    "WAPE": 0.21719088388957486,
+    "bias_units": -0.1826635936678494,
+    "MASE": 0.7963301547064869,
+    "MASE_defined_n": 360,
+    "actual_units": 6333.0,
+    "fallback_rows": 0
+  },
+  "seasonal_naive_test": {
+    "n": 360,
+    "MAE": 4.719444444444444,
+    "RMSE": 7.4626849502485815,
+    "WAPE": 0.2682772777514606,
+    "bias_units": -0.8083333333333333,
+    "MASE": 0.951881823489168,
+    "MASE_defined_n": 360,
+    "actual_units": 6333.0,
+    "fallback_rows": 0
+  },
+  "fit_seconds": 8.74188991900155,
+  "fit_fallbacks": []
+}

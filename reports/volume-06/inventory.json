@@ -1,0 +1,138 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "sku_count": 15,
+  "lead_months": 2,
+  "review_interval_months": 1,
+  "cost_assumptions_usd": {
+    "holding": 2.0,
+    "lost_sale": 40.0,
+    "order": 12.0
+  },
+  "validation_periods": [
+    60,
+    71
+  ],
+  "test_periods": [
+    72,
+    95
+  ],
+  "validation": {
+    "trailing_mean": {
+      "demand": 2928,
+      "sold": 2571,
+      "lost": 357,
+      "fill_rate": 0.8780737704918032,
+      "stockout_periods": 38,
+      "periods": 180,
+      "ending_inventory": 97,
+      "ending_pipeline": 455,
+      "holding_unit_periods": 1617,
+      "orders_placed": 88,
+      "ordered_units": 2407,
+      "total_scenario_cost": 18570.0
+    },
+    "0.7": {
+      "demand": 2928,
+      "sold": 2744,
+      "lost": 184,
+      "fill_rate": 0.9371584699453552,
+      "stockout_periods": 34,
+      "periods": 180,
+      "ending_inventory": 100,
+      "ending_pipeline": 591,
+      "holding_unit_periods": 1680,
+      "orders_placed": 97,
+      "ordered_units": 2719,
+      "total_scenario_cost": 11884.0
+    },
+    "0.85": {
+      "demand": 2928,
+      "sold": 2833,
+      "lost": 95,
+      "fill_rate": 0.9675546448087432,
+      "stockout_periods": 17,
+      "periods": 180,
+      "ending_inventory": 183,
+      "ending_pipeline": 539,
+      "holding_unit_periods": 2330,
+      "orders_placed": 105,
+      "ordered_units": 2839,
+      "total_scenario_cost": 9720.0
+    },
+    "0.95": {
+      "demand": 2928,
+      "sold": 2891,
+      "lost": 37,
+      "fill_rate": 0.987363387978142,
+      "stockout_periods": 5,
+      "periods": 180,
+      "ending_inventory": 334,
+      "ending_pipeline": 534,
+      "holding_unit_periods": 3692,
+      "orders_placed": 102,
+      "ordered_units": 3043,
+      "total_scenario_cost": 10088.0
+    }
+  },
+  "selected_policy": "0.85",
+  "test": {
+    "trailing_mean": {
+      "demand": 6333,
+      "sold": 5571,
+      "lost": 762,
+      "fill_rate": 0.8796778777830412,
+      "stockout_periods": 78,
+      "periods": 360,
+      "ending_inventory": 118,
+      "ending_pipeline": 436,
+      "holding_unit_periods": 2872,
+      "orders_placed": 176,
+      "ordered_units": 5389,
+      "total_scenario_cost": 38336.0
+    },
+    "0.7": {
+      "demand": 6333,
+      "sold": 5949,
+      "lost": 384,
+      "fill_rate": 0.9393652297489341,
+      "stockout_periods": 55,
+      "periods": 360,
+      "ending_inventory": 143,
+      "ending_pipeline": 524,
+      "holding_unit_periods": 3666,
+      "orders_placed": 186,
+      "ordered_units": 5880,
+      "total_scenario_cost": 24924.0
+    },
+    "0.85": {
+      "demand": 6333,
+      "sold": 6111,
+      "lost": 222,
+      "fill_rate": 0.9649455234486025,
+      "stockout_periods": 33,
+      "periods": 360,
+      "ending_inventory": 196,
+      "ending_pipeline": 532,
+      "holding_unit_periods": 4909,
+      "orders_placed": 190,
+      "ordered_units": 6103,
+      "total_scenario_cost": 20978.0
+    },
+    "0.95": {
+      "demand": 6333,
+      "sold": 6230,
+      "lost": 103,
+      "fill_rate": 0.9837359861045318,
+      "stockout_periods": 19,
+      "periods": 360,
+      "ending_inventory": 308,
+      "ending_pipeline": 517,
+      "holding_unit_periods": 6565,
+      "orders_placed": 194,
+      "ordered_units": 6319,
+      "total_scenario_cost": 19578.0
+    }
+  },
+  "scenario_cost_difference_vs_baseline": 17358.0
+}

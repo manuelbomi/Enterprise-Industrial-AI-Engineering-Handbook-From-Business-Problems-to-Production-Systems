@@ -65,3 +65,7 @@ Examples are generic, synthetic and not claims about any particular manufacturer
 - [Sequence learning](projects/sequence_models/README.md): future equipment failure vs current anomaly, traditional/sequence model benchmark, drift and inspection economics.
 - [Vision](projects/industrial_vision/README.md): optical measurement, assembly/defect classification, mask/box output, normal-only visual inspection and choice of edge/cloud deployment.
 - [Measured local benchmark evidence](reports/volume-03-05-validation.md): actual synthetic data, not field metrics or savings.
+
+## Volume 06 expanded demand and planning examples
+
+See [timeline, model selection and implementation](projects/forecasting/README.md) for intermittent aftermarket parts, seasonal equipment, warranty count demand, energy contracting, capacity staffing, inventory risk, lifecycle obsolescence and portfolio reconciliation. Use forecast paths to evaluate inventory scenarios; use [Volume 07](chapters/07-optimization/README.md) when hard budget, capacity, lot-size or service constraints govern decisions.

@@ -29,3 +29,7 @@ For hardware-specific problems, check the deployed device's manufacturer documen
 - [Signal processing](projects/signal_iot/README.md#7-troubleshooting-and-exercises) — Nyquist, order tracking, state, watermark and physical units.
 - [Sequence learning](projects/sequence_models/README.md#7-exercises-and-troubleshooting) — leakage, tensor shapes, healthy-only thresholds, rare events.
 - [Vision](projects/industrial_vision/README.md#8-troubleshooting-and-exercises) — optical scale, fixture mask, lighting, memory and latency.
+
+## Forecasting
+
+[Volume 06 troubleshooting](projects/forecasting/README.md#9-troubleshooting-and-worked-practice): future-target leakage, zero denominators, SARIMA nonconvergence, column/plan availability, quantile crossing, reconciliation, stockout censoring, and service/cost disagreement. Use version-separated CPU environments; do not silently substitute a different framework.

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570" role="img" aria-labelledby="title desc">
+  <title id="title">Demand forecasting to inventory decision support</title>
+  <desc id="desc">ERP and as-of planning data pass quality checks into rolling validation and a versioned forecast. Joint paths and costs inform proposals, planner approval and ERP execution. Monitoring feeds retraining and a reviewed fallback.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#506981"/></marker></defs>
+  <rect width="1100" height="570" rx="14" fill="#f4f7fb"/>
+  <g font-family="Arial,sans-serif" fill="#143047">
+    <text x="30" y="42" font-size="25" font-weight="bold">Forecast uncertainty before you decide how much to order</text>
+    <text x="30" y="69" font-size="15">Batch / monthly planning example • causal data boundaries • human-approved decisions</text>
+    <g stroke="#91a7bc" fill="#fff" stroke-width="1.4">
+      <rect x="30" y="105" width="230" height="103" rx="10"/>
+      <rect x="300" y="105" width="230" height="103" rx="10"/>
+      <rect x="570" y="105" width="230" height="103" rx="10"/>
+      <rect x="840" y="105" width="230" height="103" rx="10"/>
+      <rect x="30" y="265" width="230" height="115" rx="10" fill="#e7f2f8"/>
+      <rect x="300" y="265" width="230" height="115" rx="10" fill="#fff1d9"/>
+      <rect x="570" y="265" width="230" height="115" rx="10" fill="#fff1d9"/>
+      <rect x="840" y="265" width="230" height="115" rx="10" fill="#e8f4eb"/>
+      <rect x="30" y="445" width="320" height="90" rx="10"/>
+      <rect x="390" y="445" width="320" height="90" rx="10"/>
+      <rect x="750" y="445" width="320" height="90" rx="10"/>
+    </g>
+    <g font-size="16" font-weight="bold">
+      <text x="45" y="135">1. Source systems</text><text x="315" y="135">2. As-of contract</text>
+      <text x="585" y="135">3. Offline backtest</text><text x="855" y="135">4. Registry / batch</text>
+      <text x="45" y="295">5. Forecast output</text><text x="315" y="295">6. Decision model</text>
+      <text x="585" y="295">7. Planner review</text><text x="855" y="295">8. ERP action</text>
+      <text x="45" y="475">Monitor</text><text x="405" y="475">Fallback / rollback</text><text x="765" y="475">Ownership and audit</text>
+    </g>
+    <g font-size="13">
+      <text x="45" y="159">Orders, inventory, receipts</text><text x="45" y="180">Installed base, plan snapshots</text>
+      <text x="315" y="159">SKU / month / origin / units</text><text x="315" y="180">Missing vs zero; censoring</text>
+      <text x="585" y="159">Naïve, ETS, Croston, ML/DL</text><text x="585" y="180">Rolling folds + uncertainty</text>
+      <text x="855" y="159">Versioned model and inputs</text><text x="855" y="180">Validated forecasting job</text>
+      <text x="45" y="319">Mean, P10/P50/P90, paths</text><text x="45" y="340">Horizon + provenance</text><text x="45" y="361">Expiry / fallback reason</text>
+      <text x="315" y="319">Joint lead-time demand</text><text x="315" y="340">Costs, position, constraints</text><text x="315" y="361">Suggested replenishment</text>
+      <text x="585" y="319">Override for critical parts</text><text x="585" y="340">Validate capacity and cost</text><text x="585" y="361">Approve / reject / reason</text>
+      <text x="855" y="319">Idempotent purchase proposal</text><text x="855" y="340">Authorized ERP integration</text><text x="855" y="361">Receipts, outcomes</text>
+      <text x="45" y="497">Bias, WAPE, interval coverage, fill rate</text><text x="45" y="518">Data freshness, drift and cost</text>
+      <text x="405" y="497">Last approved baseline; stale alert</text><text x="405" y="518">Freeze automation; planner queue</text>
+      <text x="765" y="497">Supply planner + data/model owner</text><text x="765" y="518">Decision history, RBAC, approval</text>
+    </g>
+    <g stroke="#506981" stroke-width="2.2" fill="none" marker-end="url(#arrow)">
+      <path d="M260 156H300"/><path d="M530 156H570"/><path d="M800 156H840"/>
+      <path d="M955 208V236H145V265"/>
+      <path d="M260 323H300"/><path d="M530 323H570"/><path d="M800 323H840"/>
+      <path d="M955 380V413H190V445"/><path d="M350 490H390"/><path d="M710 490H750"/>
+    </g>
+    <text x="32" y="421" font-size="12" fill="#506981">Observed outcomes inform review; only newly approved data/model versions are promoted.</text>
+  </g>
+</svg>
