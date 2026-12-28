@@ -95,3 +95,20 @@ Add links to in-depth chapter sections when the corresponding content becomes ma
 - **Idempotency / digest-bound approval:** repeated request has one effect / approval specific to exact content and source version.
 
 [Volume 08 first-principles explanations](projects/generative_ai/README.md).
+
+## Robotics and autonomy additions
+
+- **SE(2) / SE(3):** rigid planar / 3D transforms (rotation + translation), not scale.
+- **FK / IK / Jacobian:** joint positions→pose / pose→candidate joint configurations / local derivative mapping joint rates to motion.
+- **Odometry / EKF / NIS / NEES:** integrated motion estimate / nonlinear linearized filter / normalized innovation / normalized state error with truth.
+- **Occupancy grid / log odds:** discretized probability and evidence; unknown is distinct from free.
+- **AMCL / SLAM / loop closure:** adaptive particle localization in known map / simultaneous mapping and localization / relinking poses with independent match evidence.
+- **ATE / RPE:** absolute trajectory / relative pose error using defined reference and alignment.
+- **A* / Dijkstra:** heuristic vs zero-heuristic least-cost graph search; route ≠ feasible motion trajectory.
+- **Pure pursuit / PID / MPC:** geometric tracking / error feedback / finite-horizon constrained prediction-based control.
+- **ROS 2 / DDS / tf2 / QoS:** middleware and typed transport / transform buffer / delivery and timing policies, not safety certification.
+- **AMR / AGV / MAPF:** autonomous mobile robot / automated guided vehicle / multi-agent path finding; applicable product/site scope matters.
+- **HIL / FAT / SAT / MOC:** hardware-in-loop / factory acceptance / site acceptance / management of change; qualified requirements and actual evidence needed.
+- **PL / SIL:** functional-safety performance/integrity concepts under applicable standards, not model accuracy. SIL can also mean software-in-loop depending on context.
+
+[Volume 09 mathematics](projects/robotics/robotics-math.md).

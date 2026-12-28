@@ -12,7 +12,8 @@ The original conversation is represented by the six problem families, 13 chapter
 | LSTM, GRU, 1D CNN, TCN, dense/sequence AE | Local synthetic model comparisons, separate PyTorch/Keras; [evidence](../reports/volume-03-05-validation.md) |
 | OpenCV, TorchVision and U-Net | Local synthetic calibration, classification, shape/mask and box comparison |
 | RAG, LLM/VLM, embeddings, agents, MCP | Local synthetic retrieval, exact citation gate, actual scratch HF/PEFT/SentenceTransformer/FAISS, LangGraph/stdin-out MCP and FastAPI; [evidence](../reports/volume-08-validation.md) |
-| Specialist vision, robotics, cloud and serving frameworks | Optional recipes; synthetic YOLO/COCO export executed, full specialist runtimes not integration-tested |
+| Robotics, sensor fusion, mapping/SLAM, planning, fleet and fault logic | Local synthetic numerical demos, real passive MuJoCo and offline ROS2 Jazzy CDR bag; [evidence](../reports/volume-09-validation.md); independent qualified site safety still required |
+| Specialist vision, robotics runtime, cloud and serving frameworks | Optional recipes; synthetic YOLO/COCO export executed, full specialist runtimes not integration-tested |
 | Enterprise leadership, governance and ROI | Reference guidance |
 
 Corrections to earlier discussion: the Croston example yields 3.7375 and SBA 3.36375. The production MILP optimum is 15 and 30 units, $285,000 margin. For the two-job welding/painting/assembly example, B-first gives a 15-hour schedule rather than the previously stated 16-hour optimum.

@@ -1,0 +1,14 @@
+{
+  "geometry": 0.558,
+  "localization": 1.996,
+  "perception": 1.947,
+  "mapping": 1.644,
+  "particle_localization": 0.962,
+  "planning": 1.02,
+  "control": 1.446,
+  "fleet": 0.592,
+  "safety_supervisor": 0.05,
+  "warehouse_mission": 1.505,
+  "physics_sim": 0.468,
+  "rosbag_audit": 0.439
+}

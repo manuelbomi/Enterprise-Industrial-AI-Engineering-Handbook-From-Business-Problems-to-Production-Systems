@@ -53,3 +53,10 @@ When adding an architecture, include: input contracts, quality/authorization gat
 - [Authorized retrieval, verification, review and operations](projects/generative_ai/architecture.svg)
 - [Measured retrieval, fine-tuning, VLM and matrix quantization diagnostics](projects/generative_ai/diagnostics.svg)
 - [Enterprise architecture, threat model and ROI](projects/generative_ai/systems-design.md)
+
+## Volume 09 — industrial autonomy
+
+- [Application autonomy and independent protective architecture](projects/robotics/architecture.svg)
+- [Measured localization, tracking, control and passive dynamics diagnostics](projects/robotics/diagnostics.svg)
+- [Synthetic map, blocked route/replan and pose graph](projects/robotics/navigation-example.svg)
+- [ROS 2 and deployment](projects/robotics/ros2-and-deployment.md); [industrial safety and operations](projects/robotics/industrial-safety-and-operations.md)

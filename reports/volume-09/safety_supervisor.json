@@ -1,0 +1,449 @@
+{
+  "synthetic": true,
+  "fault_cases": 11,
+  "faults_blocked": 11,
+  "total_evaluations": 58,
+  "trace": [
+    {
+      "case": "startup inhibited",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "explicit reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "healthy next cycle",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    },
+    {
+      "case": "scanner stale",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "scanner_stale_or_future"
+      ]
+    },
+    {
+      "case": "healthy but latched",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "attempt reset while moving",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "stationary trusted reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "fresh after reset",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    },
+    {
+      "case": "estop",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "estop_active"
+      ]
+    },
+    {
+      "case": "healthy but latched",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "attempt reset while moving",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "stationary trusted reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "fresh after reset",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    },
+    {
+      "case": "protective field",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "protective_field_occupied"
+      ]
+    },
+    {
+      "case": "healthy but latched",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "attempt reset while moving",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "stationary trusted reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "fresh after reset",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    },
+    {
+      "case": "link lost",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "communications_lost"
+      ]
+    },
+    {
+      "case": "healthy but latched",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "attempt reset while moving",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "stationary trusted reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "fresh after reset",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    },
+    {
+      "case": "uncertain pose",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "localization_unavailable"
+      ]
+    },
+    {
+      "case": "healthy but latched",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "attempt reset while moving",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "stationary trusted reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "fresh after reset",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    },
+    {
+      "case": "wrong frame",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "frame_invalid"
+      ]
+    },
+    {
+      "case": "healthy but latched",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "attempt reset while moving",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "stationary trusted reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "fresh after reset",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    },
+    {
+      "case": "map revision mismatch",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "route_invalid_or_stale"
+      ]
+    },
+    {
+      "case": "healthy but latched",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "attempt reset while moving",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "stationary trusted reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "fresh after reset",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    },
+    {
+      "case": "invalid route",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "route_invalid_or_stale"
+      ]
+    },
+    {
+      "case": "healthy but latched",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "attempt reset while moving",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "stationary trusted reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "fresh after reset",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    },
+    {
+      "case": "replay",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "nonmonotonic_or_replayed"
+      ]
+    },
+    {
+      "case": "healthy but latched",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "attempt reset while moving",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "stationary trusted reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "fresh after reset",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    },
+    {
+      "case": "future stamp",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "pose_stale_or_future"
+      ]
+    },
+    {
+      "case": "healthy but latched",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "attempt reset while moving",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "stationary trusted reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "fresh after reset",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    },
+    {
+      "case": "NaN covariance",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "invalid_snapshot"
+      ]
+    },
+    {
+      "case": "healthy but latched",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "attempt reset while moving",
+      "decision": "inhibited",
+      "permit": false,
+      "reasons": [
+        "manual_reset_required"
+      ]
+    },
+    {
+      "case": "stationary trusted reset",
+      "decision": "reset_acknowledged",
+      "permit": false,
+      "reasons": [
+        "new_cycle_required"
+      ]
+    },
+    {
+      "case": "fresh after reset",
+      "decision": "simulated_step_permitted",
+      "permit": true,
+      "reasons": []
+    }
+  ],
+  "scope": "logical permission for simulated steps only; no actuator connection"
+}

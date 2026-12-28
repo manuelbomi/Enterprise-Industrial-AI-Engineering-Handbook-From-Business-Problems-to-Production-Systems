@@ -1,0 +1,132 @@
+{
+  "synthetic": true,
+  "allocation": {
+    "assignment": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "optimal_pickup_steps": 3,
+    "fifo_pickup_steps": 19
+  },
+  "independent_shortest_paths": {
+    "valid": false,
+    "vertex_conflicts": 1,
+    "swap_conflicts": 0,
+    "invalid_moves": 0,
+    "makespan_ticks": 6,
+    "total_arrival_ticks": 16,
+    "wait_ticks": 0
+  },
+  "prioritized_reservations": {
+    "valid": true,
+    "vertex_conflicts": 0,
+    "swap_conflicts": 0,
+    "invalid_moves": 0,
+    "makespan_ticks": 8,
+    "total_arrival_ticks": 18,
+    "wait_ticks": 0
+  },
+  "corridor_exchange_no_plan": true,
+  "paths": [
+    [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    [
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        4
+      ]
+    ]
+  ]
+}

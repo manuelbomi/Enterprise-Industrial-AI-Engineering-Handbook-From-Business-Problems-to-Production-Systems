@@ -1,0 +1,52 @@
+{
+  "synthetic": true,
+  "format": "rosbag2 SQLite / CDR / ROS2 Jazzy type definitions (offline rosbags)",
+  "topics": [
+    "/lab/imu",
+    "/lab/scan"
+  ],
+  "total_records": 29,
+  "accepted": {
+    "/lab/scan": 12,
+    "/lab/imu": 12
+  },
+  "rejected_records": 5,
+  "rejection_reasons": {
+    "duplicate_or_reordered": 1,
+    "timestamp_age": 2,
+    "schema_or_frame": 1,
+    "range_contract": 1
+  },
+  "details": [
+    {
+      "topic": "/lab/scan",
+      "reasons": [
+        "duplicate_or_reordered"
+      ]
+    },
+    {
+      "topic": "/lab/scan",
+      "reasons": [
+        "timestamp_age"
+      ]
+    },
+    {
+      "topic": "/lab/scan",
+      "reasons": [
+        "schema_or_frame"
+      ]
+    },
+    {
+      "topic": "/lab/scan",
+      "reasons": [
+        "range_contract"
+      ]
+    },
+    {
+      "topic": "/lab/scan",
+      "reasons": [
+        "timestamp_age"
+      ]
+    }
+  ]
+}

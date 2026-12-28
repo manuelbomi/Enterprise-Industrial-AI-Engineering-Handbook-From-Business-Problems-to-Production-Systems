@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "known_map": true,
+  "dt_s": 0.5,
+  "beams_per_scan": 30,
+  "runs": [
+    {
+      "seed": 71,
+      "particles": 300,
+      "scored_steps": 22,
+      "failed_updates": 0,
+      "dead_reckoning_rmse_m": 1.287669785389583,
+      "particle_rmse_m": 0.1104388641558596,
+      "mean_effective_particles": 135.995821794716,
+      "resampling_events": 13
+    },
+    {
+      "seed": 572,
+      "particles": 300,
+      "scored_steps": 22,
+      "failed_updates": 0,
+      "dead_reckoning_rmse_m": 1.3275172195336657,
+      "particle_rmse_m": 0.09022699784931196,
+      "mean_effective_particles": 142.38256796250093,
+      "resampling_events": 11
+    },
+    {
+      "seed": 981,
+      "particles": 300,
+      "scored_steps": 22,
+      "failed_updates": 0,
+      "dead_reckoning_rmse_m": 1.250901602425653,
+      "particle_rmse_m": 0.09865029451259495,
+      "mean_effective_particles": 147.77121500828008,
+      "resampling_events": 11
+    }
+  ]
+}

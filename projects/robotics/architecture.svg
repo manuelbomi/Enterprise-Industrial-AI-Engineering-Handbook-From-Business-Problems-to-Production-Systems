@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="825" viewBox="0 0 1440 825" role="img" aria-labelledby="title description">
+<title id="title">Industrial robotics architecture: application autonomy and independent safety</title>
+<desc id="description">Enterprise tasks enter an application stack for perception, localization, planning and approved control boundary. A separate qualified safety architecture addresses hazardous functions independent of application software. Evidence, monitoring, recovery and lifecycle approval remain separate from production optimization.</desc>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L8 3L0 6Z" fill="#35536a"/></marker>
+<marker id="protect" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L8 3L0 6Z" fill="#a13b30"/></marker>
+<style>text{font-family:Arial,sans-serif;fill:#1c3549}.head{font-size:28px;font-weight:bold}.sub{font-size:15px}.title{font-size:18px;font-weight:bold}.label{font-size:15.5px;font-weight:bold}.small{font-size:13px}.lane{fill:#eef3f7;stroke:#becdd8;stroke-width:1.4}.box{fill:#f9fcff;stroke:#62829a;stroke-width:1.6}.gate{fill:#e0f2eb;stroke:#3e8270;stroke-width:1.6}.human{fill:#fff1d8;stroke:#aa7b2f;stroke-width:1.6}.safety{fill:#fff4f1;stroke:#ad5146;stroke-width:1.8}.flow{fill:none;stroke:#35536a;stroke-width:2.2;marker-end:url(#arrow)}.dot{fill:none;stroke:#35536a;stroke-width:2;stroke-dasharray:6 5;marker-end:url(#arrow)}.independent{fill:none;stroke:#a13b30;stroke-width:2.7;marker-end:url(#protect)}</style>
+</defs>
+<rect width="1440" height="825" fill="#fafcfe"/>
+<text x="32" y="41" class="head">Industrial autonomy — production decisions remain subordinate to independent safety</text>
+<text x="32" y="68" class="sub">Reference architecture only • offline labs do not control hardware or certify protective functions • qualified site-specific validation required</text>
+<!-- Enterprise -->
+<rect x="28" y="90" width="1384" height="134" rx="15" class="lane"/>
+<text x="46" y="116" class="title">ENTERPRISE AND ENGINEERING EVIDENCE</text>
+<rect x="50" y="132" width="320" height="73" rx="9" class="box"/>
+<text x="62" y="155" class="label">WMS / MES / ERP task source</text><text x="62" y="177" class="small">Task ID · authorized destination/load · deadline</text><text x="62" y="194" class="small">Idempotent verified outcome</text>
+<rect x="412" y="132" width="320" height="73" rx="9" class="gate"/>
+<text x="424" y="155" class="label">Fleet orchestration and traffic</text><text x="424" y="177" class="small">Assignment, reservations, queue, charging</text><text x="424" y="194" class="small">No direct unbounded control authority</text>
+<rect x="776" y="132" width="610" height="73" rx="9" class="human"/>
+<text x="788" y="155" class="label">Offline training / evaluation and qualified release review</text><text x="788" y="177" class="small">Independent truth, held-out runs, SIL/HIL/FAT/SAT plan, model &amp; calibration/map versions, MOC</text><text x="788" y="194" class="small">Separate operational KPI and safety acceptance evidence</text>
+<path d="M370 168H409" class="flow"/>
+<!-- Application layer -->
+<rect x="28" y="240" width="1384" height="241" rx="15" class="lane"/>
+<text x="46" y="269" class="title">AUTONOMY APPLICATION / OT ROBOT NETWORK (NON-SAFETY SOFTWARE)</text>
+<rect x="50" y="288" width="230" height="95" rx="10" class="box"/>
+<text x="62" y="313" class="label">Application sensors</text><text x="62" y="335" class="small">Camera / LiDAR / radar</text><text x="62" y="355" class="small">Encoder / IMU / approved pose</text>
+<rect x="310" y="288" width="221" height="95" rx="10" class="gate"/>
+<text x="322" y="313" class="label">Data quality / perception</text><text x="322" y="335" class="small">Frame, time, health, calibration</text><text x="322" y="355" class="small">Validated detections / uncertainty</text>
+<rect x="561" y="288" width="243" height="95" rx="10" class="box"/>
+<text x="573" y="313" class="label">Localization &amp; mapping</text><text x="573" y="335" class="small">EKF / particles / SLAM</text><text x="573" y="355" class="small">Pose, covariance, map revision</text>
+<rect x="834" y="288" width="246" height="95" rx="10" class="gate"/>
+<text x="846" y="313" class="label">Plan and audit trajectory</text><text x="846" y="335" class="small">Footprint, geometry, dynamics</text><text x="846" y="355" class="small">Planner / controller / constraints</text>
+<rect x="1110" y="288" width="276" height="95" rx="10" class="box"/>
+<text x="1122" y="313" class="label">Approved controller boundary</text><text x="1122" y="335" class="small">Authorized application reference</text><text x="1122" y="355" class="small">No bypass of protective functions</text>
+<path d="M280 336H307" class="flow"/><path d="M531 336H558" class="flow"/><path d="M804 336H831" class="flow"/><path d="M1080 336H1107" class="flow"/>
+<path d="M572 205V276H955V285" class="flow"/><path d="M1140 205V231H681V285" class="dot"/>
+<rect x="50" y="408" width="1336" height="52" rx="9" class="human"/>
+<text x="62" y="430" class="label">Application fault → inhibit progression, retain authorized diagnostics, route to trained operator / qualified owner</text>
+<text x="62" y="449" class="small">Missing or stale data, invalid route/pose, timeout, fault latch; restart only under approved procedure. No physical response is inferred from the app.</text>
+<path d="M421 383V405" class="dot"/><path d="M957 383V405" class="dot"/>
+<!-- Independent safety layer -->
+<rect x="28" y="500" width="1384" height="173" rx="15" fill="#fff1ee" stroke="#ad5146" stroke-width="2"/>
+<text x="46" y="528" class="title" fill="#8f3027">INDEPENDENT SAFETY-RELATED ARCHITECTURE (QUALIFIED DESIGN / VALIDATION; NOT IMPLEMENTED)</text>
+<rect x="50" y="547" width="345" height="100" rx="10" class="safety"/>
+<text x="62" y="572" class="label">Risk-reduction architecture</text><text x="62" y="594" class="small">Physical design, separation, safeguards,</text><text x="62" y="614" class="small">appropriate protective sensing / interlocks</text><text x="62" y="634" class="small">Application-specific hazard assessment</text>
+<rect x="445" y="547" width="420" height="100" rx="10" class="safety"/>
+<text x="457" y="572" class="label">Independently validated safety-related functions</text><text x="457" y="594" class="small">Safety inputs / logic / outputs and lifecycle evidence</text><text x="457" y="614" class="small">Validated response for identified hazards; fault recovery</text><text x="457" y="634" class="small">No reliance on ML confidence, ROS or cloud</text>
+<rect x="915" y="547" width="471" height="100" rx="10" class="safety"/>
+<text x="927" y="572" class="label">Hazardous-motion / energy boundary</text><text x="927" y="594" class="small">Site/OEM-specific independent response and interface</text><text x="927" y="614" class="small">Qualified operators / maintenance; evidence and procedures</text><text x="927" y="634" class="small">No generic software stop or reset is a safety guarantee</text>
+<path d="M395 597H442" class="independent"/><path d="M865 597H912" class="independent"/>
+<!-- Ops -->
+<rect x="28" y="691" width="1384" height="105" rx="15" class="lane"/>
+<text x="46" y="719" class="title">OPERATIONS / EVIDENCE AND SECURITY CONTROL PLANE</text>
+<text x="46" y="747" class="sub">Scoped telemetry · model/map/calibration versions · fault/latency and task outcomes · OT zones/conduits · access control · approved incident escalation</text>
+<text x="46" y="774" class="sub">Site owner + EHS + controls + OT security + quality: separate operational monitoring from qualified safety-function verification and change acceptance.</text>
+<path d="M655 647V688" class="dot"/>
+</svg>

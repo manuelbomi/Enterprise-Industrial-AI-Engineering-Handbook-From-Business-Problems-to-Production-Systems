@@ -1,0 +1,64 @@
+{
+  "synthetic": true,
+  "resolution_m": 0.25,
+  "occupancy": {
+    "scan_poses": 21,
+    "rays_per_pose": 60,
+    "observed_cell_fraction": 0.9674107142857142,
+    "confident_cell_fraction": 0.9669642857142857,
+    "occupied_precision": 1.0,
+    "occupied_recall_observed": 1.0,
+    "false_free_occupied_cells": 0,
+    "unobserved_cells": 73
+  },
+  "scan_matching": {
+    "hit_endpoints": 31,
+    "prior_position_error_m": 0.5521775076911413,
+    "matched_position_error_m": 0.10259142264341628,
+    "matched_heading_error_deg": 0.0,
+    "score": 0.00225625
+  },
+  "pose_graph": {
+    "seed": 602,
+    "poses": 41,
+    "odometry_edges": 40,
+    "metrics": {
+      "odometry": {
+        "ate_rmse_m": 0.5560366447610267,
+        "endpoint_error_m": 1.367399123591163
+      },
+      "loop_corrected": {
+        "ate_rmse_m": 0.2459348826112377,
+        "endpoint_error_m": 0.08455165322656451
+      },
+      "false_loop_linear": {
+        "ate_rmse_m": 3.939218520781848,
+        "endpoint_error_m": 0.7047470268660849
+      },
+      "false_loop_robust": {
+        "ate_rmse_m": 0.4275553169222481,
+        "endpoint_error_m": 0.1517873966015456
+      }
+    },
+    "solver": {
+      "good": {
+        "success": true,
+        "status": 2,
+        "evaluations": 6,
+        "objective": 5.449004577473568
+      },
+      "bad": {
+        "success": true,
+        "status": 2,
+        "evaluations": 17,
+        "objective": 1341.2025704584894
+      },
+      "robust": {
+        "success": true,
+        "status": 2,
+        "evaluations": 11,
+        "objective": 314.19509787173814
+      }
+    }
+  }
+}

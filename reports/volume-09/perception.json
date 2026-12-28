@@ -1,0 +1,306 @@
+{
+  "synthetic": true,
+  "dt_s": 0.1,
+  "steps_per_trajectory": 300,
+  "paired_trajectories": 6,
+  "mean_over_seeds": {
+    "nominal": {
+      "lidar_only": {
+        "position_rmse_m": 0.19303287940558167,
+        "position_p95_m": 0.32691787305031567,
+        "velocity_rmse_m_s": 0.19295521989520625
+      },
+      "lidar_radar": {
+        "position_rmse_m": 0.15127562137448702,
+        "position_p95_m": 0.2647097504828086,
+        "velocity_rmse_m_s": 0.17205731979867211
+      },
+      "all_gated": {
+        "position_rmse_m": 0.1170269606348293,
+        "position_p95_m": 0.21422566188884917,
+        "velocity_rmse_m_s": 0.14379744110238032
+      },
+      "all_ungated": {
+        "position_rmse_m": 0.11708186402953398,
+        "position_p95_m": 0.21313473399909022,
+        "velocity_rmse_m_s": 0.1441017587039637
+      }
+    },
+    "occlusion": {
+      "lidar_only": {
+        "position_rmse_m": 1.420796829455541,
+        "position_p95_m": 3.8012229377759787,
+        "velocity_rmse_m_s": 0.3392930439468544
+      },
+      "lidar_radar": {
+        "position_rmse_m": 0.2250983104418053,
+        "position_p95_m": 0.46770272964414356,
+        "velocity_rmse_m_s": 0.20254351300253629
+      },
+      "all_gated": {
+        "position_rmse_m": 0.14158789931112645,
+        "position_p95_m": 0.2632492730613405,
+        "velocity_rmse_m_s": 0.16111415698090378
+      },
+      "all_ungated": {
+        "position_rmse_m": 0.4813751295551007,
+        "position_p95_m": 1.0567085118551927,
+        "velocity_rmse_m_s": 0.3233536106650238
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 71,
+      "scenario": "nominal",
+      "metrics": {
+        "lidar_only": {
+          "position_rmse_m": 0.19444082853745057,
+          "position_p95_m": 0.31921827885034615,
+          "velocity_rmse_m_s": 0.1973881244028544,
+          "rejected_updates": 0,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "lidar_radar": {
+          "position_rmse_m": 0.14306082713076274,
+          "position_p95_m": 0.25688714975033056,
+          "velocity_rmse_m_s": 0.16885544066877584,
+          "rejected_updates": 1,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "all_gated": {
+          "position_rmse_m": 0.10935073974354476,
+          "position_p95_m": 0.20579345830190743,
+          "velocity_rmse_m_s": 0.13619405133727752,
+          "rejected_updates": 1,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "all_ungated": {
+          "position_rmse_m": 0.10945000534816099,
+          "position_p95_m": 0.20670365666295032,
+          "velocity_rmse_m_s": 0.13593675748831296,
+          "rejected_updates": 0,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        }
+      }
+    },
+    {
+      "seed": 173,
+      "scenario": "nominal",
+      "metrics": {
+        "lidar_only": {
+          "position_rmse_m": 0.19720231232222052,
+          "position_p95_m": 0.3133324713234059,
+          "velocity_rmse_m_s": 0.18945657281273326,
+          "rejected_updates": 0,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "lidar_radar": {
+          "position_rmse_m": 0.1612285902828652,
+          "position_p95_m": 0.2727536140503067,
+          "velocity_rmse_m_s": 0.17112520603765632,
+          "rejected_updates": 0,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "all_gated": {
+          "position_rmse_m": 0.11970669217084634,
+          "position_p95_m": 0.21355307144743368,
+          "velocity_rmse_m_s": 0.153378506691516,
+          "rejected_updates": 4,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "all_ungated": {
+          "position_rmse_m": 0.11599813848452166,
+          "position_p95_m": 0.2093537454907493,
+          "velocity_rmse_m_s": 0.15284786876775386,
+          "rejected_updates": 0,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        }
+      }
+    },
+    {
+      "seed": 881,
+      "scenario": "nominal",
+      "metrics": {
+        "lidar_only": {
+          "position_rmse_m": 0.18745549735707387,
+          "position_p95_m": 0.34820286897719493,
+          "velocity_rmse_m_s": 0.19202096247003106,
+          "rejected_updates": 3,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "lidar_radar": {
+          "position_rmse_m": 0.14953744670983318,
+          "position_p95_m": 0.2644884876477884,
+          "velocity_rmse_m_s": 0.17619131268958418,
+          "rejected_updates": 4,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "all_gated": {
+          "position_rmse_m": 0.12202344999009679,
+          "position_p95_m": 0.2233304559172064,
+          "velocity_rmse_m_s": 0.14181976527834741,
+          "rejected_updates": 3,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "all_ungated": {
+          "position_rmse_m": 0.12579744825591932,
+          "position_p95_m": 0.223346799843571,
+          "velocity_rmse_m_s": 0.14352064985582427,
+          "rejected_updates": 0,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        }
+      }
+    },
+    {
+      "seed": 71,
+      "scenario": "occlusion",
+      "metrics": {
+        "lidar_only": {
+          "position_rmse_m": 1.5685114197743901,
+          "position_p95_m": 4.134229455362194,
+          "velocity_rmse_m_s": 0.34185306150804673,
+          "rejected_updates": 0,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "lidar_radar": {
+          "position_rmse_m": 0.18112903904882593,
+          "position_p95_m": 0.3336952105450771,
+          "velocity_rmse_m_s": 0.1824841418256559,
+          "rejected_updates": 14,
+          "injected_outliers": 14,
+          "rejected_outliers": 14
+        },
+        "all_gated": {
+          "position_rmse_m": 0.1330485897607564,
+          "position_p95_m": 0.23293616573168777,
+          "velocity_rmse_m_s": 0.151863927660587,
+          "rejected_updates": 14,
+          "injected_outliers": 14,
+          "rejected_outliers": 14
+        },
+        "all_ungated": {
+          "position_rmse_m": 0.35265218668155096,
+          "position_p95_m": 0.703957759745538,
+          "velocity_rmse_m_s": 0.29113891141357584,
+          "rejected_updates": 0,
+          "injected_outliers": 14,
+          "rejected_outliers": 0
+        }
+      }
+    },
+    {
+      "seed": 173,
+      "scenario": "occlusion",
+      "metrics": {
+        "lidar_only": {
+          "position_rmse_m": 1.620900784433878,
+          "position_p95_m": 4.3297824528493685,
+          "velocity_rmse_m_s": 0.3687275987539542,
+          "rejected_updates": 1,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "lidar_radar": {
+          "position_rmse_m": 0.24743482425626318,
+          "position_p95_m": 0.5152569291556657,
+          "velocity_rmse_m_s": 0.2167580535937978,
+          "rejected_updates": 13,
+          "injected_outliers": 12,
+          "rejected_outliers": 12
+        },
+        "all_gated": {
+          "position_rmse_m": 0.15191049080726726,
+          "position_p95_m": 0.2895982847424795,
+          "velocity_rmse_m_s": 0.16956262332376812,
+          "rejected_updates": 13,
+          "injected_outliers": 12,
+          "rejected_outliers": 12
+        },
+        "all_ungated": {
+          "position_rmse_m": 0.4234810516041808,
+          "position_p95_m": 0.8809811864201541,
+          "velocity_rmse_m_s": 0.34599704656190833,
+          "rejected_updates": 0,
+          "injected_outliers": 12,
+          "rejected_outliers": 0
+        }
+      }
+    },
+    {
+      "seed": 881,
+      "scenario": "occlusion",
+      "metrics": {
+        "lidar_only": {
+          "position_rmse_m": 1.072978284158355,
+          "position_p95_m": 2.9396569051163746,
+          "velocity_rmse_m_s": 0.3072984715785622,
+          "rejected_updates": 0,
+          "injected_outliers": 0,
+          "rejected_outliers": 0
+        },
+        "lidar_radar": {
+          "position_rmse_m": 0.24673106802032688,
+          "position_p95_m": 0.5541560492316877,
+          "velocity_rmse_m_s": 0.2083883435881551,
+          "rejected_updates": 14,
+          "injected_outliers": 14,
+          "rejected_outliers": 14
+        },
+        "all_gated": {
+          "position_rmse_m": 0.13980461736535568,
+          "position_p95_m": 0.2672133687098543,
+          "velocity_rmse_m_s": 0.1619159199583562,
+          "rejected_updates": 15,
+          "injected_outliers": 14,
+          "rejected_outliers": 14
+        },
+        "all_ungated": {
+          "position_rmse_m": 0.6679921503795703,
+          "position_p95_m": 1.585186589399886,
+          "velocity_rmse_m_s": 0.3329248740195873,
+          "rejected_updates": 0,
+          "injected_outliers": 14,
+          "rejected_outliers": 0
+        }
+      }
+    }
+  ],
+  "assignment": {
+    "matches": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "unmatched_tracks": [
+      2
+    ],
+    "new_detections": [
+      2
+    ]
+  },
+  "camera_demo_px": [
+    [
+      256.0,
+      208.0
+    ]
+  ]
+}
