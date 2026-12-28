@@ -2,6 +2,8 @@
 
 A model is not finished when training ends.
 
+> **Where is the expansion?** [Read the MLOps foundation guide and code](../../projects/mlops/README.md) and [all volumes](../../EXPANDED_VOLUMES.md). **Volume 12 is incomplete.** MLflow, monitoring, release integration and comprehensive validation have not yet been delivered.
+
 ## What you will learn
 
 MLflow, registry, CI/CD, monitoring, automated retraining, canary, rollback, lineage, governance, model cards.
@@ -16,7 +18,7 @@ Shared model portfolio with business-specific validation and approved rollout.
 
 ## Try it
 
-`See .github/workflows/ci.yml and examples/optional-recipes.md`
+[Offline MLOps foundation](../../projects/mlops/README.md): `python -m projects.mlops.lifecycle` and `python -m pytest tests/test_mlops_lifecycle.py`. [Inactive CI teaching examples](../../docs/ci-examples/README.md).
 
 ## Architecture
 

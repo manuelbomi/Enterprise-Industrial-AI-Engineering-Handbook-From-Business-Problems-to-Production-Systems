@@ -6,6 +6,12 @@ Imagine your first day on an industrial AI team. A manager asks you to reduce sc
 
 This is an independent, industry-neutral learning repository. All datasets are synthetic unless explicitly identified otherwise. It is not a validated factory control system or an employer's internal architecture.
 
+## WHERE TO READ THE FULL EXPANDED VOLUMES
+
+**[OPEN THE FULL EXPANDED HANDBOOK — VOLUMES 01–15, FULL CODE AND VALIDATION](EXPANDED_VOLUMES.md)**
+
+**Important:** The `chapters/` directory contains the original short introductions, not the whole work. Most full expansions are located in `projects/`. The index above provides direct links to all expanded guides, examples, math, diagrams and evidence. Volume 12 remains incomplete; Volumes 13–15 are still introductory/planned.
+
 ## Start here
 
 ```bash
