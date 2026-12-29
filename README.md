@@ -2,13 +2,13 @@
 
 **From business problems to production systems**
 
-Imagine your first day on an industrial AI team. 
+Imagine your first day on an industrial AI team............... 
 
-A manager asks you to reduce scrap, 
+  - A manager asks you to reduce scrap, 
 
-A service engineer wants to predict pump failures, 
+  - A service engineer wants to predict pump failures, 
 
-and procurement wants to know which suppliers will be late. 
+  - and procurement wants to know which suppliers will be late. 
 
 Do you need an LLM for all three? No. Start with the decision, the data and the cost of being wrong. This handbook is your reference for choosing and connecting the right tools.
 
