@@ -23,6 +23,11 @@ And together, they will lead you to decisioning on whether to build or buy, and 
 Together, the solution decisioning dimesions will comprise of the following 5 steps (<ins>BAADE</ins>):
 
 #### <ins>Business</ins>: What revenue, margin, quality, or operational problem are we solving? What are the likely RoI or effects on operating income (OI)?
+#### <ins>Algorithm</ins>: Which model, framework, optimization algorithm, image processing, computer vision, ML, deep learning, LLM or mathematical technique is most appropriate?
+#### <ins>Architecture</ins>: How do we integrate it into existing enterprise or industrial system?
+#### <ins>Deployment</ins>: Should inference happen at the edge, on-prem, or in the cloud?
+#### <ins>Economics</ins>: Should we build, buy, partner with a vendor or use a managed service?
+
 
 
 
