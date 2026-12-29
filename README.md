@@ -66,8 +66,8 @@ For optional PyTorch and vision labs, install `torch` and `opencv-python` in a c
 
 | Problem | Start with | Output |
 |---|---|---|
-| Structured prediction | Logistic regression, XGBoost, CatBoost | Risk or numerical estimate |
-| Images and sequences | CNN, LSTM, U-Net, RT-DETR | Detection, mask, temporal score |
+| Structured prediction | Logistic regression, XGBoost  (eXtreme Gradient Boosting), CatBoost (Categorical Boosting) | Risk or numerical estimate |
+| Images and sequences | CNN, LSTM (Long Short Term Memory), U-Net, RT-DETR (Real Time Detection Transformer) | Detection, mask, temporal score |
 | Forecasting and signals | FFT, ETS, Croston, TFT | Signal features or future demand |
 | Resource decisions | MILP, CP-SAT | Feasible allocation or schedule |
 | Language and knowledge | RAG, LLM, VLM | Grounded assistance |
