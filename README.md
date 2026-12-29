@@ -71,7 +71,7 @@ For optional PyTorch and vision labs, install `torch` and `opencv-python` in a c
 | Forecasting and signals | FFT (Fast Fourier Transform), ETS (Error, Trend, Seasonality), Croston, TFT (Temporal Fusion Transformer) | Signal features or future demand |
 | Resource decisions | MILP (Mixed-Integer Linear Programming), CP-SAT (Constraint Programming – Boolean Satisfiability)| Feasible allocation or schedule |
 | Language and knowledge | RAG, LLM, VLM | Grounded assistance |
-| Physical constraints | Engineering equations, EKF, validated controls | Consistency and safe operating boundaries |
+| Physical constraints | Engineering equations, EKF (Extended Kalman Filter), validated controls | Consistency and safe operating boundaries |
 
 ## Business problem → technology quick reference
 
