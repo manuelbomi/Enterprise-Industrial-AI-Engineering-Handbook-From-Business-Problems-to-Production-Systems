@@ -93,3 +93,7 @@ Use the [decision-first data engineering index](projects/data_engineering/README
 For difficulty justifying investments or selecting technology across business units, use [Volume 13 business discovery](projects/principal_engineering/business-discovery.md), [economics](projects/principal_engineering/economics.md) and [portfolio and sourcing](projects/principal_engineering/portfolio-and-sourcing.md).
 
 For complete local decision threads from business problem through assessed policy and human advisory queue, see [the seven industrial capstones](projects/capstones/README.md).
+
+## When an existing system breaks
+
+Start with [Volume 15 field reference](projects/field_reference/README.md), [technology selection](projects/field_reference/technology-selection.md), and [searchable incident catalog](projects/field_reference/catalog.json). Prioritize business impact, containment, scoped evidence, independent checks and validated recovery rather than reflexively retraining.

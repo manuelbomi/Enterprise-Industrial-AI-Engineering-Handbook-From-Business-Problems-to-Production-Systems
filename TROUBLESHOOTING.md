@@ -59,3 +59,7 @@ For hardware-specific problems, check the deployed device's manufacturer documen
 - [Volume 13 leadership troubleshooting](projects/principal_engineering/leadership.md#7-common-traps-and-troubleshooting): KPI disputes, adoption, blocked data, vendor and portfolio decisions.
 
 - [Volume 14 shared incident, interface and acceptance guide](projects/capstones/integration-guide.md): late telemetry, invalid frames, infeasibility, authorization, route faults and stale releases.
+
+## Full expanded field reference — Volume 15
+
+[Open runbooks, architectures, searchable catalog, code and templates](projects/field_reference/README.md). From the root: python -m projects.field_reference.search "latency" or python -m projects.field_reference.fault_lab. See [local evidence](reports/volume-15-validation.md).

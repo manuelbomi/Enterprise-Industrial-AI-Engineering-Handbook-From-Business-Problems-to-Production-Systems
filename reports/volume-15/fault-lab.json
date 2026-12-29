@@ -1,0 +1,399 @@
+{
+  "synthetic": true,
+  "cases": 32,
+  "passed": 32,
+  "failed": 0,
+  "external_actions": 0,
+  "wall_seconds": 0.0906212470000014,
+  "trace": [
+    {
+      "case": "valid pressure",
+      "observed": [],
+      "expected": [],
+      "passed": true,
+      "evidence": {
+        "issues": []
+      }
+    },
+    {
+      "case": "wrong pressure unit",
+      "observed": [
+        "wrong unit"
+      ],
+      "expected": [
+        "wrong unit"
+      ],
+      "passed": true,
+      "evidence": {
+        "issues": [
+          "wrong unit"
+        ]
+      }
+    },
+    {
+      "case": "late arrival",
+      "observed": [
+        "not available at decision"
+      ],
+      "expected": [
+        "not available at decision"
+      ],
+      "passed": true,
+      "evidence": {
+        "issues": [
+          "not available at decision"
+        ]
+      }
+    },
+    {
+      "case": "stale packet",
+      "observed": [
+        "stale measurement"
+      ],
+      "expected": [
+        "stale measurement"
+      ],
+      "passed": true,
+      "evidence": {
+        "issues": [
+          "stale measurement"
+        ]
+      }
+    },
+    {
+      "case": "nonfinite signal",
+      "observed": [
+        "invalid measurement"
+      ],
+      "expected": [
+        "invalid measurement"
+      ],
+      "passed": true,
+      "evidence": {
+        "issues": [
+          "invalid measurement"
+        ]
+      }
+    },
+    {
+      "case": "conflicting packet",
+      "observed": [
+        "conflicting replay"
+      ],
+      "expected": [
+        "conflicting replay"
+      ],
+      "passed": true,
+      "evidence": {
+        "issues": [
+          "conflicting replay"
+        ]
+      }
+    },
+    {
+      "case": "empty sensor evidence",
+      "observed": [
+        "empty evidence"
+      ],
+      "expected": [
+        "empty evidence"
+      ],
+      "passed": true,
+      "evidence": {
+        "issues": [
+          "empty evidence"
+        ]
+      }
+    },
+    {
+      "case": "clean split",
+      "observed": [],
+      "expected": [],
+      "passed": true,
+      "evidence": {
+        "issues": []
+      }
+    },
+    {
+      "case": "shared asset",
+      "observed": [
+        "asset overlap"
+      ],
+      "expected": [
+        "asset overlap"
+      ],
+      "passed": true,
+      "evidence": {
+        "issues": [
+          "asset overlap"
+        ]
+      }
+    },
+    {
+      "case": "forecast horizon leak",
+      "observed": [
+        "label horizon overlap"
+      ],
+      "expected": [
+        "label horizon overlap"
+      ],
+      "passed": true,
+      "evidence": {
+        "issues": [
+          "label horizon overlap"
+        ]
+      }
+    },
+    {
+      "case": "healthy serving",
+      "observed": true,
+      "expected": true,
+      "passed": true,
+      "evidence": {
+        "requests": 100,
+        "good": 100,
+        "bad": 0,
+        "p95_ms": 20,
+        "good_fraction": 1.0,
+        "budget_burn": 0.0,
+        "meets_target": true
+      }
+    },
+    {
+      "case": "slow serving",
+      "observed": false,
+      "expected": false,
+      "passed": true,
+      "evidence": {
+        "requests": 100,
+        "good": 95,
+        "bad": 5,
+        "p95_ms": 20,
+        "good_fraction": 0.95,
+        "budget_burn": 4.999999999999996,
+        "meets_target": false
+      }
+    },
+    {
+      "case": "fast but failed",
+      "observed": false,
+      "expected": false,
+      "passed": true,
+      "evidence": {
+        "requests": 100,
+        "good": 98,
+        "bad": 2,
+        "p95_ms": 20,
+        "good_fraction": 0.98,
+        "budget_burn": 1.9999999999999982,
+        "meets_target": false
+      }
+    },
+    {
+      "case": "capacity headroom",
+      "observed": false,
+      "expected": false,
+      "passed": true,
+      "evidence": {
+        "utilization": 0.75,
+        "overloaded": false,
+        "little_law_seconds": 0.1
+      }
+    },
+    {
+      "case": "saturated queue",
+      "observed": true,
+      "expected": true,
+      "passed": true,
+      "evidence": {
+        "utilization": 1.25,
+        "overloaded": true,
+        "little_law_seconds": null
+      }
+    },
+    {
+      "case": "runtime parity",
+      "observed": true,
+      "expected": true,
+      "passed": true,
+      "evidence": {
+        "n": 2,
+        "max_abs_error": 0.0,
+        "decision_flips": 0,
+        "pass": true
+      }
+    },
+    {
+      "case": "quantization flips",
+      "observed": false,
+      "expected": false,
+      "passed": true,
+      "evidence": {
+        "n": 2,
+        "max_abs_error": 0.020000000000000018,
+        "decision_flips": 1,
+        "pass": false
+      }
+    },
+    {
+      "case": "transport late message",
+      "observed": true,
+      "expected": true,
+      "passed": true,
+      "evidence": "abstain: missing or unavailable window"
+    },
+    {
+      "case": "transport eligible message",
+      "observed": {
+        "pressure_bar": 190
+      },
+      "expected": {
+        "pressure_bar": 190
+      },
+      "passed": true,
+      "evidence": {}
+    },
+    {
+      "case": "advisory replay",
+      "observed": "duplicate",
+      "expected": "duplicate",
+      "passed": true,
+      "evidence": {
+        "count": 1
+      }
+    },
+    {
+      "case": "conflicting advisory",
+      "observed": true,
+      "expected": true,
+      "passed": true,
+      "evidence": "same event identity, different proposal: quarantine"
+    },
+    {
+      "case": "label maturity",
+      "observed": 0.5,
+      "expected": 0.5,
+      "passed": true,
+      "evidence": {
+        "predictions": 2,
+        "eligible": 2,
+        "matured": 1,
+        "label_coverage": 0.5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "prevalence": 1.0,
+        "brier": 0.03999999999999998,
+        "pr_auc_ap": null,
+        "roc_auc": null,
+        "cost_usd": 0
+      }
+    },
+    {
+      "case": "distribution shift",
+      "observed": true,
+      "expected": true,
+      "passed": true,
+      "evidence": {
+        "fixture_cutoff": 0.2
+      }
+    },
+    {
+      "case": "knowledge permission denied",
+      "observed": "abstain",
+      "expected": "abstain",
+      "passed": true,
+      "evidence": {
+        "status": "abstain"
+      }
+    },
+    {
+      "case": "agent action injection",
+      "observed": "abstain",
+      "expected": "abstain",
+      "passed": true,
+      "evidence": {
+        "status": "abstain"
+      }
+    },
+    {
+      "case": "robot startup",
+      "observed": false,
+      "expected": false,
+      "passed": true,
+      "evidence": {
+        "state": "inhibited",
+        "reasons": [
+          "manual_reset_required"
+        ]
+      }
+    },
+    {
+      "case": "robot reset no step",
+      "observed": false,
+      "expected": false,
+      "passed": true,
+      "evidence": {
+        "state": "reset_acknowledged",
+        "reasons": [
+          "new_cycle_required"
+        ]
+      }
+    },
+    {
+      "case": "robot nominal simulated step",
+      "observed": true,
+      "expected": true,
+      "passed": true,
+      "evidence": {
+        "state": "simulated_step_permitted",
+        "reasons": []
+      }
+    },
+    {
+      "case": "robot communication lost",
+      "observed": false,
+      "expected": false,
+      "passed": true,
+      "evidence": {
+        "state": "inhibited",
+        "reasons": [
+          "communications_lost"
+        ]
+      }
+    },
+    {
+      "case": "robot healthy still latched",
+      "observed": false,
+      "expected": false,
+      "passed": true,
+      "evidence": {
+        "state": "inhibited",
+        "reasons": [
+          "manual_reset_required"
+        ]
+      }
+    },
+    {
+      "case": "robot trusted reset",
+      "observed": false,
+      "expected": false,
+      "passed": true,
+      "evidence": {
+        "state": "reset_acknowledged",
+        "reasons": [
+          "new_cycle_required"
+        ]
+      }
+    },
+    {
+      "case": "robot fresh after reset",
+      "observed": true,
+      "expected": true,
+      "passed": true,
+      "evidence": {
+        "state": "simulated_step_permitted",
+        "reasons": []
+      }
+    }
+  ]
+}

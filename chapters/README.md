@@ -16,6 +16,6 @@
 - **12 — Production MLOps and DevSecOps:** [Full content](../projects/mlops/README.md) — Expanded — [local validation](../reports/volume-12-validation.md)
 - **13 — Principal engineering and leadership:** [Full content](../projects/principal_engineering/README.md) — Expanded — [local validation](../reports/volume-13-validation.md)
 - **14 — Seven industrial capstones:** [Full content](../projects/capstones/README.md) — Expanded — [local validation](../reports/volume-14-validation.md)
-- **15 — Architecture and troubleshooting:** [Full content](../TROUBLESHOOTING.md) — Planned
+- **15 — Architecture and troubleshooting:** [Full content](../projects/field_reference/README.md) — Expanded — [local validation](../reports/volume-15-validation.md)
 
 The original introductory pages are preserved. For deeper engineering reference, always follow the corresponding `projects/` link. Industrial examples are educational and require qualified site-specific validation.

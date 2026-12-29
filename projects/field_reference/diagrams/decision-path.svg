@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="470" viewBox="0 0 1140 470" role="img" aria-label="Incident investigation and recovery">
+<rect width="100%" height="100%" fill="#f4f7fb"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#49617b"/></marker></defs>
+<text x="30" y="38" font-size="27" font-weight="bold" fill="#172e48" font-family="Arial">Incident investigation and recovery</text>
+<text x="30" y="66" font-size="16" fill="#435b74" font-family="Arial">Containment and independent approval take priority over model availability.</text>
+<rect x="25" y="90" width="330" height="78" rx="8" fill="#ffffff" stroke="#7492af"/>
+<text x="40" y="117" font-size="18" font-weight="bold" fill="#173653" font-family="Arial">Recognize and scope</text>
+<text x="40" y="142" font-size="14" fill="#435b74" font-family="Arial">Business impact, site, time, severity</text>
+<path d="M355,129 H398" stroke="#49617b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="405" y="90" width="330" height="78" rx="8" fill="#ffffff" stroke="#7492af"/>
+<text x="420" y="117" font-size="18" font-weight="bold" fill="#173653" font-family="Arial">Contain in approved path</text>
+<text x="420" y="142" font-size="14" fill="#435b74" font-family="Arial">Quarantine advice; notify accountable owner</text>
+<path d="M735,129 H778" stroke="#49617b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="785" y="90" width="330" height="78" rx="8" fill="#ffffff" stroke="#7492af"/>
+<text x="800" y="117" font-size="18" font-weight="bold" fill="#173653" font-family="Arial">Preserve evidence</text>
+<text x="800" y="142" font-size="14" fill="#435b74" font-family="Arial">Data, version, traces; restricted access</text>
+<path d="M1115,168 V184 H190 V201" fill="none" stroke="#49617b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="205" width="330" height="78" rx="8" fill="#ffffff" stroke="#7492af"/>
+<text x="40" y="232" font-size="18" font-weight="bold" fill="#173653" font-family="Arial">Find failing boundary</text>
+<text x="40" y="257" font-size="14" fill="#435b74" font-family="Arial">Source → feature → model → policy</text>
+<path d="M355,244 H398" stroke="#49617b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="405" y="205" width="330" height="78" rx="8" fill="#ffffff" stroke="#7492af"/>
+<text x="420" y="232" font-size="18" font-weight="bold" fill="#173653" font-family="Arial">Reproduce and compare</text>
+<text x="420" y="257" font-size="14" fill="#435b74" font-family="Arial">Known fixture, baseline, negative controls</text>
+<path d="M735,244 H778" stroke="#49617b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="785" y="205" width="330" height="78" rx="8" fill="#ffffff" stroke="#7492af"/>
+<text x="800" y="232" font-size="18" font-weight="bold" fill="#173653" font-family="Arial">Verify candidate fix</text>
+<text x="800" y="257" font-size="14" fill="#435b74" font-family="Arial">Target tests, independent decision audit</text>
+<path d="M1115,283 V299 H190 V316" fill="none" stroke="#49617b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="320" width="330" height="78" rx="8" fill="#ffffff" stroke="#7492af"/>
+<text x="40" y="347" font-size="18" font-weight="bold" fill="#173653" font-family="Arial">Review recovery gate</text>
+<text x="40" y="372" font-size="14" fill="#435b74" font-family="Arial">Current authorization and approvals</text>
+<path d="M355,359 H398" stroke="#49617b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="405" y="320" width="330" height="78" rx="8" fill="#ffffff" stroke="#7492af"/>
+<text x="420" y="347" font-size="18" font-weight="bold" fill="#173653" font-family="Arial">Restore eligible service</text>
+<text x="420" y="372" font-size="14" fill="#435b74" font-family="Arial">Reconcile outputs; monitor recurrence</text>
+<path d="M735,359 H778" stroke="#49617b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="785" y="320" width="330" height="78" rx="8" fill="#ffffff" stroke="#7492af"/>
+<text x="800" y="347" font-size="18" font-weight="bold" fill="#173653" font-family="Arial">Learn and improve</text>
+<text x="800" y="372" font-size="14" fill="#435b74" font-family="Arial">RCA, owners, due dates; update runbook</text>
+</svg>

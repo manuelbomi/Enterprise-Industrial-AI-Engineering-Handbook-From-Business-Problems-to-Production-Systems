@@ -2,6 +2,11 @@
 
 Changes are grouped by scope. Dates use UTC and will be added when merged.
 
+## 2026-12-28 UTC — Volume 15 architecture and troubleshooting
+- Added searchable 15-volume catalog, architecture selection, incident and domain runbooks, security/OT guidance, economics, decision/incident/acceptance templates and two SVGs.
+- Added locally executed contract, split, SLO, capacity, parity and cross-volume fault fixtures, regression evidence and updated navigation. No live integration or field safety claim.
+- Preserved prior work and inactive Actions.
+
 ## 2026-12-28 UTC — Volume 14 seven industrial capstones
 - Added seven executable synthetic business decision slices, actual XGBoost/LSTM, OpenCV/CNN, statistical paths/MILP, RF calibration/intervention, CatBoost/LightGBM/cited retrieval, discrete warehouse/fault checks and contract-stream/signed-registry integration.
 - Added scoped idempotent SQLite advisory ledger, bounded signal inbox, seven SVGs, per-project deployment/alternatives/business/safety guides and raw validation; 10 capstone plus 24 prior tests passed locally.

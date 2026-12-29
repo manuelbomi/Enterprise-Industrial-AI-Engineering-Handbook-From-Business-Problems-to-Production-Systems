@@ -1,0 +1,107 @@
+[
+  {
+    "volume": 1,
+    "symptom": "Scrap rises; control chart out of control",
+    "technologies": "SPC Cp Cpk gauge R&R DOE Bayesian regression Weibull",
+    "first_check": "Check measurement system, rational subgroups, special cause and specification units",
+    "guide": "chapters/01-statistics/README.md"
+  },
+  {
+    "volume": 2,
+    "symptom": "Hydraulic failure alerts or warranty cost model inaccurate",
+    "technologies": "XGBoost CatBoost LightGBM random forest logistic regression calibration SHAP",
+    "first_check": "Check event horizon, prevalence, feature availability and threshold cost",
+    "guide": "projects/structured_ml/README.md"
+  },
+  {
+    "volume": 3,
+    "symptom": "Vibration FFT peaks shift or missing telemetry",
+    "technologies": "FFT RMS kurtosis wavelets Nyquist IoT CAN MQTT signals",
+    "first_check": "Check sampling rate, clock, RPM, aliasing, packet completeness and pressure units",
+    "guide": "projects/signal_iot/README.md"
+  },
+  {
+    "volume": 4,
+    "symptom": "LSTM test error increases or autoencoder false alarms",
+    "technologies": "LSTM GRU TCN 1D CNN PyTorch Keras autoencoder Isolation Forest",
+    "first_check": "Check asset split, sequence masks, normal-only fit and regime shift",
+    "guide": "projects/sequence_models/README.md"
+  },
+  {
+    "volume": 5,
+    "symptom": "Vision defects missed or false reject after lighting change",
+    "technologies": "OpenCV YOLO RT-DETR U-Net PatchCore EfficientAD TorchVision MMDetection Anomalib TAO",
+    "first_check": "Check camera settings, fixture, calibration, image quality and defect slice",
+    "guide": "projects/industrial_vision/README.md"
+  },
+  {
+    "volume": 6,
+    "symptom": "Inventory stockouts despite forecast or quantile crossing",
+    "technologies": "Croston SBA TSB ETS DeepAR N-HiTS TFT Darts forecasting",
+    "first_check": "Check rolling origin, demand censoring, lead time and interval coverage",
+    "guide": "projects/forecasting/README.md"
+  },
+  {
+    "volume": 7,
+    "symptom": "Optimizer infeasible or production plan violates capacity",
+    "technologies": "MILP CP-SAT LP Gurobi OR-Tools SciPy MPC simulation",
+    "first_check": "Check dimensions, hard constraints, feasibility, solver status and independent audit",
+    "guide": "projects/optimization/README.md"
+  },
+  {
+    "volume": 8,
+    "symptom": "RAG wrong citation, unauthorized answer, agent injection",
+    "technologies": "LLM VLM Hugging Face embeddings RAG MCP agents knowledge graph",
+    "first_check": "Check permission filter, source/version, evidence gate and tool identity",
+    "guide": "projects/generative_ai/README.md"
+  },
+  {
+    "volume": 9,
+    "symptom": "Robot stale pose or route failure",
+    "technologies": "ROS 2 EKF SLAM Nav2 LiDAR IMU sensor fusion",
+    "first_check": "Check frame, time, map revision and independent safety state; escalate to qualified controls owner",
+    "guide": "projects/robotics/README.md"
+  },
+  {
+    "volume": 10,
+    "symptom": "Pipeline duplicate rows or missing data",
+    "technologies": "Python SQL Scala Spark Kafka Flink Delta Iceberg Databricks Snowflake CDC",
+    "first_check": "Check grain, key, event/availability time, schema, source offset and completeness",
+    "guide": "projects/data_engineering/README.md"
+  },
+  {
+    "volume": 11,
+    "symptom": "GPU OOM or inference latency, ONNX export mismatch",
+    "technologies": "ONNX ONNX Runtime TensorRT OpenVINO LiteRT DeepStream Triton KServe FastAPI Docker AWS Azure",
+    "first_check": "Check device/driver/provider, input shape, warmup, queue and numerical decision parity",
+    "guide": "projects/deployment/README.md"
+  },
+  {
+    "volume": 12,
+    "symptom": "Model drift, label coverage, revoked artifact or release failure",
+    "technologies": "MLflow registry CI/CD DevSecOps LLMOps monitoring rollback",
+    "first_check": "Check verified scope, signature, version, label maturation, canary and revocation",
+    "guide": "projects/mlops/README.md"
+  },
+  {
+    "volume": 13,
+    "symptom": "ROI disputed or vendor pilot stalls",
+    "technologies": "ROI NPV TCO sensitivity Agile mentorship build buy partner",
+    "first_check": "Check counterfactual, adoption, cost ownership, constraints and acceptance gate",
+    "guide": "projects/principal_engineering/README.md"
+  },
+  {
+    "volume": 14,
+    "symptom": "Capstone interface conflict or stale recommendation",
+    "technologies": "maintenance quality inventory supply chain lifecycle warehouse platform",
+    "first_check": "Check contract, review identity, evidence freshness and downstream deduplication",
+    "guide": "projects/capstones/README.md"
+  },
+  {
+    "volume": 15,
+    "symptom": "Incident unknown root cause or architecture decision",
+    "technologies": "SLO burn rate queue diagnostics incident recovery architecture",
+    "first_check": "Contain, collect scoped evidence, reproduce, compare baseline, validate recovery",
+    "guide": "projects/field_reference/README.md"
+  }
+]
