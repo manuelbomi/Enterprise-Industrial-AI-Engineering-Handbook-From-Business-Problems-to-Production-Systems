@@ -22,7 +22,7 @@ And together, they will lead you to decisioning on whether to build or buy, and 
 
 Together, the solution decisioning dimesions will comprise of the following 5 steps (BAADE):
 
-### Business: What revenue, margin, quality, or operational problem are we solving? What are the likely RoI or effects on operating income (OI)?
+#### <ins>Business</ins>: What revenue, margin, quality, or operational problem are we solving? What are the likely RoI or effects on operating income (OI)?
 
 
 
