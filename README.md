@@ -10,7 +10,23 @@ Imagine your first day on an industrial AI team...............
 
   - and procurement wants to know which suppliers will be late. 
 
-Do you need an LLM for all three? No. Start with the decision, the data and the cost of being wrong. This handbook is your reference for choosing and connecting the right tools.
+Do you need an LLM for all three? 
+
+## No. 
+
+How then do you go about deciding what to use to solve the problems? 
+
+Start with the whys and the business decision, the data and the cost of being wrong. The combination of the whys, the business decisions, available or un-available data will most likely lead you to the type of algorithm to choose to solve the problem. 
+
+And together, they will lead you to decisioning on whether to build or buy, and the type of solution deployment needed; whether on-prem, on cloud, or a hybrid solution.   
+
+Together, the solution decisioning dimesions will comprise of the following 5 steps (BAADE):
+
+### Business: What revenue, margin, quality, or operational problem are we solving? What are the likely RoI or effects on operating income (OI)?
+
+
+
+This handbook is your reference for choosing and connecting the right tools.
 
 This is an independent, industry-neutral learning repository. All datasets are synthetic unless explicitly identified otherwise. It is not a validated factory control system or an employer's internal architecture.
 
