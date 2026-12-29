@@ -29,9 +29,9 @@ Together, the solution decisioning dimesions will comprise of the following 5 st
 #### <ins>Economics</ins>: Should we build, buy, partner with a vendor or use a managed service?
 
 
+---
 
-
-This handbook is your reference for choosing and connecting the right tools.
+##### This handbook is your reference for choosing and connecting the right tools.
 
 This is an independent, industry-neutral learning repository. All datasets are synthetic unless explicitly identified otherwise. It is not a validated factory control system or an employer's internal architecture.
 
