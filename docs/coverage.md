@@ -27,3 +27,5 @@ Volume 12 expanded: [MLOps / DevSecOps / LLMOps](../projects/mlops/README.md), [
 Volume 13 expanded: [business strategy and principal engineering](../projects/principal_engineering/README.md), [local evidence](../reports/volume-13-validation.md). Financial and pilot outputs synthetic, not real operating outcomes.
 
 Volume 14 expanded: [seven local capstone slices](../projects/capstones/README.md), [validation](../reports/volume-14-validation.md). Actual external business interfaces and field qualification remain future integrations.
+
+Volume 15 expanded: [architecture and troubleshooting](../projects/field_reference/README.md), [local evidence](../reports/volume-15-validation.md). The 15-volume learning roadmap now has expanded content throughout; full vendor/platform and field validation still remain.

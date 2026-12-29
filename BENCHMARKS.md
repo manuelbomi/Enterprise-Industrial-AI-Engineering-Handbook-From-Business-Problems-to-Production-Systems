@@ -56,3 +56,7 @@ This handbook uses local validation only; no active GitHub Actions. See [observe
 [Volume 13 local decision packet](reports/volume-13-validation.md): deterministic illustrative cash flows, 2,000 scenario draws, exact feasible portfolio enumeration, comparable TCO and gated scorecard, 12 synthetic randomized matched pairs with exact test and bootstrap. Not real company savings or field evidence.
 
 [Volume 14 capstone evidence](reports/volume-14-validation.md): seven executed local slices; matched holdout and scenario costs, interval undercoverage, exact feasible policy audit, grid fault/replay and signed registry; no external service or industrial savings claim.
+
+## Volume 15 incident evidence
+
+[Local validation](reports/volume-15-validation.md) compares explicitly expected vs actual outcomes for synthetic fault fixtures. Counts are test outcomes, not field detection rates. Timing is local wall time only.

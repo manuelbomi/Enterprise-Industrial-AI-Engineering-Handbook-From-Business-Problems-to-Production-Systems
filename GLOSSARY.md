@@ -147,3 +147,5 @@ Add links to in-depth chapter sections when the corresponding content becomes ma
 **Incremental contribution:** revenue from an intervention less incremental variable cost. **NPV:** discounted incremental cash flows less initial outlay. **TCO:** total cost over comparable horizon including integration, operation and exit. **ITT:** effect of assignment to intervention regardless of compliance. **ADR:** architecture decision record. See [Volume 13](projects/principal_engineering/README.md).
 
 **Vertical slice:** a small end-to-end business workflow with data, actual processing, evaluation and decision output. **Advisory ledger:** scoped immutable local proposal record awaiting human review, not execution authority. See [Volume 14](projects/capstones/README.md).
+
+**SLO:** service level objective. **Error budget:** allowed fraction of bad requests. **Parity:** agreement on matched inputs, including policy decisions. **Incident containment:** restricting affected output while evidence is investigated. See [Volume 15](projects/field_reference/README.md).

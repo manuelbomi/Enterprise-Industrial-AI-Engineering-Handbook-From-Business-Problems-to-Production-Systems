@@ -116,3 +116,5 @@ These are learning targets, not claims that all topics have executable implement
 [Expanded principal engineering and leadership](projects/principal_engineering/README.md): business economics, prioritization, sourcing, causal-pilot evidence, communication and mentorship.
 
 [Volume 14 integrated capstones](projects/capstones/README.md) combine the disciplines into seven locally executable vertical slices.
+
+[Volume 15 field reference](projects/field_reference/README.md) links all disciplines through architecture and technology selection, incident runbooks, searchable diagnostics and recovery evidence.

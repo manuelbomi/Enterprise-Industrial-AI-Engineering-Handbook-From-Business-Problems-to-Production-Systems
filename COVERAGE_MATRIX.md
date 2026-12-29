@@ -40,6 +40,7 @@ Read statuses literally: **executed** means someone ran the example; **documente
 | MLOps, DevSecOps and LLMOps | [Volume 12](projects/mlops/README.md) | Executed fixed-bin drift, maturity/slice cost and retraining comparison, Ed25519 release + approval, SQLite generation/rollback/revoke/restore, rollout guards and deterministic LLMOps fixtures | Real MLflow/observability/cluster integration, IAM and independent audit/revocation authority, target tests, real models and data |
 | Business ROI, build/buy/partner, mentorship | [Volume 13](projects/principal_engineering/README.md) | Executed synthetic cash, NPV, sensitivity, exact portfolio, sourcing hard gates, OEE, randomized-pair pilot and review; written executive, Agile and mentorship playbooks | Real finance, vendor due diligence, actual site pilot and organizational adoption |
 | Seven vertical capstones | [Volume 14](projects/capstones/README.md) | Executed seven local slices: signal + ML/LSTM, camera/sensor, statistical scenarios + MILP, calibrated RF + constrained intervention, CatBoost/LightGBM + scoped retrieval, grid/fault gate, transactional stream + signed registry and review ledger | Real sites/data, broker/enterprise systems, live LLM/robot runtime, target serving and deployment acceptance |
+| Architecture patterns, incident response, cross-volume diagnosis | [Volume 15](projects/field_reference/README.md) | Executed offline indexed search and synthetic diagnostics/fault checks; documented architecture, incident, security, ROI and operational patterns | Live enterprise incident exercises, actual target hardware/site validation and operational acceptance |
 
 **Evidence policy:** Never mark a tool "tested" solely because a code snippet was written, an import succeeded, or a hypothetical benchmark was described. Local tests verify small algorithms and invariants; they do not establish industrial field safety, model calibration or actual ROI.
 
@@ -56,3 +57,5 @@ See [Volume 08 validation](reports/volume-08-validation.md) for actual retrieval
 See [Volume 09 validation](reports/volume-09-validation.md) for actual offline robotics and simulator results, fault tests and unexecuted ROS/safety integration boundaries.
 
 See [Volume 10 validation](reports/volume-10-validation.md) for measured local data-engineering results, release and recovery invariants, explicit unexecuted integration boundaries.
+
+See [Volume 15 evidence](reports/volume-15-validation.md) for local incident fixtures and regression boundaries.

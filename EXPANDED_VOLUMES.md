@@ -18,7 +18,7 @@
 | 12 | **[Production MLOps and DevSecOps](projects/mlops/README.md)** | [Local evidence](reports/volume-12-validation.md) | Expanded (optional vendor recipes unexecuted) |
 | 13 | **[Principal engineering and leadership](projects/principal_engineering/README.md)** | [Local evidence](reports/volume-13-validation.md) | Expanded |
 | 14 | **[Seven industrial capstones](projects/capstones/README.md)** | [Local evidence](reports/volume-14-validation.md) | Expanded — seven local slices |
-| 15 | **[Architecture and troubleshooting](TROUBLESHOOTING.md)** | Not yet independently validated | Planned |
+| 15 | **[Architecture and troubleshooting](projects/field_reference/README.md)** | [Local evidence](reports/volume-15-validation.md) | Expanded — field reference and fault fixtures |
 
 ## How to use this handbook at work
 
@@ -30,6 +30,6 @@
 
 ## What is still incomplete
 
-Volumes 01–14 include expanded local learning labs and measured evidence. Volume 12 includes executed delayed-label, signed registry, rollback/recovery and LLMOps fixture labs; MLflow, observability and cluster integrations remain optional reference recipes. Volume 13 includes executed synthetic business economics, portfolio, vendor and causal-pilot labs and leadership templates. Volume 14 has seven locally executed integrated reference slices; live enterprise integrations remain target designs. Volume 15 remains planned. Some optional frameworks are recipes rather than executed implementations. See [coverage](COVERAGE_MATRIX.md).
+Volumes 01–15 include expanded local learning labs and measured evidence. Volume 12 includes executed delayed-label, signed registry, rollback/recovery and LLMOps fixture labs; MLflow, observability and cluster integrations remain optional reference recipes. Volume 13 includes executed synthetic business economics, portfolio, vendor and causal-pilot labs and leadership templates. Volume 14 has seven locally executed integrated reference slices; live enterprise integrations remain target designs. Volume 15 adds a searchable catalog covering every volume, architecture patterns, diagnostic functions, local incident exercises and templates. Some optional frameworks are recipes rather than executed implementations. See [coverage](COVERAGE_MATRIX.md).
 
 **Cost policy:** This educational repository has no active GitHub Actions workflows. CI/CD is discussed as an engineering topic but runs are not enabled here. [Inactive teaching example](docs/ci-examples/README.md).

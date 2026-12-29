@@ -1,0 +1,11 @@
+# Incident record — [restricted incident ID]
+- UTC detection / start / containment / recovery; affected scope:
+- Coordinator, domain owner, data/ML/service/security/OT owners:
+- Customer/business impact and uncertainty:
+- Approved containment and current disposition:
+- Last good / first bad versions and evidence locations (no secrets):
+- Hypotheses, smallest reproducer, baseline, actual vs expected:
+- Confirmed causes and contributing factors:
+- Fix, regression, cohort recovery and downstream reconciliation:
+- Approvals, recovery monitoring, residual risk:
+- Corrective actions, named owners, due dates and review:
