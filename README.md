@@ -16,7 +16,7 @@ Do you need an LLM for all three?
 
 How then do you go about deciding what to use to solve the problems? 
 
-Start with the whys and the business decision, the data and the cost of being wrong. The combination of the whys, the business decisions, available or un-available data will most likely lead you to the type of algorithm to choose to solve the problem. 
+Start with the whys and the business decision, the data and the cost of being wrong. The combination of the whys, the business decisions, preferred type of outcomes or result formats, available or un-available data will most likely lead you to the type of algorithm to choose to solve the problem. 
 
 And together, they will lead you to decisioning on whether to build or buy, and the type of solution deployment needed; whether on-prem, on cloud, or a hybrid solution.   
 
