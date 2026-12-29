@@ -20,7 +20,7 @@ Start with the whys and the business decision, the data and the cost of being wr
 
 And together, they will lead you to decisioning on whether to build or buy, and the type of solution deployment needed; whether on-prem, on cloud, or a hybrid solution.   
 
-Together, the solution decisioning dimesions will comprise of the following 5 steps (BAADE):
+Together, the solution decisioning dimesions will comprise of the following 5 steps (#### <ins>BAADE</ins>):
 
 #### <ins>Business</ins>: What revenue, margin, quality, or operational problem are we solving? What are the likely RoI or effects on operating income (OI)?
 
