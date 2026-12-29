@@ -68,8 +68,8 @@ For optional PyTorch and vision labs, install `torch` and `opencv-python` in a c
 |---|---|---|
 | Structured prediction | Logistic regression, XGBoost  (eXtreme Gradient Boosting), CatBoost (Categorical Boosting) | Risk or numerical estimate |
 | Images and sequences | CNN, LSTM (Long Short Term Memory), U-Net, RT-DETR (Real Time Detection Transformer) | Detection, mask, temporal score |
-| Forecasting and signals | FFT, ETS, Croston, TFT | Signal features or future demand |
-| Resource decisions | MILP, CP-SAT | Feasible allocation or schedule |
+| Forecasting and signals | FFT (Fast Fourier Transform), ETS (Error, Trend, Seasonality), Croston, TFT (Temporal Fusion Transformer) | Signal features or future demand |
+| Resource decisions | MILP (Mixed-Integer Linear Programming), CP-SAT (Constraint Programming – Boolean Satisfiability)| Feasible allocation or schedule |
 | Language and knowledge | RAG, LLM, VLM | Grounded assistance |
 | Physical constraints | Engineering equations, EKF, validated controls | Consistency and safe operating boundaries |
 
@@ -77,20 +77,20 @@ For optional PyTorch and vision labs, install `torch` and `opencv-python` in a c
 
 | If your business problem is… | Consult these technologies |
 |---|---|
-| Excessive manufacturing scrap | SPC, XGBoost, U-Net, DOE, causal inference |
+| Excessive manufacturing scrap | SPC (Statistical Process Control), XGBoost, U-Net, DOE, causal inference |
 | Unexpected equipment failures | FFT, Weibull, LSTM, XGBoost, autoencoders |
-| Excessive inventory | Croston, TSB, TFT, MILP |
+| Excessive inventory | Croston, TSB (Teunter–Syntetos–Babai method), TFT, MILP |
 | Supplier delivery delays | Random Forest, survival analysis, stochastic optimization |
 | Increasing warranty costs | CatBoost, reliability analysis, causal inference |
 | Poor production throughput | Discrete-event simulation, CP-SAT, MILP |
 | Inconsistent product quality | OpenCV, PatchCore, EfficientAD, SPC |
-| High energy consumption | Regression, physics-informed ML, MPC |
+| High energy consumption | Regression, physics-informed ML, MPC (Model Predictive Control) |
 | Warehouse congestion | Queueing theory, simulation, ROS 2, optimization |
 | Low customer conversion | Logistic regression, uplift modeling, propensity scoring |
 | Difficulty accessing enterprise knowledge | RAG, knowledge graphs, LLMs |
 | High AI inference costs | Quantization, distillation, TensorRT, model routing |
 | Unreliable AI deployments | MLflow, monitoring, CI/CD, canary deployments |
-| Difficulty justifying AI investments | ROI, NPV, TCO, sensitivity analysis |
+| Difficulty justifying AI investments | ROI, NPV (Net Present Value), TCO (Total Cost of Ownership), sensitivity analysis |
 
 These are candidate technologies, not a requirement to use all of them. Start with the simplest validated baseline, compare alternatives, and choose according to the decision, data, physical constraints, cost and measurable outcomes. CI/CD here refers to production-system engineering; this handbook itself uses local validation without active GitHub Actions workflows. Some topics remain planned; consult the [coverage matrix](COVERAGE_MATRIX.md) before assuming executable coverage.
 
