@@ -2,7 +2,15 @@
 
 **From business problems to production systems**
 
-Imagine your first day on an industrial AI team. A manager asks you to reduce scrap, a service engineer wants to predict pump failures, and procurement wants to know which suppliers will be late. Do you need an LLM for all three? No. Start with the decision, the data and the cost of being wrong. This handbook is your reference for choosing and connecting the right tools.
+Imagine your first day on an industrial AI team. 
+
+A manager asks you to reduce scrap, 
+
+A service engineer wants to predict pump failures, 
+
+and procurement wants to know which suppliers will be late. 
+
+Do you need an LLM for all three? No. Start with the decision, the data and the cost of being wrong. This handbook is your reference for choosing and connecting the right tools.
 
 This is an independent, industry-neutral learning repository. All datasets are synthetic unless explicitly identified otherwise. It is not a validated factory control system or an employer's internal architecture.
 
