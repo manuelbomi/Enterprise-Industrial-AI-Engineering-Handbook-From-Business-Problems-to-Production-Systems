@@ -88,7 +88,7 @@ Cp and Cpk are process capability indices used in manufacturing to measure how w
 - Predicting Defect Rates (Parts Per Million):
   Both indices quantify the probability that a process will produce a part outside the Upper or Lower Specification Limits (USL/LSL). A higher value means the process spread is much narrower than the tolerance window, drastically reducing expected faults.
 - Isolating the Root Cause of Faults: Comparing Cp and Cpk tells engineers why defects are happening:
-    -- Low Cp, Low Cpk: The process has too much random variation (noise/inconsistency). Fixing faults requires reducing spread (e.g., upgrading machinery, tightening tooling, improving raw material consistency).
+    - Low Cp, Low Cpk: The process has too much random variation (noise/inconsistency). Fixing faults requires reducing spread (e.g., upgrading machinery, tightening tooling, improving raw material consistency).
 
 
 ### When not to use capability indices
