@@ -140,7 +140,7 @@ print(f"Cpk: {cpk:.3f}")
 
 Do not report Cp/Cpk without caveats for a mixture of two operating modes, an unstable process, poorly resolved sensor readings, drifting gauges, censored/rounded measurements or an extremely small sample. Instead investigate root causes, stratify by operating mode, confirm instrument quality and select appropriate distributional methods.
 
-## 3. Statistical process control (SPC)
+## 3. Statistical Process Control (SPC)
 
 A production manager asks: “Did the line shift, or are these numbers just ordinary fluctuations?”
 
