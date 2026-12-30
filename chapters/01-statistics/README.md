@@ -98,10 +98,10 @@ print(report.cp, report.cpk)
 
 #### Interpreting the Numbers for Fault Risk
 
-• Cpk < 1.00: The process spread exceeds the specification limits; faults are actively being produced.
-• Cpk = 1.00: The process barely fits within limits (3-sigma level), resulting in roughly 2,700 defective parts per million (PPM).
-• Cpk = 1.33: The standard industry benchmark (4-sigma level), reducing expected faults to about 63 PPM.
-• Cpk ≥ 2.00: Six Sigma quality level, equating to 0.002 PPM (virtually zero defects, even with slight process shifts).
+- Cpk < 1.00: The process spread exceeds the specification limits; faults are actively being produced.
+- Cpk = 1.00: The process barely fits within limits (3-sigma level), resulting in roughly 2,700 defective parts per million (PPM).
+- Cpk = 1.33: The standard industry benchmark (4-sigma level), reducing expected faults to about 63 PPM.
+- Cpk ≥ 2.00: Six Sigma quality level, equating to 0.002 PPM (virtually zero defects, even with slight process shifts).
 
 
 
