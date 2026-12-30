@@ -1,4 +1,4 @@
-# Volume 01 — Applied statistics and industrial mathematics
+# Volume 01 — Applied Statistics and Industrial Mathematics
 
 > **The engineer question:** Before I choose XGBoost, a camera model, or an LLM, how can I tell whether the factory process is *actually* behaving differently? Statistics helps distinguish a real signal from normal variation.
 
