@@ -1,6 +1,6 @@
 # Volume 01 — Applied statistics and industrial mathematics
 
-> **The junior-engineer question:** Before I choose XGBoost, a camera model, or an LLM, how can I tell whether the factory process is *actually* behaving differently? Statistics helps distinguish a real signal from normal variation.
+> **The engineer question:** Before I choose XGBoost, a camera model, or an LLM, how can I tell whether the factory process is *actually* behaving differently? Statistics helps distinguish a real signal from normal variation.
 
 **Estimated level:** beginner → advanced practitioner. **Requirements:** Python, NumPy, SciPy; no GPU or paid accounts. **Examples:** synthetic dimensional inspection, welding quality, gauge calibration, process trials, equipment reliability and scrap economics. This is an industry-neutral educational example, *not an automatic safety controller*.
 
