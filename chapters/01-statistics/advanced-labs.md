@@ -1,7 +1,10 @@
 # Volume 01B — Measuring systems, experiments, uncertainty and reliability
 
 If a machine starts producing rejects, what is the first thing you should do?
-Find out whether the measurements are trustworthy. If they are, decide whether
+
+*Find out whether the measurements are trustworthy.* 
+
+If they are, decide whether
 the problem is a shift, a genuine difference, or an equipment failure hazard.
 This section builds on the [introductory chapter](README.md).
 
