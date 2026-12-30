@@ -81,6 +81,16 @@ print(report.cp, report.cpk)
 # not a validated industrial capability certificate.
 ~~~
 
+### Brief Overview of Cp (Process Capability) and Cpk (Process Capability Index)
+Cp and Cpk are process capability indices used in manufacturing to measure how well a process can produce parts within specification limits before defects (faults) occur. Rather than just counting faults after they happen, they predict the likelihood of future defects based on process variation and centering.
+
+#### Core Uses of Cp and Cpk in Defect & Fault Measurement
+- Predicting Defect Rates (Parts Per Million):
+  Both indices quantify the probability that a process will produce a part outside the Upper or Lower Specification Limits (USL/LSL). A higher value means the process spread is much narrower than the tolerance window, drastically reducing expected faults.
+- Isolating the Root Cause of Faults: Comparing Cp and Cpk tells engineers why defects are happening:
+    -- Low Cp, Low Cpk: The process has too much random variation (noise/inconsistency). Fixing faults requires reducing spread (e.g., upgrading machinery, tightening tooling, improving raw material consistency).
+
+
 ### When not to use capability indices
 
 Do not report Cp/Cpk without caveats for a mixture of two operating modes, an unstable process, poorly resolved sensor readings, drifting gauges, censored/rounded measurements or an extremely small sample. Instead investigate root causes, stratify by operating mode, confirm instrument quality and select appropriate distributional methods.
