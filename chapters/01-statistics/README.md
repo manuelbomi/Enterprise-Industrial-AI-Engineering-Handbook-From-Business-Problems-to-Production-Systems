@@ -95,6 +95,34 @@ print(report.cp, report.cpk)
 # not a validated industrial capability certificate.
 ~~~
 
+*If you need to calculate Cp and Cpk directly using standard libraries like numpy, you can use the equations below:*
+
+```python
+import numpy as np
+
+# Sample measurement data and specification limits
+data = np.array([10.1, 9.9, 10.0, 10.2, 9.8, 10.0, 10.1, 9.9])
+usl = 10.5  # Upper Specification Limit
+lsl = 9.5   # Lower Specification Limit
+
+mean = np.mean(data)
+
+# Estimate within-subgroup standard deviation using average moving range (for individual readings)
+moving_ranges = np.abs(np.diff(data))
+mr_bar = np.mean(moving_ranges)
+d2 = 1.128  # Statistical constant for subgroup size n=2
+sigma_within = mr_bar / d2
+
+# Calculate Cp and Cpk
+cp = (usl - lsl) / (6 * sigma_within)
+cpu = (usl - mean) / (3 * sigma_within)
+cpl = (mean - lsl) / (3 * sigma_within)
+cpk = min(cpu, cpl)
+
+print(f"Cp: {cp:.3f}")
+print(f"Cpk: {cpk:.3f}")
+```
+
 
 #### Interpreting the Numbers for Fault Risk
 
