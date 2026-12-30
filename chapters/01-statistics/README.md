@@ -95,7 +95,9 @@ print(report.cp, report.cpk)
 # not a validated industrial capability certificate.
 ~~~
 
+
 *If you need to calculate Cp and Cpk directly using standard libraries like numpy, you can use the equations below:*
+
 
 ```python
 import numpy as np
