@@ -37,7 +37,7 @@ These are candidate technologies, not a requirement to use all of them. Start wi
 | What will a warranty claim cost? | Median cost by component | CatBoost, quantile regression | Financial reserve and service triage | [02](chapters/02-structured-ml/README.md) |
 | What is the resale value of equipment? | Comparable transaction prices | LightGBM, hedonic regression | Set appraisal / offer range | [02](chapters/02-structured-ml/README.md) |
 | Who is most likely to buy? | Segment propensity | Logistic regression, uplift model | Choose ethically reviewed outreach | [02](chapters/02-structured-ml/README.md) |
-| How many intermittent parts to stock? | Seasonal naïve, Croston/SBA/TSB | DeepAR/N-HiTS/TFT if justified | Optimize reorder quantities with MILP | [06](chapters/06-forecasting/README.md), [07](chapters/07-optimization/README.md) |
+| How many intermittent parts to stock? | Seasonal naïve, Croston/SBA/TSB | DeepAR/N-HiTS/TFT if justified (N-Hits is Neural Hierarchical Interpolation for Time Series)| Optimize reorder quantities with MILP | [06](chapters/06-forecasting/README.md), [07](chapters/07-optimization/README.md) |
 | How should production be scheduled? | Existing manual plan | MILP/CP-SAT, discrete-event simulation | Feasible schedule under hard constraints | [07](chapters/07-optimization/README.md) |
 | Is a weld or assembly defective? | Calibrated geometry checks | OpenCV, YOLO/RT-DETR, U-Net, PatchCore | Hold for independent quality review | [05](chapters/05-vision/README.md) |
 | What does a vibration spectrum imply? | RPM-aware band features and engineering limits | FFT, 1D CNN, TCN, LSTM | Request inspection / further testing | [03](chapters/03-signals-iot/README.md) |
