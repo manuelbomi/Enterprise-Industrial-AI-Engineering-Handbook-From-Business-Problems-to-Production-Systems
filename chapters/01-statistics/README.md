@@ -58,6 +58,20 @@ Given measurements `x1, x2, ..., xn`:
 - **Quantiles**: e.g., the 95th percentile is a useful upper-tail summary, not a tolerance guarantee.
 - **Bias**: the measurement or sampling process systematically favors some values.
 
+
+### Brief Overview of Cp (Process Capability) and Cpk (Process Capability Index)
+Cp and Cpk are process capability indices used in manufacturing to measure how well a process can produce parts within specification limits before defects (faults) occur. Rather than just counting faults after they happen, they predict the likelihood of future defects based on process variation and centering.
+
+#### Core Uses of Cp and Cpk in Defect & Fault Measurement
+- Predicting Defect Rates (Parts Per Million):
+  Both indices quantify the probability that a process will produce a part outside the Upper or Lower Specification Limits (USL/LSL). A higher value means the process spread is much narrower than the tolerance window, drastically reducing expected faults.
+- Isolating the Root Cause of Faults: Comparing Cp and Cpk tells engineers why defects are happening:
+    - Low Cp, Low Cpk: The process has too much random variation (noise/inconsistency). Fixing faults requires reducing spread (e.g., upgrading machinery, tightening tooling, improving raw material consistency).
+    - High Cp, Low Cpk: The process is very consistent, but it is off-center (drifting toward one specification limit). Fixing faults simply requires re-centering the process (e.g., adjusting a machine offset or calibration).
+- Supplier Qualification & Auditing: Manufacturers require suppliers to prove a minimum Cpk (commonly 1.33 for standard parts, or 1.67+ for critical safety components) before approving them for mass production, preventing incoming faulty parts.
+- Prioritizing Continuous Improvement: By tracking Cpk across multiple production lines or features, quality teams can rank which processes are at the highest risk of generating scrap or rework and allocate engineering resources there first.
+- Validating Process Changes: After maintenance, tool changes, or Six Sigma projects, Cp and Cpk are recalculated to verify that the intervention actually reduced variation and defect risk.
+
 **Cp** assumes approximately stable, normally distributed process output and a sensible within-process sigma estimate:
 
 ~~~text
@@ -81,18 +95,15 @@ print(report.cp, report.cpk)
 # not a validated industrial capability certificate.
 ~~~
 
-### Brief Overview of Cp (Process Capability) and Cpk (Process Capability Index)
-Cp and Cpk are process capability indices used in manufacturing to measure how well a process can produce parts within specification limits before defects (faults) occur. Rather than just counting faults after they happen, they predict the likelihood of future defects based on process variation and centering.
 
-#### Core Uses of Cp and Cpk in Defect & Fault Measurement
-- Predicting Defect Rates (Parts Per Million):
-  Both indices quantify the probability that a process will produce a part outside the Upper or Lower Specification Limits (USL/LSL). A higher value means the process spread is much narrower than the tolerance window, drastically reducing expected faults.
-- Isolating the Root Cause of Faults: Comparing Cp and Cpk tells engineers why defects are happening:
-    - Low Cp, Low Cpk: The process has too much random variation (noise/inconsistency). Fixing faults requires reducing spread (e.g., upgrading machinery, tightening tooling, improving raw material consistency).
-    - High Cp, Low Cpk: The process is very consistent, but it is off-center (drifting toward one specification limit). Fixing faults simply requires re-centering the process (e.g., adjusting a machine offset or calibration).
-- Supplier Qualification & Auditing: Manufacturers require suppliers to prove a minimum Cpk (commonly 1.33 for standard parts, or 1.67+ for critical safety components) before approving them for mass production, preventing incoming faulty parts.
-- Prioritizing Continuous Improvement: By tracking Cpk across multiple production lines or features, quality teams can rank which processes are at the highest risk of generating scrap or rework and allocate engineering resources there first.
-- Validating Process Changes: After maintenance, tool changes, or Six Sigma projects, Cp and Cpk are recalculated to verify that the intervention actually reduced variation and defect risk.
+#### Interpreting the Numbers for Fault Risk
+
+• Cpk < 1.00: The process spread exceeds the specification limits; faults are actively being produced.
+• Cpk = 1.00: The process barely fits within limits (3-sigma level), resulting in roughly 2,700 defective parts per million (PPM).
+• Cpk = 1.33: The standard industry benchmark (4-sigma level), reducing expected faults to about 63 PPM.
+• Cpk ≥ 2.00: Six Sigma quality level, equating to 0.002 PPM (virtually zero defects, even with slight process shifts).
+
+
 
 
 ### When not to use capability indices
